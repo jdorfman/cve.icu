@@ -454,6 +454,19 @@ class CalendarAnalyzer:
         for day, rows in days.items():
             with open(day_dir / f"{day}.json", "w", encoding="utf-8") as f:
                 json.dump(rows, f, separators=(",", ":"), ensure_ascii=False)
+        # The table opens on every CVE with a fix, from all days, newest first.
+        with open(day_dir / "fixable.json", "w", encoding="utf-8") as f:
+            json.dump(
+                [
+                    {"date": day, **row}
+                    for day in sorted(days, reverse=True)
+                    for row in days[day]
+                    if row.get("fix_url") or row.get("pkg")
+                ],
+                f,
+                separators=(",", ":"),
+                ensure_ascii=False,
+            )
         with open(self.data_dir / "critical_cves_current_year.json", "w") as f:
             json.dump(
                 {

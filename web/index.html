@@ -126,12 +126,14 @@ tr.kid td:first-child{border-left:2px solid var(--line-2)}
 <p class="lede">Patch Now! ranks this year's CVEs by what is being exploited, not just by severity.
 <b>Exploited</b> means CISA lists it in its Known Exploited Vulnerabilities catalog. <b>Likely</b> means a
 CVSS 9.0+ bug with at least a 10% EPSS chance of exploitation in the next 30 days. <b>Severe</b> means CVSS 9.0+ alone.
-Click a day on the heatmap to see what was published that day.</p>
+The table starts with every one you can fix right now: click <b>Prompt</b> to upgrade the package across your
+repositories with Sourcegraph's Agentic Batch Changes. Click a day on the heatmap to see everything published that day.</p>
 
 <h2>Heatmap <span class="side" id="heat-year"></span></h2>
 <div class="panel"><div class="panel-b"><div id="heat"></div></div></div>
 
-<h2 id="day-h">Published <span id="day-date"></span> <span class="side" id="day-note"></span></h2>
+<h2 id="day-h"><span id="day-title"></span> <span class="side" id="day-note"></span>
+  <button class="chip" id="show-all" hidden>Show all fixable</button></h2>
 <div class="panel">
   <div class="pn-bar">
     <div class="pn-sum" id="day-sum"></div>
@@ -236,14 +238,22 @@ CVE.page(async (S) => {
     tier: (a, b) => a.tier - b.tier || (b.epss ?? -1) - (a.epss ?? -1) || (b.cvss ?? 0) - (a.cvss ?? 0),
     cvss: (a, b) => (b.cvss ?? 0) - (a.cvss ?? 0),
     epss: (a, b) => (b.epss ?? -1) - (a.epss ?? -1),
-    kev: (a, b) => (b.kev_added || '').localeCompare(a.kev_added || '')
+    kev: (a, b) => (b.kev_added || '').localeCompare(a.kev_added || ''),
+    // Newest day first; within a day, rows with a prompt lead.
+    date: (a, b) => b.date.localeCompare(a.date) || !!b.pkg - !!a.pkg || SORTS.tier(a, b)
   };
+  // Fix sits next to the CVE so the Prompt link shows without scrolling sideways.
   const COLS = [
-    ['Priority', 'tier'], ['CVE'], ['Affected'], ['Weakness'],
-    ['CVSS', 'cvss', 1], ['EPSS', 'epss', 1], ['KEV', 'kev'], ['Fix']
+    ['Priority', 'tier'], ['Published', 'date'], ['CVE'], ['Fix'], ['Affected'], ['Weakness'],
+    ['CVSS', 'cvss', 1], ['EPSS', 'epss', 1], ['KEV', 'kev']
   ];
 
-  const state = { date: null, rows: [], sort: 'tier', f: { fix: true }, vendor: '', open: new Set() };
+  // date is null while the table shows every fixable CVE, or the heatmap day it shows.
+  const PAGE = 200;
+  const state = { date: null, rows: [], sort: 'date', f: { fix: true }, vendor: '', open: new Set(), limit: PAGE };
+  const day = d => new Date(`${d}T00:00`).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+  // The Published column only means something when the table spans several days.
+  const cols = () => COLS.map((c, i) => i).filter(i => !(state.date && COLS[i][1] === 'date'));
 
   const SG = '<svg class="sg" viewBox="0 0 38 38" aria-hidden="true"><g fill="var(--sg-comp-icon-color, #F34E3F)"><path d="m15.308 10.493 4.604 1.228L16.776 0l-5.31 1.43 1.89 7.107c.253.953 1 1.703 1.952 1.956M7.524 34.367l10.044-10.025L21.224 38l5.31-1.43-5.29-19.83-19.832-5.286L0 16.794l13.646 3.648-10.003 10.01zM26.252 18.066l1.233 4.624a2.76 2.76 0 0 0 1.951 1.954l7.15 1.9 1.412-5.34zM30.474 3.63l-4.57 4.566a2.76 2.76 0 0 0-.812 1.89l-.073 2.895 2.677.094c-.035 0 .034 0 0 0 .733 0 1.422-.287 1.94-.805l4.718-4.724z"/></g></svg>';
 
@@ -320,8 +330,10 @@ CVE.page(async (S) => {
       : '');
     return [
       badge(r.tier),
+      `<span class="n" title="${esc(r.date)}">${day(r.date)}</span>`,
       `<a class="id" href="https://www.cve.org/CVERecord?id=${esc(r.id)}" target="_blank" rel="noopener">${esc(r.id)}</a>
        <span class="desc" title="${esc(r.description)}">${esc(r.description)}</span>`,
+      fix,
       `<span class="aff" title="${esc(r.vendor)}">${esc(r.vendor)}${r.vendor_is_cna ? ' <span class="faint" title="No product data yet; this is the CVE publisher">(publisher)</span>' : ''}</span>
        ${r.product ? `<span class="aff sub2" title="${esc(r.product)}">${esc(r.product)}</span>` : ''}`,
       r.cwe ? `<span class="wk" title="${esc(r.cwe)}">${esc(r.cwe_name || r.cwe)}</span>` : '<span class="faint">—</span>',
@@ -335,18 +347,19 @@ CVE.page(async (S) => {
         : '<span class="faint">—</span>',
       r.kev_added
         ? `<span class="n">${esc(r.kev_added)}</span><span class="sub2">due ${esc(r.kev_due || '—')}${r.ransomware ? ' · <span class="ransom">ransomware</span>' : ''}</span>`
-        : '<span class="faint">—</span>',
-      fix
+        : '<span class="faint">—</span>'
     ];
   }
-  const tr = (r, cls = '') => `<tr class="${cls}">${cells(r).map((c, i) =>
-    `<td class="${COLS[i][2] ? 'num' : ''}">${c}</td>`).join('')}</tr>`;
+  const tr = (r, cls = '') => {
+    const c = cells(r);
+    return `<tr class="${cls}">${cols().map(i => `<td class="${COLS[i][2] ? 'num' : ''}">${c[i]}</td>`).join('')}</tr>`;
+  };
 
   function draw() {
     const { rows, f } = state;
     const counts = [0, 1, 2].map(t => rows.filter(r => r.tier === t).length);
     el('#day-sum').innerHTML = [
-      `<b>${fmt.n(rows.length)}</b> to review`,
+      `<b>${fmt.n(rows.length)}</b> ${state.date ? 'to review' : 'with a fix'}`,
       `<b>${counts[0]}</b> exploited`, `<b>${counts[1]}</b> likely`,
       `<b>${rows.filter(r => r.fix_url).length}</b> with a patch link`,
       `<b>${rows.filter(r => r.pkg).length}</b> with a prompt`,
@@ -358,35 +371,41 @@ CVE.page(async (S) => {
       (!state.vendor || r.vkey === state.vendor)).sort(SORTS[state.sort]);
     el('#day-note').textContent = shown.length === rows.length ? '' : `showing ${fmt.n(shown.length)}`;
 
-    const head = `<thead><tr>${COLS.map(([label, key, num]) => `<th class="${num ? 'num' : ''} ${key ? 'sortable' : ''}" ${key ? `data-k="${key}"` : ''}>
+    const head = `<thead><tr>${cols().map(i => COLS[i]).map(([label, key, num]) => `<th class="${num ? 'num' : ''} ${key ? 'sortable' : ''}" ${key ? `data-k="${key}"` : ''}>
       ${label}${state.sort === key ? '<span class="ar">▼</span>' : ''}</th>`).join('')}</tr></thead>`;
 
-    let body;
+    let items;
     if (f.group) {
       const groups = new Map();
       shown.forEach(r => groups.has(r.vkey) ? groups.get(r.vkey).push(r) : groups.set(r.vkey, [r]));
-      body = [...groups.entries()].map(([key, g]) => {
+      items = [...groups.entries()].map(([key, g]) => {
         if (g.length === 1) return tr(g[0]);
         const open = state.open.has(key), best = g[0];
         const maxEpss = Math.max(...g.map(r => r.epss ?? 0));
         return `<tr class="grp" data-g="${esc(key)}" aria-expanded="${open}">
-          <td>${badge(best.tier)}</td>
-          <td colspan="3"><span class="caret">${open ? '▾' : '▸'}</span><b>${esc(best.vendor)}</b>
+          <td>${badge(best.tier)}</td>${state.date ? '' : `<td><span class="n" title="${esc(best.date)}">${day(best.date)}</span></td>`}
+          <td><span class="caret">${open ? '▾' : '▸'}</span><b>${esc(best.vendor)}</b>
             <span class="faint">· ${g.length} CVEs${g[0].tier === 0 ? ` · ${g.filter(r => r.tier === 0).length} exploited` : ''}</span></td>
+          <td><span class="faint">${g.filter(r => r.pkg).length} with a prompt · ${g.filter(r => r.fix_url).length} linked</span></td>
+          <td colspan="2"></td>
           <td class="num"><span class="n">${Math.max(...g.map(r => r.cvss ?? 0)).toFixed(1)}</span> <span class="ver">max</span></td>
           <td class="num"><span class="n">${(maxEpss * 100).toFixed(maxEpss < 0.1 ? 1 : 0)}%</span> <span class="ver">max</span></td>
-          <td></td><td><span class="faint">${g.filter(r => r.fix_url).length} of ${g.length} linked</span></td></tr>` +
+          <td></td></tr>` +
           (open ? g.map(r => tr(r, 'kid')).join('') : '');
-      }).join('');
+      });
     } else {
-      body = shown.map(r => tr(r)).join('');
+      items = shown.slice(0, state.limit).map(r => tr(r));
     }
+    // Drawing thousands of rows makes every filter click lag, so draw a page at a time.
+    const left = (f.group ? items.length : shown.length) - state.limit;
+    const more = left > 0 ? `<div class="exp"><button class="chip" id="more">Show ${fmt.n(Math.min(PAGE, left))} more · ${fmt.n(left)} left</button></div>` : '';
 
     const host = el('#day-table');
     host.innerHTML = shown.length
-      ? `<div class="tw"><table>${head}<tbody>${body}</tbody></table></div>`
+      ? `<div class="tw"><table>${head}<tbody>${items.slice(0, state.limit).join('')}</tbody></table></div>${more}`
       : '<div class="empty">Nothing matches these filters.</div>';
-    host.querySelectorAll('th[data-k]').forEach(th => th.onclick = () => { state.sort = th.dataset.k; draw(); });
+    host.querySelectorAll('th[data-k]').forEach(th => th.onclick = () => { state.sort = th.dataset.k; state.limit = PAGE; draw(); });
+    el('#more')?.addEventListener('click', () => { state.limit += PAGE; draw(); });
     host.querySelectorAll('tr.grp').forEach(row => row.onclick = () => {
       const k = row.dataset.g;
       state.open.has(k) ? state.open.delete(k) : state.open.add(k);
@@ -398,18 +417,25 @@ CVE.page(async (S) => {
     state.f[b.dataset.f] = !state.f[b.dataset.f];
     b.classList.toggle('on', state.f[b.dataset.f]);
     b.setAttribute('aria-pressed', state.f[b.dataset.f]);
+    state.limit = PAGE;
     draw();
   });
-  el('#vendor').onchange = e => { state.vendor = e.target.value; draw(); };
+  el('#vendor').onchange = e => { state.vendor = e.target.value; state.limit = PAGE; draw(); };
 
-  async function showDay(date) {
+  // Show one heatmap day, or with no date, every fixable CVE this year.
+  async function showDay(date = null) {
     all('#heat .hc').forEach(r => r.classList.toggle('sel', r.dataset.date === date));
-    el('#day-date').textContent = date;
+    el('#day-title').textContent = date ? `Published ${date}` : `Fix these now · ${year}`;
+    el('#show-all').hidden = !date;
+    el('.pn-ctl [data-f="fix"]').hidden = !date;  // every row already has a fix
     state.date = date;
-    const rows = index.days[date] ? await CVE.json(`critical/${date}.json`) : [];
+    state.sort = date ? (state.sort === 'date' ? 'tier' : state.sort) : 'date';
+    const rows = !date ? await CVE.json('critical/fixable.json')
+      : index.days[date] ? await CVE.json(`critical/${date}.json`) : [];
     if (state.date !== date) return;  // a later click won
-    rows.forEach(r => { r.tier = tier(r); r.vkey = (r.vendor || '').toLowerCase(); });
+    rows.forEach(r => { r.tier = tier(r); r.vkey = (r.vendor || '').toLowerCase(); r.date ??= date; });
     state.rows = rows;
+    state.limit = PAGE;
     state.open.clear();
 
     const vendors = new Map();
@@ -427,7 +453,8 @@ CVE.page(async (S) => {
     }
     draw();
   }
-  showDay(index.latest);
+  showDay();
+  el('#show-all').onclick = () => showDay();
 
   svg?.addEventListener('click', e => {
     const r = e.target.closest('.hc');

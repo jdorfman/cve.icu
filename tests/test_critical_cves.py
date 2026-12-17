@@ -110,6 +110,10 @@ def test_lists_kev_at_any_score_and_others_only_from_cvss_9(tmp_path: Path) -> N
     assert crit["pkg"] == {"eco": "npm", "name": "@acme/portal", "fixed": ["9.4.1", "10.0.2"]}
     assert "pkg" not in kev
 
+    # The opening table lists only rows with a fix, each tagged with its day.
+    fixable = json.loads((out / "critical" / "fixable.json").read_text())
+    assert fixable == [{"date": DAY, **crit}]
+
 
 def affected(*entries: dict) -> dict:
     return {"affected": [{"affectedData": list(entries)}]}
