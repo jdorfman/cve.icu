@@ -54,7 +54,6 @@
 .vec i{font:550 10.5px var(--sans);font-style:normal;padding:0 5px;border-radius:4px;
   background:var(--panel-2);border:1px solid var(--line);color:var(--dim)}
 .vec.worm i{color:var(--hot);border-color:color-mix(in srgb,var(--hot) 40%,var(--line))}
-.wk{display:block;max-width:18ch;white-space:normal}
 .ep{display:flex;align-items:center;gap:8px;justify-content:flex-end}
 .ep .g{width:36px;min-width:36px}
 .ep .g i{background:var(--warn)}
@@ -79,6 +78,11 @@
   border:1px solid var(--line);border-radius:8px;background:var(--panel-2);color:var(--fg);
   font:12.5px/1.55 var(--num);resize:vertical}
 .pdlg-foot{display:flex;justify-content:flex-end;gap:8px;padding:12px 16px 16px}
+.pager{display:flex;align-items:center;justify-content:flex-end;gap:12px;padding:12px 14px;
+  border-top:1px solid var(--line);font-size:13px;color:var(--dim)}
+.pager b{color:var(--fg);font-family:var(--num);font-weight:650}
+.pager .sep{color:var(--faint)}
+.pager .chip:disabled{opacity:.45;cursor:default}
 tr.grp td{background:var(--panel-2);cursor:pointer}
 tr.grp:hover td{background:var(--panel-3)}
 tr.grp .caret{display:inline-block;width:14px;color:var(--faint)}
@@ -112,8 +116,6 @@ tr.kid td:first-child{border-left:2px solid var(--line-2)}
 <nav class="nav" aria-label="Sections">
   <ul>
     <li><a href="index.html"    class="on" aria-current="page">Home</a></li>
-    <li><a href="cna.html"      >Publishers</a></li>
-    <li><a href="cpe.html"      >Products</a></li>
     <li><a href="about.html"    >About</a></li>
   </ul>
 </nav>
@@ -153,7 +155,7 @@ repositories with Sourcegraph's Agentic Batch Changes. Click a day on the heatma
     <h3 id="pdlg-h"></h3>
     <button class="pdlg-x" aria-label="Close">×</button>
   </form>
-  <p class="pdlg-sub">Paste this into <a href="https://sourcegraph.com/docs/agentic-batch-changes" target="_blank" rel="noopener">Agentic Batch Changes</a>
+  <p class="pdlg-sub">Paste this into <a href="https://sourcegraph.com/agentic-batch-changes" target="_blank" rel="noopener">Agentic Batch Changes</a>
     on your Sourcegraph instance. It plans the upgrade, tests it on one repository, then opens a changeset in each affected repository.</p>
   <textarea id="pdlg-text" readonly spellcheck="false" aria-label="Prompt"></textarea>
   <div class="pdlg-foot"><button type="button" class="chip on" id="pdlg-copy">Copy to clipboard</button></div>
@@ -206,13 +208,13 @@ CVE.page(async (S) => {
   };
   // Fix sits next to the CVE so the Prompt link shows without scrolling sideways.
   const COLS = [
-    ['Priority', 'tier'], ['Published', 'date'], ['CVE'], ['Fix'], ['Affected'], ['Weakness'],
+    ['Priority', 'tier'], ['Published', 'date'], ['CVE'], ['Fix'], ['Affected'],
     ['CVSS', 'cvss', 1], ['EPSS', 'epss', 1], ['KEV', 'kev']
   ];
 
   // date is null while the table shows every fixable CVE, or the heatmap day it shows.
-  const PAGE = 200;
-  const state = { date: null, rows: [], sort: 'date', f: { fix: true }, vendor: '', open: new Set(), limit: PAGE };
+  const PAGE = 20;
+  const state = { date: null, rows: [], sort: 'date', f: { fix: true }, vendor: '', open: new Set(), page: 0 };
   const day = d => new Date(`${d}T00:00`).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
   // The Published column only means something when the table spans several days.
   const cols = () => COLS.map((c, i) => i).filter(i => !(state.date && COLS[i][1] === 'date'));
@@ -298,7 +300,6 @@ CVE.page(async (S) => {
       fix,
       `<span class="aff" title="${esc(r.vendor)}">${esc(r.vendor)}${r.vendor_is_cna ? ' <span class="faint" title="No product data yet; this is the CVE publisher">(publisher)</span>' : ''}</span>
        ${r.product ? `<span class="aff sub2" title="${esc(r.product)}">${esc(r.product)}</span>` : ''}`,
-      r.cwe ? `<span class="wk" title="${esc(r.cwe)}">${esc(r.cwe_name || r.cwe)}</span>` : '<span class="faint">—</span>',
       `<span class="n">${r.cvss != null ? r.cvss.toFixed(1) : '—'}</span>
        <span class="ver">v${esc(r.cvss_version || '?')}</span>
        <span class="vec ${worm ? 'worm' : ''}" ${worm ? 'title="Reachable over the network with no login and no user action"' : ''}>${chips}</span>`,
@@ -349,25 +350,34 @@ CVE.page(async (S) => {
           <td><span class="caret">${open ? '▾' : '▸'}</span><b>${esc(best.vendor)}</b>
             <span class="faint">· ${g.length} CVEs${g[0].tier === 0 ? ` · ${g.filter(r => r.tier === 0).length} exploited` : ''}</span></td>
           <td><span class="faint">${g.filter(r => r.pkg).length} with a prompt · ${g.filter(r => r.fix_url).length} linked</span></td>
-          <td colspan="2"></td>
+          <td></td>
           <td class="num"><span class="n">${Math.max(...g.map(r => r.cvss ?? 0)).toFixed(1)}</span> <span class="ver">max</span></td>
           <td class="num"><span class="n">${(maxEpss * 100).toFixed(maxEpss < 0.1 ? 1 : 0)}%</span> <span class="ver">max</span></td>
           <td></td></tr>` +
           (open ? g.map(r => tr(r, 'kid')).join('') : '');
       });
     } else {
-      items = shown.slice(0, state.limit).map(r => tr(r));
+      items = shown.map(r => tr(r));
     }
-    // Drawing thousands of rows makes every filter click lag, so draw a page at a time.
-    const left = (f.group ? items.length : shown.length) - state.limit;
-    const more = left > 0 ? `<div class="exp"><button class="chip" id="more">Show ${fmt.n(Math.min(PAGE, left))} more · ${fmt.n(left)} left</button></div>` : '';
+    // 20 rows (or vendor groups) a page.
+    const pages = Math.max(1, Math.ceil(items.length / PAGE));
+    state.page = Math.min(state.page, pages - 1);
+    const from = state.page * PAGE, to = Math.min(from + PAGE, items.length);
+    const pager = pages > 1 ? `<div class="pager">
+      <button class="chip" data-pg="-1" ${state.page === 0 ? 'disabled' : ''}>‹ Previous</button>
+      <span>Page <b>${fmt.n(state.page + 1)}</b> of ${fmt.n(pages)} <span class="sep">·</span> ${fmt.n(from + 1)}–${fmt.n(to)} of ${fmt.n(items.length)}${f.group ? ' vendors' : ''}</span>
+      <button class="chip" data-pg="1" ${state.page === pages - 1 ? 'disabled' : ''}>Next ›</button></div>` : '';
 
     const host = el('#day-table');
     host.innerHTML = shown.length
-      ? `<div class="tw"><table>${head}<tbody>${items.slice(0, state.limit).join('')}</tbody></table></div>${more}`
+      ? `<div class="tw"><table>${head}<tbody>${items.slice(from, to).join('')}</tbody></table></div>${pager}`
       : '<div class="empty">Nothing matches these filters.</div>';
-    host.querySelectorAll('th[data-k]').forEach(th => th.onclick = () => { state.sort = th.dataset.k; state.limit = PAGE; draw(); });
-    el('#more')?.addEventListener('click', () => { state.limit += PAGE; draw(); });
+    host.querySelectorAll('th[data-k]').forEach(th => th.onclick = () => { state.sort = th.dataset.k; state.page = 0; draw(); });
+    host.querySelectorAll('.pager [data-pg]').forEach(b => b.onclick = () => {
+      state.page += Number(b.dataset.pg);
+      draw();
+      if (el('#day-h').getBoundingClientRect().top < 0) el('#day-h').scrollIntoView();
+    });
     host.querySelectorAll('tr.grp').forEach(row => row.onclick = () => {
       const k = row.dataset.g;
       state.open.has(k) ? state.open.delete(k) : state.open.add(k);
@@ -379,10 +389,10 @@ CVE.page(async (S) => {
     state.f[b.dataset.f] = !state.f[b.dataset.f];
     b.classList.toggle('on', state.f[b.dataset.f]);
     b.setAttribute('aria-pressed', state.f[b.dataset.f]);
-    state.limit = PAGE;
+    state.page = 0;
     draw();
   });
-  el('#vendor').onchange = e => { state.vendor = e.target.value; state.limit = PAGE; draw(); };
+  el('#vendor').onchange = e => { state.vendor = e.target.value; state.page = 0; draw(); };
 
   // Show one heatmap day, or with no date, every fixable CVE this year.
   async function showDay(date = null) {
@@ -397,7 +407,7 @@ CVE.page(async (S) => {
     if (state.date !== date) return;  // a later click won
     rows.forEach(r => { r.tier = tier(r); r.vkey = (r.vendor || '').toLowerCase(); r.date ??= date; });
     state.rows = rows;
-    state.limit = PAGE;
+    state.page = 0;
     state.open.clear();
 
     const vendors = new Map();
