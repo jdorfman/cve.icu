@@ -458,9 +458,9 @@
       }
     },
     "epss_summary": {
-      "epss_gt_0_1": 289,
-      "epss_gt_0_5": 34,
-      "epss_gt_0_9": 2
+      "epss_gt_0_1": 292,
+      "epss_gt_0_5": 33,
+      "epss_gt_0_9": 3
     }
   },
   "kev": {
@@ -526,11 +526,11 @@
         "count": 23
       },
       {
-        "name": "Symantec",
+        "name": "Novell",
         "count": 22
       },
       {
-        "name": "Novell",
+        "name": "Symantec",
         "count": 22
       },
       {
@@ -703,7 +703,7 @@
     ]
   },
   "processing_stats": {
-    "processed_at": "2026-10-01T09:54:55.120958",
+    "processed_at": "2026-12-17T06:00:31.378710",
     "data_source": "data/cache/nvd.json"
   }
 }

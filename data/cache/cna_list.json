@@ -64,7 +64,7 @@
     "shortName": "AMD",
     "cnaID": "CNA-2020-0013",
     "organizationName": "Advanced Micro Devices Inc.",
-    "scope": "AMD branded products and technologies only.",
+    "scope": "AMD branded products and technologies only. AMD does not evaluate, remediate, or issue CVE IDs for vulnerabilities that only affect End-of-Life/End-of-Support products and technologies.",
     "contact": [
       {
         "email": [
@@ -809,7 +809,7 @@
     "shortName": "Axis",
     "cnaID": "CNA-2021-0014",
     "organizationName": "Axis Communications AB",
-    "scope": "All products of Axis Communications AB and 2N including end-of-life/end-of-service products.",
+    "scope": "All products of Axis Communications AB including end-of-life/end-of-service products.",
     "contact": [
       {
         "email": [
@@ -1000,7 +1000,7 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://www.blackberry.com/us/en/services/blackberry-product-security-incident-response/report-an-issue/blackberry-coordinated-vulnerability-disclosure-policy"
+        "url": "https://www.blackberry.com/en/secure-communications/blackberry-coordinated-vulnerability-disclosure-policy"
       }
     ],
     "securityAdvisories": {
@@ -1156,8 +1156,8 @@
   {
     "shortName": "ca",
     "cnaID": "CNA-2017-0013",
-    "organizationName": "CA Technologies - A Broadcom Company",
-    "scope": "CA Technologies issues only. Note that Broadcom PSIRT handles all CA issues.",
+    "organizationName": "Broadcom",
+    "scope": "All Broadcom issues, except those covered by Brocade, VMware, or Symantec.",
     "contact": [
       {
         "email": [
@@ -1181,12 +1181,8 @@
       "alerts": [],
       "advisories": [
         {
-          "label": "Broadcom Enterprise Software Advisories",
-          "url": "https://support.broadcom.com/security-advisory/security-advisories-list.html?segment=ES"
-        },
-        {
-          "label": "Broadcom Mainframe Software Advisories",
-          "url": "https://support.broadcom.com/security-advisory/security-advisories-list.html?segment=MF"
+          "label": "Advisories",
+          "url": "https://support.broadcom.com/group/ecx/security-advisory"
         }
       ]
     },
@@ -1239,7 +1235,7 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://vuls.cert.org/confluence/display/Wiki/Vulnerability+Disclosure+Policy"
+        "url": "https://certcc.github.io/CERT-Guide-to-CVD/tutorials/coord_certcc/"
       }
     ],
     "securityAdvisories": {
@@ -1278,7 +1274,7 @@
     "shortName": "CERTVDE",
     "cnaID": "CNA-2020-0010",
     "organizationName": "CERT@VDE",
-    "scope": "<strong>Root Scope:</strong> Organizations that are cooperative partners of CERT@VDE.<br/><strong>CNA Scope:</strong> Products of CERT@VDE cooperative partners and brands listed at <a href='https://cert.vde.com/en/cna/' target='_blank'>https://cert.vde.com/en/cna/</a>. Also, industrial and infrastructure control systems (and its components) of European Union (EU) based vendors unless covered by the scope of another CNA.  Partners and brands include but are not limited to: ADS-TEC Industrial IT, Auma, sipos, Beckhoff, Bender, Bucher Automation, CLAAS, 365FarmNet, Satinfo, Carlo Gavazzi Controls, Codesys, DURAG GROUP, Draeger, Endress+Hauser, Euchner, Festo Didactic, Festo, Frauscher, GEA, HIMA, Harman, Helmholz, Hilscher, K4 DIGITAL, KEB, Krohne, Kuka, Lenze, BHN Services, MB connect line, Miele, Murrelektronik, PHOENIX CONTACT, Etherwan Systems, Innominate, Pepperl+Fuchs, Pilz, SMA, SWARCO, Trumpf, TRUMPF Laser, TRUMPF Werkzeugmaschinen, VARTA Storage, VEGA, WAGO, M&amp;M Software, Weidmueller, Welotec, Wiesemann &amp; Theis, ifm.",
+    "scope": "<strong>Root Scope:</strong> Organizations that are cooperative partners of CERT@VDE.<br/><strong>CNA Scope:</strong> Products of CERT@VDE cooperative partners and brands listed at <a href='https://certvde.com/en/cna/' target='_blank'>https://certvde.com/en/cna/</a>. Also, industrial and infrastructure control systems (and its components) of European Union (EU) based vendors unless covered by the scope of another CNA.  Partners and brands include but are not limited to: 365FarmNet, ads-tec Industrial IT, AML Anlagentechnik GmbH, Ark Vision Systems, AUMA, Aventus GmbH & CO. KG, AXA Entwicklungs- und Maschinenbau, Baade, Balluff, Beckhoff, BEHN+BATES, Bender, BHN Services, Br\u00fcckner, Bucher Automation, Carlo Gavazzi Automation, CLAAS, CODESYS, DMG MORI, Drehmo GmbH, DURAG GROUP, E-T-A, Endress+Hauser, Etherwan Systems, Euchner, Feige Filling GmbH, Festo, Festo Didactic, Frauscher, Garant Maschinenhandel GmbH, GEA, Grob, Harman, HAVER & BOECKER, HAVER & BOECKER NIAGARA, Haver Niagara GmbH, Haver Technologies (Tianjin) Ltd., Heidenhain, Helmholz, HERMLE, Hesse GmbH, Hilscher, HIMA, Hydac, iba, Ibau Hamburg Ingenieurgesellschaft Industriebau mbH, ifm, Indu-Sol, Innominate, Innomotics, INSEVIS, Janitza, JUMO, K4 DIGITAL, KEB, KEBA, Kendrion, KROHNE Messtechnik GmbH, Kuka, Lenze, Luetze, M&M Software, Major Europe S.A., Major Wire Industries Ltd., MB connect line, MBS, METTLER TOLEDO, Metz, Miele, Murrelektronik, Newtec Bag Palletizing S.A.S.U., Nexopart GmbH & Co. KG, o6 Automation, ORIGO SOLUTIONS AS, Pepperl+Fuchs, Phoenix Contact, Pilz, Pulsotronic, QUAT\u00b2RO, Satinfo, Sauter, SELLA CONTROLS, SIPOS Aktorik GmbH, SMA, Sommer GmbH, SWARCO, The Portland Company S.r.l., Trumpf, TRUMPF Laser, TRUMPF Werkzeugmaschinen, TURCK, VARTA Storage, VEGA, VMT, W.S. Tyler Canada Ltd., WAGO, Weidmueller, Weidm\u00fcller GTI Software GmbH, Welotec, Wiesemann & Theis, WIKA, Windm\u00f6ller & H\u00f6lscher, YACOUB, and Yaskawa.",
     "contact": [
       {
         "email": [
@@ -1287,7 +1283,12 @@
             "emailAddr": "info@cert.vde.com"
           }
         ],
-        "contact": [],
+        "contact": [
+          {
+            "label": "Report a Vulnerability",
+            "url": "https://certvde.com/en/service/report-a-vulnerability/"
+          }
+        ],
         "form": []
       }
     ],
@@ -1295,7 +1296,7 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://cert.vde.com/en/more/certvde/disclosure-policy/"
+        "url": "https://certvde.com/en/about-us/disclosure-policy/"
       }
     ],
     "securityAdvisories": {
@@ -1303,7 +1304,7 @@
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://cert.vde.com/en-us/advisories"
+          "url": "https://certvde.com/en/advisories/"
         }
       ]
     },
@@ -1992,7 +1993,7 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://www.libreoffice.org/about-us/security"
+        "url": "https://www.libreoffice.org/security/"
       }
     ],
     "securityAdvisories": {
@@ -2000,7 +2001,7 @@
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://www.libreoffice.org/about-us/security/advisories/"
+          "url": "https://www.libreoffice.org/security-info/"
         }
       ]
     },
@@ -2343,7 +2344,7 @@
         },
         {
           "label": "Security Advisories",
-          "url": "https://www.esri.com/arcgis-blog/?s=#&amp;products=trust-arcgis"
+          "url": "https://www.esri.com/arcgis-blog/tag/cve"
         }
       ]
     },
@@ -2428,12 +2429,11 @@
         "organizationName": "n/a"
       },
       "type": [
-        "Vendor",
-        "Researcher"
+        "Vendor"
       ],
       "TLR": {
-        "shortName": "mitre",
-        "organizationName": "MITRE Corporation"
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
       },
       "roles": [
         {
@@ -2473,7 +2473,7 @@
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://my.f5.com/manage/s/new-updated-articles#sort=%40f5_updated_published_date%20descending&amp;f:@f5_document_type=[Security%20Advisory]&amp;periodFilter=4&amp;dateField=0"
+          "url": "https://my.f5.com/manage/s/new-updated-articles#f-f5_document_type=Security%20Advisory&aq=%40f5_updated_published_date%20%3E%3D%20now-90d%20OR%20%40f5_original_published_date%20%3E%3D%20now-90d"
         }
       ]
     },
@@ -2676,13 +2676,13 @@
     "shortName": "flexera",
     "cnaID": "CNA-2017-0004",
     "organizationName": "Flexera Software LLC",
-    "scope": "All Flexera products, and vulnerabilities discovered by Secunia Research that are not in another CNA\u2019s scope.",
+    "scope": "All Flexera, Revenera, and Snow Software products, and vulnerabilities discovered by Secunia Research that are not in another CNA\u2019s scope.",
     "contact": [
       {
         "email": [
           {
             "label": "Email",
-            "emailAddr": "psirt-cna@flexerasoftware.com"
+            "emailAddr": "security-info.flexera.com"
           }
         ],
         "contact": [],
@@ -2701,7 +2701,7 @@
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://community.flexera.com/t5/FlexNet-Publisher-Knowledge-Base/tkb-p/FNP-Knowledge/label-name/vulnerability"
+          "url": "https://security-info.flexera.com/"
         }
       ]
     },
@@ -3512,7 +3512,7 @@
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://support.hcl-software.com/community?id=community_forum&amp;sys_id=038a2b921b7bb34c77761fc58d4bcb0d"
+          "url": "https://support.hcl-software.com/community?id=community_forum&sys_id=038a2b921b7bb34c77761fc58d4bcb0d"
         }
       ]
     },
@@ -3616,7 +3616,7 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://publisher.hitachienergy.com/preview?DocumentID=9AKK107991A7713&amp;LanguageCode=en&amp;DocumentPartId=&amp;Action=Launch"
+        "url": "https://publisher.hitachienergy.com/preview?DocumentID=9AKK107991A7713&LanguageCode=en&DocumentPartId=&Action=Launch"
       }
     ],
     "securityAdvisories": {
@@ -3958,7 +3958,12 @@
             "emailAddr": "security-officer@isc.org"
           }
         ],
-        "contact": [],
+        "contact": [
+          {
+            "label": "Contact",
+            "url": "https://www.isc.org"
+          }
+        ],
         "form": []
       }
     ],
@@ -3974,7 +3979,7 @@
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://kb.isc.org/docs/aa-01020"
+          "url": "https://kb.isc.org/docs/all-bind-advisories"
         }
       ]
     },
@@ -5045,7 +5050,7 @@
     "shortName": "mitre",
     "cnaID": "CNA-1999-0001",
     "organizationName": "MITRE Corporation",
-    "scope": "All vulnerabilities, and Open Source software product vulnerabilities, not already covered by a CNA listed on this website.",
+    "scope": "<strong>Top-Level Root Hierarchy:</strong> Roots, CNA-LRs, and CNAs formally assigned to the MITRE TL-Root hierarchy, including global, cross-sector, and other participants assigned through CVE Program processes.<br/><strong>CNA-LR Scope:</strong> All vulnerabilities, and Open Source software product vulnerabilities, not already covered by a CNA listed on this website.",
     "contact": [
       {
         "email": [],
@@ -5126,7 +5131,7 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://www.mitsubishielectric.com/en/psirt/disclosurepolicy/index.html"
+        "url": "https://www.mitsubishielectric.com/psirt/disclosurepolicy/index.html"
       }
     ],
     "securityAdvisories": {
@@ -5134,7 +5139,7 @@
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://www.mitsubishielectric.com/en/psirt/vulnerability/index.html"
+          "url": "https://www.mitsubishielectric.com/psirt/vulnerability/index.html"
         }
       ]
     },
@@ -5684,16 +5689,16 @@
     "country": "USA"
   },
   {
-    "shortName": "NLOK",
+    "shortName": "GEN",
     "cnaID": "CNA-2020-0016",
-    "organizationName": "NortonLifeLock Inc.",
-    "scope": "All NortonLifeLock product issues only.",
+    "organizationName": "Gen Digital Inc.",
+    "scope": "All Gen Digital products and websites.",
     "contact": [
       {
         "email": [
           {
             "label": "Email",
-            "emailAddr": "security@nortonlifelock.com"
+            "emailAddr": "security@gendigital.com"
           }
         ],
         "contact": [],
@@ -5704,7 +5709,7 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://www.nortonlifelock.com/content/dam/nortonlifelock/pdfs/other-resources/guidelines-for-security-vulnerability-reporting-and-response-en.pdf"
+        "url": "https://www.gendigital.com/us/en/contact-us/report-a-potential-security-vulnerability/"
       }
     ],
     "securityAdvisories": {
@@ -5712,7 +5717,7 @@
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://us.norton.com/support/tools/security-advisories.html"
+          "url": "https://www.gendigital.com/us/en/contact-us/security-advisories/"
         }
       ]
     },
@@ -6385,8 +6390,8 @@
   {
     "shortName": "OTRS",
     "cnaID": "CNA-2019-0015",
-    "organizationName": "OTRS AG",
-    "scope": "Vulnerabilities for OTRS and ((OTRS)) Community Edition and modules only.",
+    "organizationName": "EasyVista-OTRS GmbH",
+    "scope": "Vulnerabilities affecting the products, their security-relevant components, and functionality developed and maintained by companies within the EasyVista Group, including: <br/><br/><strong>OTRS</strong> - OTRS and features developed and maintained by OTRS GmbH; OTRS container distribution bundle, including container images customized, configured, or maintained by OTRS GmbH; OTRS SaaS and platform components developed and operated by OTRS GmbH; and security-relevant functionality and integrations developed and maintained by OTRS GmbH.<br/><br/><strong>EasyVista</strong> - EV Service Manager; EV Service Apps; EV Self Help; EV Observe; EV Digital Experience Monitoring; EV Reach; and EV Discovery.",
     "contact": [
       {
         "email": [
@@ -6401,9 +6406,14 @@
     ],
     "disclosurePolicy": [
       {
-        "label": "Policy",
+        "label": "OTRS GmbH Policy",
         "language": "",
-        "url": "https://otrs.com/vulnerability-disclosure-policy"
+        "url": "https://otrs.com/vulnerability-disclosure-policy/"
+      },
+      {
+        "label": "EasyVista Policy",
+        "language": "",
+        "url": "https://www.easyvista.com/vulnerability-disclosure-policy/"
       }
     ],
     "securityAdvisories": {
@@ -6499,7 +6509,7 @@
     "shortName": "Patchstack",
     "cnaID": "CNA-2021-0025",
     "organizationName": "Patchstack",
-    "scope": "Vulnerabilities in third-party products discovered by Patchstack and Patchstack Bug Bounty program unless covered by the scope of another CNA.",
+    "scope": "Vulnerabilities in third-party PHP and JavaScript software discovered by Patchstack and researchers participating in the Patchstack Bug Bounty Program.",
     "contact": [
       {
         "email": [
@@ -7319,19 +7329,27 @@
     "shortName": "schneider",
     "cnaID": "CNA-2017-0009",
     "organizationName": "Schneider Electric",
-    "scope": "All Schneider Electric products, including Proface, APC, and Eurotherm.",
+    "scope": "Products supported by Schneider Electric and its affiliates, including products branded Schneider Electric or any other brands owned or controlled by Schneider Electric (such as but not limited to APC, Eliwell, Proface, ProLeit, Lauritz Knudsen Electrical & Automation, etc.), excluding Aveva and RIB products.",
     "contact": [
       {
         "email": [
           {
-            "label": "Email",
+            "label": "Email \u2013 Schneider Electric & Affiliates",
             "emailAddr": "cpcert@se.com"
+          },
+          {
+            "label": "Email \u2013 Lauritz Knudsen Electrical & Automation",
+            "emailAddr": "LK-EA-CERT@LK-EA.com"
           }
         ],
         "contact": [
           {
-            "label": "Schneider Electric security contact page",
-            "url": "https://www.se.com/ww/en/work/support/cybersecurity/report-a-vulnerability.jsp"
+            "label": "Report Vulnerability \u2013 Schneider Electric",
+            "url": "https://www.se.com/ww/en/work/support/cybersecurity/report-a-vulnerability/"
+          },
+          {
+            "label": "Report Vulnerability \u2013 Lauritz Knudsen Electrical & Automation",
+            "url": "https://www.lk-ea.com/services/cybersecurity/support-portal"
           }
         ],
         "form": []
@@ -7397,7 +7415,7 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://sick.com/psirt"
+        "url": " https://www.sick.com/de/de/product-security-incident-response-team-psirt/vulnerability-disclosure-policy/s/psirt-policy"
       }
     ],
     "securityAdvisories": {
@@ -7405,7 +7423,7 @@
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://sick.com/psirt#advisories"
+          "url": "https://www.sick.com/de/de/product-security-incident-response-team-psirt/security-advisories/s/psirt-advisories"
         }
       ]
     },
@@ -7494,16 +7512,16 @@
     "country": "Germany"
   },
   {
-    "shortName": "SWI",
+    "shortName": "Semtech",
     "cnaID": "CNA-2020-0015",
-    "organizationName": "Sierra Wireless Inc.",
-    "scope": "Sierra Wireless products only.",
+    "organizationName": "Semtech Corporation",
+    "scope": "All Semtech products (including Sierra Wireless products) only.",
     "contact": [
       {
         "email": [
           {
             "label": "Email",
-            "emailAddr": "security@sierrawireless.com"
+            "emailAddr": " security@semtech.com"
           }
         ],
         "contact": [],
@@ -7514,7 +7532,7 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://www.sierrawireless.com/company/iot-device-security/report-an-issue/"
+        "url": "https://www.semtech.com/company/security/report-vulnerability"
       }
     ],
     "securityAdvisories": {
@@ -7522,7 +7540,7 @@
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://www.sierrawireless.com/company/iot-device-security/security-bulletins/"
+          "url": "https://www.semtech.com/company/security/security-bulletins"
         }
       ]
     },
@@ -7956,62 +7974,6 @@
     "country": "Spain"
   },
   {
-    "shortName": "Splunk",
-    "cnaID": "CNA-2019-0012",
-    "organizationName": "Splunk Inc.",
-    "scope": "Splunk products only.",
-    "contact": [
-      {
-        "email": [
-          {
-            "label": "Email",
-            "emailAddr": "prodsec@splunk.com"
-          }
-        ],
-        "contact": [],
-        "form": []
-      }
-    ],
-    "disclosurePolicy": [
-      {
-        "label": "Policy",
-        "language": "",
-        "url": "https://www.splunk.com/page/securityportal"
-      }
-    ],
-    "securityAdvisories": {
-      "alerts": [],
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://www.splunk.com/page/securityportal"
-        }
-      ]
-    },
-    "resources": [],
-    "CNA": {
-      "isRoot": false,
-      "root": {
-        "shortName": "n/a",
-        "organizationName": "n/a"
-      },
-      "type": [
-        "Vendor"
-      ],
-      "TLR": {
-        "shortName": "mitre",
-        "organizationName": "MITRE Corporation"
-      },
-      "roles": [
-        {
-          "helpText": "",
-          "role": "CNA"
-        }
-      ]
-    },
-    "country": "USA"
-  },
-  {
     "shortName": "suse",
     "cnaID": "CNA-2014-0003",
     "organizationName": "SUSE",
@@ -8425,7 +8387,7 @@
     "shortName": "Tcpdump",
     "cnaID": "CNA-2020-0003",
     "organizationName": "Tcpdump Group",
-    "scope": "Tcpdump and Libpcap only.",
+    "scope": "Tcpdump and libpcap only. Vulnerabilities in other software will be considered on a case-by-case basis only, if the software is closely related to packet capture and analysis, and is not in the scope of another CNA.",
     "contact": [
       {
         "email": [
@@ -8775,19 +8737,14 @@
         "email": [
           {
             "label": "Email",
-            "emailAddr": "cve@usom.gov.tr"
+            "emailAddr": "cve@siberguvenlik.gov.tr"
           }
         ],
         "contact": [
           {
-            "label": "Report a Vulnerability (Turkish)",
-            "language": "Turkish",
-            "url": "https://www.usom.gov.tr/zafiyet"
-          },
-          {
-            "label": "Report a Vulnerability (English)",
-            "language": "English",
-            "url": "https://www.usom.gov.tr/en/vulnerability"
+            "label": "Report a Vulnerability",
+            "language": "",
+            "url": "https://siberguvenlik.gov.tr/cve-bilgilendirme"
           }
         ],
         "form": []
@@ -8795,23 +8752,18 @@
     ],
     "disclosurePolicy": [
       {
-        "label": "Policy (Turkish)",
-        "language": "Turkish",
-        "url": "https://www.usom.gov.tr/zafiyet-bildirim-politikasi"
-      },
-      {
-        "label": "Policy (English)",
-        "language": "English",
-        "url": "https://www.usom.gov.tr/en/vulnerability-disclosure-policy"
+        "label": "Policy",
+        "language": "",
+        "url": "https://siberguvenlik.gov.tr/cve-bilgilendirme"
       }
     ],
     "securityAdvisories": {
       "alerts": [],
       "advisories": [
         {
-          "label": "Advisories (Turkish)",
-          "language": "Turkish",
-          "url": "https://www.usom.gov.tr/bildirim"
+          "label": "Advisories",
+          "language": "",
+          "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri"
         }
       ]
     },
@@ -9138,7 +9090,7 @@
     "shortName": "Wordfence",
     "cnaID": "CNA-2021-0022",
     "organizationName": "Wordfence",
-    "scope": "WordPress Plugins, Themes, and Core Vulnerabilities discovered by, or reported to, the Wordfence/Defiant team.",
+    "scope": "WordPress Plugins, Themes, and Core Vulnerabilities discovered by, or reported to, the Wordfence/Defiant team. Also, vulnerabilities in third-party software discovered by the Wordfence/Defiant team that are not in another CNA\u2019s scope.",
     "contact": [
       {
         "email": [
@@ -10206,7 +10158,7 @@
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://product.m-files.com/security-advisories/"
+          "url": "https://empower.m-files.com/security-advisories"
         }
       ]
     },
@@ -10294,7 +10246,7 @@
     "shortName": "NCSC.ch",
     "cnaID": "CNA-2021-0040",
     "organizationName": "Switzerland National Cyber Security Centre (NCSC)",
-    "scope": "Switzerland Government Common Vulnerability Program.",
+    "scope": "Vulnerabilities in software reported to the NCSC-CH for coordinated disclosure, which are not in another CNA's scope.",
     "contact": [
       {
         "email": [
@@ -10311,7 +10263,7 @@
       {
         "label": "Policy",
         "language": "English",
-        "url": "https://www.ncsc.admin.ch/ncsc/en/home/infos-fuer/infos-it-spezialisten/themen/schwachstelle-melden.html"
+        "url": ""
       }
     ],
     "securityAdvisories": {
@@ -10319,7 +10271,7 @@
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://www.ncsc.admin.ch/ncsc/en/home/infos-fuer/infos-it-spezialisten/themen/schwachstelle-melden/advisories.html"
+          "url": "https://www.bacs.admin.ch/en/cve-records"
         }
       ]
     },
@@ -10367,7 +10319,7 @@
       {
         "label": "Policy",
         "language": "English",
-        "url": "https://corp.mediatek.com/vulnerability-disclosure-policy"
+        "url": "https://www.mediatek.com/vulnerability-disclosure-policy"
       }
     ],
     "securityAdvisories": {
@@ -10375,7 +10327,7 @@
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://corp.mediatek.com/product-security-bulletin"
+          "url": "https://www.mediatek.com/product-security-bulletin"
         }
       ]
     },
@@ -10471,62 +10423,6 @@
       ]
     },
     "country": "France"
-  },
-  {
-    "shortName": "GovTech_CSG",
-    "cnaID": "CNA-2021-0044",
-    "organizationName": "Government Technology Agency of Singapore Cyber Security Group (GovTech CSG)",
-    "scope": "Vulnerabilities discovered by GovTech CSG only that are not in another CNA\u2019s scope.",
-    "contact": [
-      {
-        "email": [
-          {
-            "label": "Email",
-            "emailAddr": "cve_disclosure@tech.gov.sg"
-          }
-        ],
-        "contact": [],
-        "form": []
-      }
-    ],
-    "disclosurePolicy": [
-      {
-        "label": "Policy",
-        "language": "English",
-        "url": "https://govtech-csg.github.io/security-advisories/disclosure-policy"
-      }
-    ],
-    "securityAdvisories": {
-      "alerts": [],
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://govtech-csg.github.io/security-advisories/advisories"
-        }
-      ]
-    },
-    "resources": [],
-    "CNA": {
-      "isRoot": false,
-      "root": {
-        "shortName": "n/a",
-        "organizationName": "n/a"
-      },
-      "type": [
-        "Researcher"
-      ],
-      "TLR": {
-        "shortName": "mitre",
-        "organizationName": "MITRE Corporation"
-      },
-      "roles": [
-        {
-          "helpText": "",
-          "role": "CNA"
-        }
-      ]
-    },
-    "country": "Singapore"
   },
   {
     "shortName": "Yugabyte",
@@ -11063,7 +10959,7 @@
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://siliconlabs.force.com/s/alert/Alert__c/00B1M000009sQ4R"
+          "url": "https://community.silabs.com/s/alert/Alert__c/00B1M000009sQ4R"
         }
       ]
     },
@@ -11430,67 +11326,6 @@
     "country": "Switzerland"
   },
   {
-    "shortName": "OpenBMC",
-    "cnaID": "CNA-2021-0066",
-    "organizationName": "The OpenBMC Project",
-    "scope": "Vulnerabilities related to the repositories maintained by the OpenBMC project.",
-    "contact": [
-      {
-        "email": [
-          {
-            "label": "Email",
-            "emailAddr": "openbmc-security@lists.ozlabs.org"
-          }
-        ],
-        "contact": [],
-        "form": []
-      }
-    ],
-    "disclosurePolicy": [
-      {
-        "label": "Policy",
-        "language": "",
-        "url": "https://github.com/openbmc/openbmc/wiki/Security-working-group"
-      }
-    ],
-    "securityAdvisories": {
-      "alerts": [],
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://github.com/openbmc/openbmc/issues?utf8=%E2%9C%93&q=Security+Advisory"
-        },
-        {
-          "label": "Advisories",
-          "url": "https://github.com/openbmc/openbmc/security/advisories"
-        }
-      ]
-    },
-    "resources": [],
-    "CNA": {
-      "isRoot": false,
-      "root": {
-        "shortName": "n/a",
-        "organizationName": "n/a"
-      },
-      "type": [
-        "Vendor",
-        "Open Source"
-      ],
-      "TLR": {
-        "shortName": "mitre",
-        "organizationName": "MITRE Corporation"
-      },
-      "roles": [
-        {
-          "helpText": "",
-          "role": "CNA"
-        }
-      ]
-    },
-    "country": "USA"
-  },
-  {
     "shortName": "DIVD",
     "cnaID": "CNA-2022-0001",
     "organizationName": "Dutch Institute for Vulnerability Disclosure (DIVD)",
@@ -11530,18 +11365,18 @@
         "shortName": "n/a",
         "organizationName": "n/a"
       },
+      "type": [
+        "Researcher"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
       "roles": [
         {
           "helpText": "",
           "role": "CNA"
         }
-      ],
-      "TLR": {
-        "shortName": "mitre",
-        "organizationName": "MITRE Corporation"
-      },
-      "type": [
-        "Researcher"
       ]
     },
     "country": "Netherlands"
@@ -12317,18 +12152,18 @@
         "shortName": "n/a",
         "organizationName": "n/a"
       },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
       "roles": [
         {
           "helpText": "",
           "role": "CNA"
         }
-      ],
-      "TLR": {
-        "shortName": "mitre",
-        "organizationName": "MITRE Corporation"
-      },
-      "type": [
-        "Vendor"
       ]
     },
     "country": "Germany"
@@ -12410,19 +12245,15 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://knowledge.hitachivantara.com/Security/Hitachi_Vantara_Vulnerability_Disclosure_Policy"
+        "url": "https://www.hitachivantara.com/en-us/security#section-vulnerability-disclosure-policy"
       }
     ],
     "securityAdvisories": {
       "alerts": [],
       "advisories": [
         {
-          "label": "Advisories 1",
-          "url": "https://www.hitachi.com/hirt/security/security.html"
-        },
-        {
-          "label": "Advisories 2",
-          "url": "https://knowledge.hitachivantara.com/Security"
+          "label": "Advisories",
+          "url": "https://knowledge.hitachivantara.com/portal/app/portlets/results/viewsolution.jsp?solutionid=241403050017684"
         },
         {
           "label": "Known Vulnerability Updates",
@@ -12734,18 +12565,18 @@
         "shortName": "n/a",
         "organizationName": "n/a"
       },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
       "roles": [
         {
           "helpText": "",
           "role": "CNA"
         }
-      ],
-      "TLR": {
-        "shortName": "mitre",
-        "organizationName": "MITRE Corporation"
-      },
-      "type": [
-        "CERT"
       ]
     },
     "country": "Netherlands"
@@ -13053,7 +12884,7 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://rockwellautomation.custhelp.com/app/answers/answer_view/a_id/1136474"
+        "url": "https://www.rockwellautomation.com/en-us/company/about-us/legal-notices/vulnerability-policy.html..html"
       }
     ],
     "securityAdvisories": {
@@ -13061,7 +12892,7 @@
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://rockwellautomation.custhelp.com/app/answers/answer_view/a_id/54102"
+          "url": "https://www.rockwellautomation.com/en-us/trust-center/security-advisories.html"
         }
       ]
     },
@@ -13213,7 +13044,7 @@
         "email": [
           {
             "label": "Email",
-            "emailAddr": "CyberarkLabs@Cyberark.com"
+            "emailAddr": "dl-IdentitySecurityLab@paloaltonetworks.com"
           }
         ],
         "contact": [],
@@ -13421,18 +13252,18 @@
         "shortName": "n/a",
         "organizationName": "n/a"
       },
+      "type": [
+        "CERT"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
       "roles": [
         {
           "helpText": "",
           "role": "CNA"
         }
-      ],
-      "TLR": {
-        "shortName": "mitre",
-        "organizationName": "MITRE Corporation"
-      },
-      "type": [
-        "CERT"
       ]
     },
     "country": "Slovak Republic"
@@ -14092,7 +13923,7 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://grafana.com/security.txt"
+        "url": "https://grafana.com/legal/report-a-security-issue/"
       }
     ],
     "securityAdvisories": {
@@ -14453,7 +14284,7 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://checkmk.com/responsible-disclosure-policy"
+        "url": "https://checkmarx.com/zero/disclosure-policy/"
       }
     ],
     "securityAdvisories": {
@@ -14462,7 +14293,7 @@
         {
           "label": "Advisories",
           "language": "",
-          "url": "https://checkmk.com/werks"
+          "url": "https://checkmarx.com/zero/vulnerabilities/"
         }
       ]
     },
@@ -15991,7 +15822,7 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://www.blacklanternsecurity.com/cna.html"
+        "url": "https://www.blacklanternsecurity.com/disclosure-policy/"
       }
     ],
     "securityAdvisories": {
@@ -16159,7 +15990,7 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://docs.temporal.io/temporal-technologies-inc-security"
+        "url": "https://temporal.io/security"
       }
     ],
     "securityAdvisories": {
@@ -16167,7 +15998,7 @@
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://docs.temporal.io/temporal-technologies-inc-security"
+          "url": "https://trust.temporal.io/"
         }
       ]
     },
@@ -16376,18 +16207,18 @@
         "shortName": "n/a",
         "organizationName": "n/a"
       },
+      "type": [
+        "CERT"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
       "roles": [
         {
           "helpText": "",
           "role": "CNA"
         }
-      ],
-      "TLR": {
-        "shortName": "mitre",
-        "organizationName": "MITRE Corporation"
-      },
-      "type": [
-        "CERT"
       ]
     },
     "country": "Finland"
@@ -16757,7 +16588,7 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://support.google.com/product-documentation/answer/13658251?hl=en&amp;ref_topic=12974021&amp;sjid=11464995960873540884-NA"
+        "url": "https://support.google.com/product-documentation/answer/13658251?hl=en&ref_topic=12974021&sjid=11464995960873540884-NA"
       }
     ],
     "securityAdvisories": {
@@ -16765,7 +16596,7 @@
       "advisories": [
         {
           "label": "Nest Advisories",
-          "url": "https://support.google.com/product-documentation/topic/12974021?hl=en&amp;ref_topic=10123615&amp;sjid=5419128013624043298-NA"
+          "url": "https://support.google.com/product-documentation/topic/12974021?hl=en&ref_topic=10123615&sjid=5419128013624043298-NA"
         },
         {
           "label": "Pixel Advisories",
@@ -17138,18 +16969,18 @@
         "shortName": "n/a",
         "organizationName": "n/a"
       },
+      "type": [
+        "CERT"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
       "roles": [
         {
           "helpText": "",
           "role": "CNA"
         }
-      ],
-      "TLR": {
-        "shortName": "mitre",
-        "organizationName": "MITRE Corporation"
-      },
-      "type": [
-        "CERT"
       ]
     },
     "country": "Poland"
@@ -17158,7 +16989,7 @@
     "shortName": "CISA",
     "cnaID": "CNA-2023-0047",
     "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)",
-    "scope": "<strong>Top-Level Root Scope:</strong> Vulnerabilities that are (1) reported to or observed by CISA and (2) affect critical infrastructure, U.S. civilian government, industrial control systems, or medical devices, and (3) are not covered by another CNA\u2019s scope.<br/><strong>ADP Scope:</strong> View scope <a href='/ProgramOrganization/ADPs#ActiveAdps'>here</a>.",
+    "scope": "<strong>Top-Level Root Hierarchy:</strong> Roots, CNA-LRs, and CNAs formally assigned to the CISA TL-Root hierarchy, including organizations associated with CISA\u2019s U.S. civilian government, critical infrastructure, industrial control systems, and medical-device mission, as agreed through CVE Program processes.<br/><strong>ADP Scope:</strong> View scope <a href='/ProgramOrganization/ADPs#ActiveAdps'>here</a>.",
     "contact": [
       {
         "email": [],
@@ -17364,8 +17195,8 @@
     "CNA": {
       "isRoot": false,
       "root": {
-        "shortName": "redhat",
-        "organizationName": "Red Hat, Inc."
+        "shortName": "n/a",
+        "organizationName": "n/a"
       },
       "type": [
         "Researcher"
@@ -17441,10 +17272,10 @@
     "country": "USA"
   },
   {
-    "shortName": "PureStorage",
+    "shortName": "Everpure",
     "cnaID": "CNA-2023-0052",
-    "organizationName": "Pure Storage, Inc.",
-    "scope": "Pure Storage products only.",
+    "organizationName": "Everpure, Inc.",
+    "scope": "Everpure (formerly Pure Storage, Inc.) products only.",
     "contact": [
       {
         "email": [
@@ -17461,7 +17292,7 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://support.purestorage.com/Pure_Security/Product_Security_Policy"
+        "url": "https://support.purestorage.com/bundle/m_product_security_policy/page/Employee_Handbooks/Technical_Services/PSIRT/topics/concept/c_pure_storage_vulnerability_reporting_and_disclosure_policy.html"
       }
     ],
     "securityAdvisories": {
@@ -17951,7 +17782,7 @@
     "shortName": "Canon_EMEA",
     "cnaID": "CNA-2023-0061",
     "organizationName": "Canon EMEA",
-    "scope": "Products, services, and solutions developed by Canon EMEA, Canon USA Inc., and those from Canon Production Printing, IRIS, NT-ware, Onyx Graphics Inc., and Therefore Corporation, which are not under the Canon Brand.",
+    "scope": "Products, services, and solutions developed by Canon EMEA, Canon USA Inc., and those from IRIS, NT-ware, Onyx Graphics Inc., and Therefore Corporation, which are not under the Canon Brand.",
     "contact": [
       {
         "email": [
@@ -19732,13 +19563,17 @@
     "shortName": "ENISA",
     "cnaID": "CNA-2024-0008",
     "organizationName": "EU Agency for Cybersecurity (ENISA)",
-    "scope": "<strong>Root Scope:</strong> European Union (EU) member states/EU authorities, EU CSIRTs network members, and cooperative partners under ENISA\u2019s mandate as well as other CNAs who choose ENISA as their Root.<br/><br/><strong>CNA Scope:</strong> Vulnerabilities in information technology (IT) products discovered by European Union (EU) Computer Security Incident Response Teams (CSIRTs) or reported to EU CSIRTs for coordinated disclosure, as long as they do not fall under a CNA with a more specific scope.",
+    "scope": "<strong>Top-Level Root Hierarchy:</strong> Roots, CNA-LRs, and CNAs onboarded by or assigned to the ENISA TL-Root hierarchy, including European, cross-sector, and other participants assigned through CVE Program processes.<br/><br/><strong>CNA-LR Scope:</strong> Vulnerabilities in information technology (IT) products discovered by European Union (EU) Computer Security Incident Response Teams (CSIRTs) or reported to ENISA or to EU CSIRTs for coordinated disclosure, unless covered by another CNA.",
     "contact": [
       {
         "email": [
           {
             "label": "Email",
             "emailAddr": "vuln@enisa.europa.eu"
+          },
+          {
+            "label": "Email",
+            "emailAddr": "cve-program@enisa.europa.eu"
           }
         ],
         "contact": [
@@ -19772,27 +19607,27 @@
     },
     "resources": [],
     "CNA": {
-      "isRoot": false,
+      "isRoot": true,
       "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Consortium"
+      ],
+      "TLR": {
         "shortName": "n/a",
         "organizationName": "n/a"
       },
       "roles": [
         {
-          "helpText": "",
-          "role": "Root"
+          "helpText": "reports to CVE Board",
+          "role": "Top-Level Root"
         },
         {
-          "helpText": "",
-          "role": "CNA"
+          "helpText": "reports to ENISA TL-Root",
+          "role": "CNA-LR"
         }
-      ],
-      "TLR": {
-        "shortName": "mitre",
-        "organizationName": "MITRE Corporation"
-      },
-      "type": [
-        "Consortium"
       ]
     },
     "country": "Greece"
@@ -19993,6 +19828,10 @@
     "securityAdvisories": {
       "alerts": [],
       "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.fsec.or.kr/bbs/1009"
+        },
         {
           "label": "Advisories",
           "url": "https://www.fsec.or.kr/bbs/1010"
@@ -20534,16 +20373,16 @@
     "country": "Japan"
   },
   {
-    "shortName": "rami.io",
+    "shortName": "pretix",
     "cnaID": "CNA-2024-0023",
-    "organizationName": "rami.io GmbH",
-    "scope": "All rami.io GmbH products and open source projects, including pretix, official pretix plugins and apps, and Venueless.",
+    "organizationName": "pretix GmbH",
+    "scope": "All pretix GmbH products and open source projects, including pretix, official pretix plugins and apps, and Venueless.",
     "contact": [
       {
         "email": [
           {
             "label": "Email",
-            "emailAddr": "security@rami.io"
+            "emailAddr": "security@pretix.eu"
           }
         ],
         "contact": [],
@@ -20554,7 +20393,7 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://rami.io/security/disclosure/"
+        "url": "https://docs.pretix.eu/trust/security/disclosure/"
       }
     ],
     "securityAdvisories": {
@@ -20562,7 +20401,7 @@
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://rami.io/security/advisories/"
+          "url": "https://pretix.eu/about/en/security"
         }
       ]
     },
@@ -20964,7 +20803,7 @@
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://me.n-able.com/s/global-search/%40uri#t=All&amp;sort=relevancy&amp;f:@repositorytype=[Security_Advisory]"
+          "url": "https://me.n-able.com/s/global-search/%40uri#t=All&sort=relevancy&f:@repositorytype=[Security_Advisory]"
         }
       ]
     },
@@ -22141,7 +21980,7 @@
         "email": [
           {
             "label": "Email",
-            "emailAddr": "security@imgtec.com"
+            "emailAddr": "product.security@imgtec.com"
           }
         ],
         "contact": [],
@@ -22832,7 +22671,7 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://www.asus.com/content/asus-product-security-advisory/"
+        "url": "https://www.asus.com/security-advisory/#vdp"
       }
     ],
     "securityAdvisories": {
@@ -23523,21 +23362,21 @@
     "CNA": {
       "isRoot": false,
       "root": {
-        "shortName": "redhat",
-        "organizationName": "Red Hat, Inc."
-      },
-      "type": [
-        "Researcher"
-      ],
-      "TLR": {
-        "shortName": "mitre",
-        "organizationName": "MITRE Corporation"
+        "shortName": "n/a",
+        "organizationName": "n/a"
       },
       "roles": [
         {
           "helpText": "",
           "role": "CNA"
         }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Researcher"
       ]
     },
     "country": "Australia"
@@ -23619,7 +23458,7 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://static.omnissa.com/uploads/omnissa-external-vulnerability-response-and-remediation-policy.pdf"
+        "url": "https://www.omnissa.com/omnissa-external-vulnerability-response-and-remediation-policy/"
       }
     ],
     "securityAdvisories": {
@@ -25125,10 +24964,10 @@
     "country": "USA"
   },
   {
-    "shortName": "TQtC",
+    "shortName": "Qt",
     "cnaID": "CNA-2025-0016",
-    "organizationName": "The Qt Company",
-    "scope": "All supported The Qt Company products.",
+    "organizationName": "Qt Group",
+    "scope": "All supported Qt Group products. Excludes third-party redistributions and downstream packaging of Qt open source releases not published by Qt Group.",
     "contact": [
       {
         "email": [
@@ -25153,7 +24992,7 @@
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://wiki.qt.io/List_of_known_vulnerabilities_in_Qt_products"
+          "url": "https://www.qt.io/security-advisories"
         }
       ]
     },
@@ -26097,62 +25936,6 @@
     "country": "USA"
   },
   {
-    "shortName": "FERMAX",
-    "cnaID": "CNA-2025-0032",
-    "organizationName": "Fermax Technologies SLU",
-    "scope": "Vulnerabilities discovered in the services and applications of the MeetMe and DuoxMe products that are not covered by another CNA\u2019s scope.",
-    "contact": [
-      {
-        "email": [
-          {
-            "label": "Email",
-            "emailAddr": "security@fermax.com"
-          }
-        ],
-        "contact": [],
-        "form": []
-      }
-    ],
-    "disclosurePolicy": [
-      {
-        "label": "Policy",
-        "language": "",
-        "url": "https://www.fermax.com/legal/en/vulnerability-management-policy"
-      }
-    ],
-    "securityAdvisories": {
-      "alerts": [],
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://www.fermax.com/security-advisories"
-        }
-      ]
-    },
-    "resources": [],
-    "CNA": {
-      "isRoot": false,
-      "root": {
-        "shortName": "INCIBE",
-        "organizationName": "Spanish National Cybersecurity Institute, S.A. (INCIBE)"
-      },
-      "type": [
-        "Vendor"
-      ],
-      "TLR": {
-        "shortName": "mitre",
-        "organizationName": "MITRE Corporation"
-      },
-      "roles": [
-        {
-          "helpText": "",
-          "role": "CNA"
-        }
-      ]
-    },
-    "country": "Spain"
-  },
-  {
     "shortName": "Altium",
     "cnaID": "CNA-2025-0033",
     "organizationName": "Altium",
@@ -26639,8 +26422,8 @@
     "CNA": {
       "isRoot": false,
       "root": {
-        "shortName": "redhat",
-        "organizationName": "Red Hat, Inc."
+        "shortName": "n/a",
+        "organizationName": "n/a"
       },
       "type": [
         "Researcher"
@@ -26659,16 +26442,16 @@
     "country": "Australia"
   },
   {
-    "shortName": "Software",
+    "shortName": "Antenna",
     "cnaID": "CNA-2025-0042",
-    "organizationName": "Software.com",
-    "scope": "Software.com issues only.",
+    "organizationName": "Antenna",
+    "scope": "Antenna issues only.",
     "contact": [
       {
         "email": [
           {
             "label": "Email",
-            "emailAddr": "security_team@software.com"
+            "emailAddr": "security_team@antenna.dev"
           }
         ],
         "contact": [],
@@ -26679,7 +26462,7 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://www.software.com/security/vulnerability-reporting"
+        "url": "https://antenna.dev/security/reporting"
       }
     ],
     "securityAdvisories": {
@@ -26687,7 +26470,7 @@
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://www.software.com/security/advisories"
+          "url": "https://antenna.dev/security/advisories"
         }
       ]
     },
@@ -26791,7 +26574,7 @@
       {
         "label": "Policy",
         "language": "",
-        "url": "https://trust.commvault.com/resources?s=vwnojdk0a0vsbx0qknnb&amp;name=vulnerability-disclosure-policy#689bba5cdc60fd4597bfd694"
+        "url": "https://trust.commvault.com/resources?s=vwnojdk0a0vsbx0qknnb&name=vulnerability-disclosure-policy#689bba5cdc60fd4597bfd694"
       }
     ],
     "securityAdvisories": {
@@ -26831,7 +26614,7 @@
     "shortName": "AxxonSoft",
     "cnaID": "CNA-2025-0045",
     "organizationName": "AxxonSoft Limited",
-    "scope": "AxxonSoft products and solutions, GRUNDIG security products, and C-WERK software solutions.",
+    "scope": "AxxonSoft products and solutions, Abetechs GmbH products and solutions (GRUNDIG security products, and C-WERK software solutions).",
     "contact": [
       {
         "email": [
@@ -27094,18 +26877,18 @@
         "shortName": "n/a",
         "organizationName": "n/a"
       },
+      "type": [
+        "Bug Bounty Provider"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
       "roles": [
         {
           "helpText": "",
           "role": "CNA"
         }
-      ],
-      "TLR": {
-        "shortName": "mitre",
-        "organizationName": "MITRE Corporation"
-      },
-      "type": [
-        "Bug Bounty Provider"
       ]
     },
     "country": "France"
@@ -27848,5 +27631,5989 @@
       ]
     },
     "country": "USA"
+  },
+  {
+    "shortName": "FERMAX",
+    "cnaID": "CNA-2025-0063",
+    "organizationName": "Fermax Technologies SLU",
+    "scope": "Vulnerabilities discovered in the services and applications of the MeetMe and DuoxMe products that are not covered by another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@fermax.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.fermax.com/legal/en/vulnerability-management-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.fermax.com/security-advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "INCIBE",
+        "organizationName": "Spanish National Cybersecurity Institute, S.A. (INCIBE)"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Spain"
+  },
+  {
+    "shortName": "Hackrate",
+    "cnaID": "CNA-2026-0001",
+    "organizationName": "Hackrate Kft.",
+    "scope": "Vulnerabilities that are discovered, validated, and coordinated through the Hackrate Ethical Hacking Platform, including: software, web applications, APIs, and cloud services; vulnerabilities validated and triaged by our internal security team; and findings disclosed under our coordination that are not in another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "cve-coordination@hckrt.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://hckrt.com/vdp/disclosure-guidelines"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.hckrt.com/hacktivity"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "icscert",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) Industrial Control Systems (ICS)"
+      },
+      "type": [
+        "Bug Bounty Provider"
+      ],
+      "TLR": {
+        "shortName": "CISA",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Hungary"
+  },
+  {
+    "shortName": "NIBEGroup",
+    "cnaID": "CNA-2026-0002",
+    "organizationName": "NIBE Group",
+    "scope": "Products, services, and solutions developed or sold by NIBE Industrier AB or any of its subsidiaries; open-source projects owned by NIBE Industrier AB or any of its subsidiaries; vulnerabilities in third-party products used by NIBE Industrier AB or any of its subsidiaries which are outside the scope of another CNA; and subsidiaries of NIBE Industrier AB are listed on <a href='https://www.nibe.com' target='_blank'>https://www.nibe.com</a>.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "vulnerability@nibegroup.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://vdp.nibegroup.com"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://vdp.nibegroup.com"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "icscert",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) Industrial Control Systems (ICS)"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "CISA",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Sweden"
+  },
+  {
+    "shortName": "Vantive",
+    "cnaID": "CNA-2026-0003",
+    "organizationName": "Vantive",
+    "scope": "Vantive\u2019s commercially available products only.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "global.corp.product.security@vantive.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.vantive.com/contact-support/security-updates"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.vantive.com/contact-support/security-updates"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "icscert",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) Industrial Control Systems (ICS)"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "CISA",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "ByteDance",
+    "cnaID": "CNA-2026-0004",
+    "organizationName": "ByteDance, Ltd.",
+    "scope": "ByteDance issues only.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "src@bytedance.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://bytedance.larkoffice.com/docx/DmandP3o9oEQBdx0fkycqMHNnPd"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://src.bytedance.com/announcement"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor",
+        "Open Source"
+      ]
+    },
+    "country": "China"
+  },
+  {
+    "shortName": "Nintendo",
+    "cnaID": "CNA-2026-0005",
+    "organizationName": "Nintendo Co., Ltd.",
+    "scope": "System vulnerabilities regarding the Nintendo Switch 2, Nintendo Switch, Nintendo Switch Lite, and vulnerabilities regarding Nintendo Switch 2 and Nintendo Switch applications for which Nintendo is the publisher worldwide.",
+    "contact": [
+      {
+        "email": [],
+        "contact": [
+          {
+            "label": "Nintendo HackerOne page",
+            "url": "https://hackerone.com/nintendo"
+          }
+        ],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.nintendo.com/jp/security-advisories/en/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.nintendo.com/jp/security-advisories/en/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "jpcert",
+        "organizationName": "JPCERT/CC"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Japan"
+  },
+  {
+    "shortName": "TCL_Smart_Terminal",
+    "cnaID": "CNA-2026-0006",
+    "organizationName": "TCL Electronics Holdings Limited",
+    "scope": "TCL smart TV, smart pad, and mobile phone devices only. Projects listed on <a href='https://github.com/TclSecLab/CNA/blob/main/README_EN.md' target='_blank'>https://github.com/TclSecLab/CNA/blob/main/README_EN.md</a>.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@tcl.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://github.com/TclSecLab/CNA/blob/main/TSRC%20Disclosure%20Policy.md"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories 1",
+          "url": "https://src.tcl.com/en/noticeList"
+        },
+        {
+          "label": "Advisories 2",
+          "url": "https://github.com/TclSecLab/CNA"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor"
+      ]
+    },
+    "country": "China"
+  },
+  {
+    "shortName": "CODRA",
+    "cnaID": "CNA-2026-0007",
+    "organizationName": "CODRA",
+    "scope": "CODRA\u2019s products and related services.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "secure.panorama@codra.net"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://my.codra.net/en-gb/messages/csirt-disclosure-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://my.codra.net/en-gb/csirt"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "icscert",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) Industrial Control Systems (ICS)"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "CISA",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "France"
+  },
+  {
+    "shortName": "PRJBLK",
+    "cnaID": "CNA-2026-0008",
+    "organizationName": "Project Black",
+    "scope": "Vulnerabilities discovered by Project Black that are not within another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "cve@projectblack.io"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://projectblack.io/blog/vulnerability-disclosure-policy/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://projectblack.io/blog/tag/advisory/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Researcher"
+      ]
+    },
+    "country": "Australia"
+  },
+  {
+    "shortName": "DTEX",
+    "cnaID": "CNA-2026-0009",
+    "organizationName": "DTEX Systems, Inc.",
+    "scope": "All DTEX products, including DTEX Forwarder for Mac, DTEX Forwarder for Linux, DTEX Forwarder for Windows, and DTEX platform including DTEX Analytics Server.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "vulnerability-disclosure@dtexsystems.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://advisories.dtexsystems.com/vulnerability-disclosure-policy.pdf"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://advisories.dtexsystems.com"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor",
+        "Hosted Service"
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "Vestel",
+    "cnaID": "CNA-2026-0010",
+    "organizationName": "Vestel Electronics Industry & Trade Co.",
+    "scope": "Vestel-owned brands and products only.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "psirt@vestel.com.tr"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://vestelinternational.com/en/vulnerability-disclose-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://vestelinternational.com/security-advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor"
+      ]
+    },
+    "country": "T\u00fcrkiye"
+  },
+  {
+    "shortName": "JupiterOne",
+    "cnaID": "CNA-2026-0011",
+    "organizationName": "JupiterOne, Inc.",
+    "scope": "All JupiterOne open source and commercial products.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@jupiterone.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.jupiterone.com/legal-and-security-hub"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://docs.jupiterone.io/release-notes/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "icscert",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) Industrial Control Systems (ICS)"
+      },
+      "type": [
+        "Vendor",
+        "Hosted Service",
+        "Researcher"
+      ],
+      "TLR": {
+        "shortName": "CISA",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "cygence",
+    "cnaID": "CNA-2026-0012",
+    "organizationName": "Cygence Pty Ltd",
+    "scope": "Issues in third-party products identified by, or reported, to Cygence, unless covered by the scope of another CNA.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "cve@cygence.com.au"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.cygence.com.au/disclosure-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.cygence.com.au/vulnerability-disclosures"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Researcher"
+      ]
+    },
+    "country": "Australia"
+  },
+  {
+    "shortName": "TuranSec",
+    "cnaID": "CNA-2026-0013",
+    "organizationName": "Turan Security",
+    "scope": "Vulnerabilities discovered through independent research conducted by TuranSec to products and projects that are not CNAs themselves.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@turansec.uz"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://cve.turansec.uz/disclosure"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://cve.turansec.uz/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Researcher"
+      ]
+    },
+    "country": "Uzbekistan"
+  },
+  {
+    "shortName": "BombadilSystems",
+    "cnaID": "CNA-2026-0014",
+    "organizationName": "Bombadil Systems LLC",
+    "scope": "Vulnerabilities in third-party software discovered by Bombadil Systems that are not in another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "cve@bombadil.systems"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://bombadil.systems/disclosure.html"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://bombadil.systems/advisories.html"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Researcher"
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "Cribl",
+    "cnaID": "CNA-2026-0015",
+    "organizationName": "Cribl, Inc.",
+    "scope": "Vulnerabilities identified in Cribl products, and vulnerabilities discovered by, or reported to, Cribl that are not in another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [],
+        "contact": [
+          {
+            "label": "Cribl contact page",
+            "url": "https://cribl.io/vulnerability-disclosure-program/"
+          }
+        ],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://cribl.io/vulnerability-disclosure-program/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://trust.cribl.io/notifications"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "icscert",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) Industrial Control Systems (ICS)"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "CISA",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "HDFG",
+    "cnaID": "CNA-2026-0016",
+    "organizationName": "The HDF Group",
+    "scope": "All HDF software including HDF5, HDF4, HSDS, HDFView.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@hdfgroup.org"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": " https://github.com/HDFGroup/hdf5/security/policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://github.com/HDFGroup/hdf5/security/advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "redhat",
+        "organizationName": "Red Hat, Inc."
+      },
+      "type": [
+        "Open Source"
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "FB",
+    "cnaID": "CNA-2026-0017",
+    "organizationName": "Fujifilm Business Innovation Corp.",
+    "scope": "Fuji Xerox and FUJIFILM Business Innovation products such as multifunction devices, printers, production printers, software, and cloud services.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "dgi-fb_vulnerability_report@fujifilm.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.fujifilm.com/fbglobal/eng/company/quality/vdp"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.fujifilm.com/fbglobal/eng/company/quality/product_security/vulnerability"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "jpcert",
+        "organizationName": "JPCERT/CC"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor"
+      ]
+    },
+    "country": "Japan"
+  },
+  {
+    "shortName": "Acer",
+    "cnaID": "CNA-2026-0018",
+    "organizationName": "Acer Inc.",
+    "scope": "Acer issues only.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "vulnerability@acer.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.acer.com/us-en/support/security-advisory"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.acer.com/us-en/support/security-advisory"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor"
+      ]
+    },
+    "country": "Taiwan"
+  },
+  {
+    "shortName": "Canva",
+    "cnaID": "CNA-2026-0019",
+    "organizationName": "Canva",
+    "scope": "All Canva products, including open-source software published and maintained by Canva, as well as vulnerabilities in third-party software discovered by Canva that are not in another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@canva.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.canva.com/security/vulnerability-disclosure/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://trust.canva.com/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor",
+        "Open Source",
+        "Researcher"
+      ]
+    },
+    "country": "Australia"
+  },
+  {
+    "shortName": "QCI",
+    "cnaID": "CNA-2026-0020",
+    "organizationName": "Quanta Computer, Inc.",
+    "scope": "Quanta Computer PSIRT products and services only.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "PSIRT@quantatw.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.quantatw.com/Quanta/english/product/sec_process.aspx"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.quantatw.com/Quanta/english/product/qci_sec.aspx"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor"
+      ]
+    },
+    "country": "Taiwan"
+  },
+  {
+    "shortName": "SNOW",
+    "cnaID": "CNA-2026-0021",
+    "organizationName": "Snowflake",
+    "scope": "Snowflake products, including those of its subsidiaries, and vulnerabilities in third-party software that are discovered by, or reported to, Snowflake that are not within another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@snowflake.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://hackerone.com/snowflake?type=team"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.snowflake.com/en/why-snowflake/snowflake-security-hub/security-bulletins/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor"
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "FTI",
+    "cnaID": "CNA-2026-0022",
+    "organizationName": "Fsas Technologies",
+    "scope": "Fsas Technologies (a Fujitsu company) in the Europe/EMEA region only.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "FsasTech-PSIRT@fujitsu.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://security.eu.fsastech.com"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://security.eu.fsastech.com"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor"
+      ]
+    },
+    "country": "Germany"
+  },
+  {
+    "shortName": "Synopsys",
+    "cnaID": "CNA-2026-0023",
+    "organizationName": "Synopsys, Inc.",
+    "scope": "All Synopsys products and technologies only.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "psirt@synopsys.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.synopsys.com/company/legal/vulnerability-disclosure-policy.html"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.synopsys.com/company/legal/vulnerability-disclosure-policy/advisories.html"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor"
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "Entrust",
+    "cnaID": "CNA-2026-0024",
+    "organizationName": "Entrust Corporation",
+    "scope": "All products under the following brand names: Entrust, Datacard, Entrust Datacard, nCipher, Onfido, Hytrust, SafeLayer, Antelop, Evidos, SMS Passcode.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@entrust.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.entrust.com/legal-compliance/security#responsibledisclosure"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.entrust.com/knowledgebase/content-type/security-advisory"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "icscert",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) Industrial Control Systems (ICS)"
+      },
+      "type": [
+        "Vendor",
+        "Hosted Service"
+      ],
+      "TLR": {
+        "shortName": "CISA",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "CSAI",
+    "cnaID": "CNA-2026-0025",
+    "organizationName": "Cloud Security Alliance",
+    "scope": "Vulnerabilities in software developed and maintained by the Cloud Security Alliance (github.com/CloudSecurityAlliance/*).",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "cve-mgmt@cloudsecurityalliance.org"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://github.com/CloudSecurityAlliance/csa-product-security/blob/main/docs/vulnerability-disclosure-policy.md"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://labs.cloudsecurityalliance.org/advisories/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor"
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "OAI",
+    "cnaID": "CNA-2026-0026",
+    "organizationName": "OpenAI",
+    "scope": "<strong>CNA Scope:</strong> Vulnerabilities in OpenAI installed software including desktop apps, mobile apps, and SDKs only.<br/><br/><strong><a href='/Resources/Roles/Cnas/FrontierAiResearcherCNAsPilot.pdf' target='_blank'>Frontier AI Researcher CVE Numbering Authorities (CNAs) Pilot</a> Scope:</strong> Vulnerabilities discovered by OpenAI that are not within another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@openai.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://openai.com/policies/openai-cve-assignment-policy/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://trust.openai.com/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor",
+        "AI Researcher (Frontier AI Researcher CVE Numbering Authorities (CNAs) Pilot)"
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "CIRCL",
+    "cnaID": "CNA-2026-0027",
+    "organizationName": "Computer Incident Response Center Luxembourg (CIRCL)",
+    "scope": "Vulnerability assignment related to vulnerability coordination in Luxembourg, which may include reports on software, products, hardware, or services submitted to CIRCL in its role as the national authority for vulnerability coordination in Luxembourg and within the CSIRTs network.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "info@circl.lu"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.circl.lu/pub/coordinated-vulnerability-disclosure/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://vulnerability.circl.lu/search?assigner=CIRCL"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "CERT"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Luxembourg"
+  },
+  {
+    "shortName": "Ygreky",
+    "cnaID": "CNA-2026-0028",
+    "organizationName": "Ygreky SASU",
+    "scope": "All Ygreky products and infrastructure, and vulnerabilities discovered by, or reported to, Ygreky that are not covered by the scope of another CNA.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "vulns@ygreky.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://ygreky.com/disclosure-policy/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://ygreky.com/security-advisories/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor",
+        "Researcher",
+        "Open Source",
+        "Bug Bounty Provider"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "France"
+  },
+  {
+    "shortName": "OCD",
+    "cnaID": "CNA-2026-0029",
+    "organizationName": "Orange Cyberdefense",
+    "scope": "Orange Cyberdefense branded products and technologies, unless embedded component or software covered by the scope of another CNA; as well as vulnerabilities in third-party software discovered by Orange Cyberdefense that are not in another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "vulnerability@orangecyberdefense.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.orangecyberdefense.com/global/vulnerability-disclosure-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://advisories.orangecyberdefense.com/advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "CERT",
+        "Vendor",
+        "Researcher"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "France"
+  },
+  {
+    "shortName": "gvision-it",
+    "cnaID": "CNA-2026-0030",
+    "organizationName": "GVision Italia S.r.l.",
+    "scope": "Vulnerabilities affecting EU-certified and EU-hardened firmware, software components, and related services distributed and maintained by GVision Italia. This includes firmware variants modified, certified, and maintained by GVision Italia for the European market; associated software components, configuration tools, and update mechanisms under GVision Italia responsibility; and, public-facing services and portals operated by GVision Italia related to device management and security. This scope explicitly excludes products or firmware versions not modified or maintained by GVision Italia.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@gvision.it"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://gvision.it/security-policy/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://gvision.it/security-advisories/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Italy"
+  },
+  {
+    "shortName": "BAE",
+    "cnaID": "CNA-2026-0031",
+    "organizationName": "BAE Systems, Inc.",
+    "scope": "All products of BAE Systems.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "vulnerability@baesystems.us"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.baesystems.com/en-us/vulnerability-disclosure"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.geospatialexploitationproducts.com/socet-gxp/vulnerabilities-disclosure/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "icscert",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) Industrial Control Systems (ICS)"
+      },
+      "type": [
+        "Hosted Service"
+      ],
+      "TLR": {
+        "shortName": "CISA",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "Hologic",
+    "cnaID": "CNA-2026-0032",
+    "organizationName": "Hologic, Inc.",
+    "scope": "Hologic products.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "CoordinatedVulnerability@hologic.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.hologic.com/security/coordinated-vulnerability-disclosure-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.hologic.com/support/usa/breast-skeletal-products-cybersecurity"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "icscert",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) Industrial Control Systems (ICS)"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "CISA",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "Airlock",
+    "cnaID": "CNA-2026-0033",
+    "organizationName": "Airlock by Ergon",
+    "scope": "Airlock issues only: Airlock SaaS, Airlock Identity and Access Management (IAM), Airlock Gateway, and Airlock Microgateway.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@airlock.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.airlock.com/security-advisories"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.airlock.com/security-advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor"
+      ]
+    },
+    "country": "Switzerland"
+  },
+  {
+    "shortName": "ThinkstAppliedResearch",
+    "cnaID": "CNA-2026-0034",
+    "organizationName": "Thinkst Applied Research",
+    "scope": "Thinkst Applied Research\u2019s products only.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@thinkst.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://help.canary.tools/hc/en-gb/articles/10895067088925"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://canary.tools/security-advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor"
+      ]
+    },
+    "country": "South Africa"
+  },
+  {
+    "shortName": "eclypsium",
+    "cnaID": "CNA-2026-0035",
+    "organizationName": "Eclypsium, Inc.",
+    "scope": "All software created and distributed by Eclypsium, as well as vulnerabilities discovered by, or reported to, Eclypsium that are not in another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "advisories@eclypsium.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://eclypsium.com/vulnerability-disclosure-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://eclypsium.com/advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "icscert",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) Industrial Control Systems (ICS)"
+      },
+      "type": [
+        "Vendor",
+        "Researcher"
+      ],
+      "TLR": {
+        "shortName": "CISA",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "Cynet",
+    "cnaID": "CNA-2026-0036",
+    "organizationName": "Cynet Security Inc.",
+    "scope": "Vulnerabilities in Cynet Security products and services, including the Cynet Platform (formerly marketed as Cynet360 and All in One), endpoint agents (Windows, macOS, Linux), Cynet-managed APIs, web applications, and internet-facing infrastructure operated by Cynet Security.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "responsible-disclosure@cynet.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.cynet.com/cynet-responsible-disclosure-policy/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://cynet.com/security-advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor"
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "linqi",
+    "cnaID": "CNA-2026-0037",
+    "organizationName": "linqi GmbH",
+    "scope": "Vulnerabilities in linqi products only.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@linqi.de"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://linqi.help/en/reference/security/vulnerability-disclosure-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://linqi.help/en/reference/security/security-advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor"
+      ]
+    },
+    "country": "Germany"
+  },
+  {
+    "shortName": "OMICRON",
+    "cnaID": "CNA-2026-0038",
+    "organizationName": "OMICRON electronics",
+    "scope": "OMICRON electronics issues only.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "product.security@omicronenergy.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.omicronenergy.com/security/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.omicronenergy.com/security/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "icscert",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) Industrial Control Systems (ICS)"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "CISA",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Austria"
+  },
+  {
+    "shortName": "IQSIGHT",
+    "cnaID": "CNA-2026-0039",
+    "organizationName": "IQSIGHT B.V.",
+    "scope": "All IQSIGHT (formerly Bosch Building Technology - Video Systems) products including end-of-life products.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "psirt@iqsight.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.iqsight.com/en/support/product-security/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.iqsight.com/en/support/product-security/vulnerability-report/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Netherlands"
+  },
+  {
+    "shortName": "systemd",
+    "cnaID": "CNA-2026-0040",
+    "organizationName": "The systemd project",
+    "scope": "All components from the systemd project, including systemd, udev, systemd-journald, systemd-resolved, systemd-boot, systemd-stub, mkosi, and other components maintained on <a href='https://github.com/systemd' target='_blank'>https://github.com/systemd</a>.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "systemd-security@redhat.com"
+          }
+        ],
+        "contact": [
+          {
+            "label": "Report a Vulnerability page",
+            "url": "https://github.com/systemd/systemd/security/advisories/new"
+          }
+        ],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://github.com/systemd/systemd/security/policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://github.com/systemd/systemd/security/advisories?state=published"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "redhat",
+        "organizationName": "Red Hat, Inc."
+      },
+      "type": [
+        "Vendor",
+        "Open Source"
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Germany"
+  },
+  {
+    "shortName": "Secur0",
+    "cnaID": "CNA-2026-0041",
+    "organizationName": "Secur0",
+    "scope": "Vulnerabilities identified by Secur0 or third parties in the programs listed at <a href='https://app.secur0.com/programs' target='_blank'>https://app.secur0.com/programs</a>.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "cna@secur0.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://secur0.com/en/vulnerability-disclosure"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://secur0.com/en/cna/cve-list"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "INCIBE",
+        "organizationName": "Spanish National Cybersecurity Institute, S.A. (INCIBE)"
+      },
+      "type": [
+        "Bug Bounty Provider"
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Spain"
+  },
+  {
+    "shortName": "sirius",
+    "cnaID": "CNA-2026-0042",
+    "organizationName": "Sirius Computer, Inc.",
+    "scope": "Sirius branded products, managed systems, and software projects only.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "cve-coordination@sirius.computer"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://sirius.computer/security-disclosure-policy/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://sirius.computer/security-disclosure-policy/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor"
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "Verizon",
+    "cnaID": "CNA-2026-0043",
+    "organizationName": "Verizon",
+    "scope": "All Verizon products and services.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "cve-coordination@verizon.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://github.com/Verizon/cve"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://github.com/Verizon/cve"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "icscert",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) Industrial Control Systems (ICS)"
+      },
+      "type": [
+        "Vendor",
+        "Hosted Service",
+        "Open Source",
+        "Researcher"
+      ],
+      "TLR": {
+        "shortName": "CISA",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "VulNow",
+    "cnaID": "CNA-2026-0044",
+    "organizationName": "VulNow",
+    "scope": "Vulnerabilities observed by, discovered by, or reported to VulNow that are not in another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "cvd@vul.now"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://vul.now/cvd"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://vul.now/precve"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Researcher"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Netherlands"
+  },
+  {
+    "shortName": "Bull",
+    "cnaID": "CNA-2026-0045",
+    "organizationName": "Bull SAS",
+    "scope": "Products and technologies branded by Bull and its subsidiaries, unless covered by the scope of another CNA, as well as vulnerabilities in third-party software and hardware discovered by Bull and its subsidiaries that are not in another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "dl-psirt@bull.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://myatos.my.site.com/psmcustomer/s/article/Responsible-Disclosure?language=en_US"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://myatos.my.site.com/psmcustomer/s/topic/0TObD0000000XonWAE/psirt?language=en_US"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "France"
+  },
+  {
+    "shortName": "illumos",
+    "cnaID": "CNA-2026-0046",
+    "organizationName": "The illumos project",
+    "scope": "The illumos project\u2019s <a href='https://code.illumos.org/plugins/gitiles/illumos-gate' target='_blank'>illumos-gate repository</a> and related downstream distributions such as <a href='https://openindiana.org' target='_blank'>OpenIndiana</a>, <a href='https://wiki.smartos.org' target='_blank'>SmartOS</a>, and <a href='https://omnios.org' target='_blank'>OmniOS</a>.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@illumos.org"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://illumos.org/docs/security/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://illumos.org/docs/security/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "redhat",
+        "organizationName": "Red Hat, Inc."
+      },
+      "type": [
+        "Open Source"
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "tuxcare",
+    "cnaID": "CNA-2026-0047",
+    "organizationName": "Tuxcare Inc.",
+    "scope": "Vulnerabilities in products developed, maintained, and distributed by TuxCare, including TuxCare Extended Lifecycle Support (ELS) and TuxCare SecureChain for OSS.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "cve-coordination@tuxcare.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://tuxcare.com/vulnerability-reporting/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://tuxcare.com/cve-tracker/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor",
+        "Open Source"
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "HDS",
+    "cnaID": "CNA-2026-0048",
+    "organizationName": "HDS a.s.",
+    "scope": "Vulnerabilities in products developed, maintained, or distributed by HDS and vulnerabilities in third party components if they affect HDS products and HDS is responsible for their integration.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "product.security@hds.sk"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.hds.sk/cybersecurity-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.hds.sk/cybersecurity-policy"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Slovak Republic"
+  },
+  {
+    "shortName": "AISLE",
+    "cnaID": "CNA-2026-0049",
+    "organizationName": "AISLE Incorporated",
+    "scope": "All AISLE products as well as vulnerabilities discovered in third-party software not covered by other CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@aisle.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://aisle.com/vulnerability-disclosure"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://aisle.com/cve-discoveries"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor",
+        "Researcher"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Netherlands"
+  },
+  {
+    "shortName": "Scality",
+    "cnaID": "CNA-2026-0050",
+    "organizationName": "Scality SA",
+    "scope": "All Scality-branded software products developed, maintained, and distributed by Scality, including but not limited to Scality RING, Scality ARTESCA, and Autonomous Data Infrastructure (ADI) products. The scope includes all versions of these products currently under active support, as well as legacy versions unless otherwise specified in the Scality Vulnerability Disclosure Policy.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@scality.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.scality.com/legal/scality-vulnerability-disclosure-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.scality.com/security-advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "France"
+  },
+  {
+    "shortName": "Anthropic",
+    "cnaID": "CNA-2026-0052",
+    "organizationName": "Anthropic, PBC",
+    "scope": "<strong>CNA Scope:</strong> Vulnerabilities in software, services, and open-source projects developed, maintained, or distributed by Anthropic. This includes Claude Code, Claude Desktop, browser extensions, the Model Context Protocol (MCP) SDKs and reference servers, Anthropic API client SDKs, and related developer tooling published under the Anthropic, anthropic-experimental, and modelcontextprotocol GitHub organizations.<br/><br/><strong><a href='/Resources/Roles/Cnas/FrontierAiResearcherCNAsPilot.pdf' target='_blank'>Frontier AI Researcher CVE Numbering Authorities (CNAs) Pilot</a> Scope:</strong> Vulnerabilities discovered by Anthropic that are not within another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security-cna@anthropic.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Disclosure Policy",
+        "language": "",
+        "url": "https://www.anthropic.com/responsible-disclosure-policy"
+      },
+      {
+        "label": "AI Researcher Disclosure Policy",
+        "language": "",
+        "url": "https://www.anthropic.com/coordinated-vulnerability-disclosure"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Security Advisories",
+          "url": "https://trust.anthropic.com/resources#6a44049fd659a87d0068f0c5"
+        },
+        {
+          "label": "CVD Program Advisories",
+          "url": "https://red.anthropic.com/2026/cvd/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor",
+        "AI Researcher (Frontier AI Researcher CVE Numbering Authorities (CNAs) Pilot)"
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "hsi",
+    "cnaID": "CNA-2026-0053",
+    "organizationName": "Haverford Systems, Inc.",
+    "scope": "All products for Haverford Systems brands, PTZOptics and HuddleCamHD (supported products and end-of-life/end-of-service products), as well as vulnerabilities in third-party software discovered by Haverford Systems that are not in another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "psirt@havsys.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://psirt.havsys.com/disclosure-policy.pdf"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://ptzoptics.com/known-vulnerabilities-and-fixes/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "icscert",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) Industrial Control Systems (ICS)"
+      },
+      "type": [
+        "Vendor",
+        "Researcher"
+      ],
+      "TLR": {
+        "shortName": "CISA",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "NCSC",
+    "cnaID": "CNA-2026-0054",
+    "organizationName": "NATO Cyber Security Centre",
+    "scope": "Vulnerabilities in commercial off-the-shelf software (COTS) selected for inclusion in the NATO Approved Software List (A2SL) that are not in the scope of another CNA.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "pentest@ncia.nato.int"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://github.com/NCSC-Assess/Disclosure-Policy/blob/main/policy.md"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://github.com/NCSC-Assess/Advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Researcher"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Belgium"
+  },
+  {
+    "shortName": "postiz",
+    "cnaID": "CNA-2026-0055",
+    "organizationName": "Postiz",
+    "scope": "Postiz products and projects only including: the core repository for postiz-app (github.com/gitroomhq/postiz-app); all gitroomhq repositories that are official components, tooling, or integrations of Postiz; official Postiz container images published under gitroomhq on GHCR; official Postiz CLI tools and NPM packages (NPM org: @postiz); Postiz-Cloud related infrastructure and services. (API, Frontend, Configurations etc.); and plugins for Postiz maintained within the gitroomhq organization.",
+    "contact": [
+      {
+        "email": [],
+        "contact": [
+          {
+            "label": "Postiz Security Contact page",
+            "url": "https://postiz.gadvisory.org/request"
+          }
+        ],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Disclosure Policy",
+        "language": "",
+        "url": "https://github.com/gitroomhq/postiz-app/blob/main/SECURITY.md"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://postiz.gadvisory.org/advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor",
+        "Open Source",
+        "Hosted Service"
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "Syncro",
+    "cnaID": "CNA-2026-0056",
+    "organizationName": "Syncro Soft SRL",
+    "scope": "All Syncro Soft SRL products, including Oxygen XML suite of products, published on <a href='https://www.oxygenxml.com' target='_blank'>https://www.oxygenxml.com</a> including end-of-life/end-of-service products.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@oxygenxml.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Disclosure Policy",
+        "language": "",
+        "url": "https://www.oxygenxml.com/security/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.oxygenxml.com/security/advisories.html"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor"
+      ]
+    },
+    "country": "Romania"
+  },
+  {
+    "shortName": "Ubiquiti",
+    "cnaID": "CNA-2026-0057",
+    "organizationName": "Ubiquiti, Inc.",
+    "scope": "Vulnerabilities in all Ubiquiti products and products of Ubiquiti subsidiaries only.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@ui.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Disclosure Policy",
+        "language": "",
+        "url": "http://ui.com/downloads/compliance/vulnerability-disclosure-policy.pdf"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://community.ui.com/releases?security-updates"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor"
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "wibu",
+    "cnaID": "CNA-2026-0058",
+    "organizationName": "WIBU-SYSTEMS AG",
+    "scope": "WIBU-SYSTEMS products only.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "cert@wibu.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.wibu.com/.well-known/WIBU-SYSTEMS_Vulnerability_Disclosure_Policy.pdf"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.wibu.com/support/security-advisories.html"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Germany"
+  },
+  {
+    "shortName": "Grayback",
+    "cnaID": "CNA-2026-0059",
+    "organizationName": "Grayback Security",
+    "scope": "Vulnerabilities identified by Grayback or third parties in the programs listed at <a href='https://app.grayback.es/programs' target='_blank'>https://app.grayback.es/programs</a>.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@grayback.es"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy (Spanish)",
+        "language": "Spanish",
+        "url": "https://www.grayback.es/disclosure-policy"
+      },
+      {
+        "label": "Policy (English)",
+        "language": "English",
+        "url": "https://www.grayback.es/en/disclosure-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.grayback.es/en/advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "INCIBE",
+        "organizationName": "Spanish National Cybersecurity Institute, S.A. (INCIBE)"
+      },
+      "type": [
+        "Bug Bounty Provider"
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Spain"
+  },
+  {
+    "shortName": "Circutor",
+    "cnaID": "CNA-2026-0060",
+    "organizationName": "Circutor",
+    "scope": "All vulnerabilities affecting Circutor and Circontrol products.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "psirt@circutor.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://circutor.sharepoint.com/:b:/s/GestorDocumental/IQBd8ld4COldTb18_WDDF_OvAZRXTbSyciP5rYwXBDoDyVw?e=gL9GNd"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://circutor.com/soporte/ciberseguridad/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "INCIBE",
+        "organizationName": "Spanish National Cybersecurity Institute, S.A. (INCIBE)"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Spain"
+  },
+  {
+    "shortName": "Velneo",
+    "cnaID": "CNA-2026-0061",
+    "organizationName": "Velneo",
+    "scope": "Vulnerabilities in all Velneo brand products and technologies, including software components, application servers, runtime environments, development environments, and cloud services, unless they are covered by the more specific scope of another CNA.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@velneo.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://velneo.es/mivelneo/politica-de-divulgacion-de-vulnerabilidades/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://velneo.es/avisos-de-seguridad/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "INCIBE",
+        "organizationName": "Spanish National Cybersecurity Institute, S.A. (INCIBE)"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Spain"
+  },
+  {
+    "shortName": "S4M",
+    "cnaID": "CNA-2026-0062",
+    "organizationName": "Security4Media",
+    "scope": "Vulnerabilities in specialized software or hardware used in media and broadcasting, discovered by or reported to Security4Media, that are not in the scope of another CNA.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "info@security4media.org"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://security4media.org/disclosurepolicy/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://security4media.org/cve-infos/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Researcher"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Switzerland"
+  },
+  {
+    "shortName": "Airoha",
+    "cnaID": "CNA-2026-0063",
+    "organizationName": "Airoha Technology Corp.",
+    "scope": "Airoha product issues only.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@airoha.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.airoha.com/about/governance/intellectual/security-contact#disclosure-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.airoha.com/product-security-bulletin"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor"
+      ]
+    },
+    "country": "Taiwan"
+  },
+  {
+    "shortName": "Zenitel",
+    "cnaID": "CNA-2026-0064",
+    "organizationName": "Zenitel Norway AS",
+    "scope": "Zenitel products only.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@zenitel.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://zenitel.com/security/vulnerability-disclosure"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://zenitel.com/security/security-advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Norway"
+  },
+  {
+    "shortName": "esaqa",
+    "cnaID": "CNA-2026-0065",
+    "organizationName": "esaqa GmbH",
+    "scope": "All products developed and maintained by esaqa GmbH.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@esaqa.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://esaqa.com/vulnerability-disclosure-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://gitlab.com/esaqa/esaqa/security-advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Germany"
+  },
+  {
+    "shortName": "HONA",
+    "cnaID": "CNA-2026-0066",
+    "organizationName": "Honeywell Aerospace",
+    "scope": "All Honeywell Aerospace products.",
+    "contact": [
+      {
+        "email": [],
+        "contact": [
+          {
+            "label": "Report a Vulnerability page",
+            "url": "https://www.honeywellaerospace.com/us/en/product-security"
+          }
+        ],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.honeywellaerospace.com/us/en/product-security"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.honeywellaerospace.com/us/en/product-security"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "icscert",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) Industrial Control Systems (ICS)"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "CISA",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "RES",
+    "cnaID": "CNA-2026-0067",
+    "organizationName": "RedEye Security",
+    "scope": "Vulnerabilities in RedEye Security\u2019s own products: software that RedEye develops and distributes for customers to deploy and operate in their own environments. Caver, RedEye\u2019s self-hosted, Splunk-compatible SIEM and OCSF data-lake platform, including its server components, collectors and agents, command-line tooling, and officially distributed installers and container images. Out of scope: vulnerabilities in third-party components and dependencies that RedEye redistributes but does not maintain; vulnerabilities in RedEye-operated hosted services and web properties that RedEye remediates server-side with no customer action required; and the content of RedEye\u2019s threat-intelligence and CVE detection feeds.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@redeyesecurity.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://redeyesecurity.com/security"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://redeyesecurity.com/security/advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "icscert",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) Industrial Control Systems (ICS)"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "CISA",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "chainguard",
+    "cnaID": "CNA-2026-0068",
+    "organizationName": "Chainguard, Inc.",
+    "scope": "Chainguard Containers/Libraries/VMs, tooling, and vulnerabilities introduced by our packaging or patching of Wolfi packages (upstream flaws in packaged software excluded).<br/><br/>Additionally, vulnerabilities in open source projects identified through the Athena coalition, where upstream has remediated without an assigned identifier, or where no maintainer is active, and no more specific CNA covers the project.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "cna@chainguard.dev"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.chainguard.dev/legal/coordinated-vulnerability-handling-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://images.chainguard.dev/security"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "icscert",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) Industrial Control Systems (ICS)"
+      },
+      "type": [
+        "Vendor",
+        "Hosted Service",
+        "Open Source",
+        "Researcher"
+      ],
+      "TLR": {
+        "shortName": "CISA",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "Westell",
+    "cnaID": "CNA-2026-0069",
+    "organizationName": "Westell Technologies, Inc.",
+    "scope": "All products of Westell Technologies, Inc., including end-of-life/end-of-service products.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@westell.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://support.westell.com:446/disclosure-policy.html"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://support.westell.com:446/advisories.html"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "icscert",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) Industrial Control Systems (ICS)"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "CISA",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "Infoblox",
+    "cnaID": "CNA-2026-0070",
+    "organizationName": "Infoblox Inc.",
+    "scope": "All Infoblox products found at <a href='https://www.infoblox.com/products/' target='_blank'>https://www.infoblox.com/products/</a>.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "vuln.disclosure@infoblox.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.infoblox.com/company/legal/vulnerability-responsible-disclosure-policy/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://support.infoblox.com/s/article/2899"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor"
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "SafeSource",
+    "cnaID": "CNA-2026-0071",
+    "organizationName": "SafeSource Lab",
+    "scope": "All SafeSource Lab products only. This includes the SafeSource vulnerability management platform, the SafeSource digital security compliance platform, and any other software products developed and maintained by SafeSource Lab. The scope covers vulnerabilities in SafeSource Lab products discovered internally or reported to SafeSource Lab by third parties. Vulnerabilities in third-party products, or in components not developed or maintained by SafeSource Lab, are not included in this scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@safesourcelab.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.safesourcelab.com/psirt"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.safesourcelab.com/advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Italy"
+  },
+  {
+    "shortName": "Pointsharp",
+    "cnaID": "CNA-2026-0072",
+    "organizationName": "Pointsharp International AB",
+    "scope": "All products, software components, and cloud services developed, owned, maintained, and supported by Pointsharp International AB and its subsidiaries.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@pointsharp.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.pointsharp.com/en/security-pointsharp-vulnerability-disclosure-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://docs.pointsharp.com/psa/index.html"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Sweden"
+  },
+  {
+    "shortName": "flock",
+    "cnaID": "CNA-2026-0073",
+    "organizationName": "Flock",
+    "scope": "Flock branded hardware and software products only.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "vulnerability.reporting@flocksafety.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.flocksafety.com/legal/vulnerability-disclosure-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.flocksafety.com/legal/security-advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "icscert",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) Industrial Control Systems (ICS)"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "CISA",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "gnutls",
+    "cnaID": "CNA-2026-0074",
+    "organizationName": "GnuTLS Project",
+    "scope": "GnuTLS and associated software projects, including libtasn1 and p11-kit.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "bugs@gnutls.org"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://gitlab.com/gnutls/gnutls/-/blob/master/SECURITY.md"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.gnutls.org/security-new.html"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "redhat",
+        "organizationName": "Red Hat, Inc."
+      },
+      "type": [
+        "Open Source"
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "n/a"
+  },
+  {
+    "shortName": "rt-labs",
+    "cnaID": "CNA-2026-0075",
+    "organizationName": "RT-Labs AB",
+    "scope": "All products of RT-Labs AB, excluding end-of-life-products; as well as vulnerabilities in third-party products used by RT-Labs AB that are not in the scope of another CNA.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@rt-labs.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://rt-labs.com/about-rt-labs/our-policies/#vulnerability_disclosure_policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://rt-labs.com/cyber-security/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor",
+        "Open Source"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Sweden"
+  },
+  {
+    "shortName": "Linaro",
+    "cnaID": "CNA-2026-0076",
+    "organizationName": "Linaro",
+    "scope": "Software projects managed by <a href='https://www.trustedfirmware.org' target='_blank'>trustedfirmware.org</a>.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@lists.trustedfirmware.org"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://general.docs.trustedfirmware.org/en/latest/security_center/incident_handling_process.html"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.trustedfirmware.org/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "redhat",
+        "organizationName": "Red Hat, Inc."
+      },
+      "type": [
+        "Open Source"
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "UK"
+  },
+  {
+    "shortName": "Nitro",
+    "cnaID": "CNA-2026-0077",
+    "organizationName": "Nitro Software, Inc.",
+    "scope": "Nitro software issues only.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "cve-security@gonitro.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.gonitro.com/security-compliance/security/responsible-disclosure"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.gonitro.com/documentation/release-notes"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "POSIT",
+    "cnaID": "CNA-2026-0078",
+    "organizationName": "Posit, PBC",
+    "scope": "All Posit SaaS, on-premises, and open source products.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@posit.co"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://trust.posit.co/resources?s=2raa92765jvn5uu7ei5pd&name=vulnerability-disclosure-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://trust.posit.co"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor",
+        "Open Source",
+        "Hosted Service"
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "Pentaho",
+    "cnaID": "CNA-2026-0079",
+    "organizationName": "Pentaho Canada Inc.",
+    "scope": "All products developed by Pentaho Canada Inc. including but not limited to Pentaho Data Integration and Analytics and Pentaho Data Catalog.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security-disclosures@pentaho.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://pentaho.com/vulnerability-disclosure-and-cve-coordination-policy/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://support.pentaho.com/hc/en-us/sections/360010039791-Security-Updates"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor"
+      ]
+    },
+    "country": "Canada"
+  },
+  {
+    "shortName": "Akrites",
+    "cnaID": "CNA-2026-0080",
+    "organizationName": "Akrites SIRT",
+    "scope": "Projects directly attached to the Linux Foundation or any of its sub-foundations, unless the project has a Supplier CNA of its own.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "SIRT@Akrites.dev"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://github.com/pedrohc/SIRT/blob/main/docs/Akrites_CVD_Policy.md"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://advisories.akrites.org/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Open Source"
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "samsungsemiconductor",
+    "cnaID": "CNA-2026-0081",
+    "organizationName": "Samsung Semiconductor",
+    "scope": "Samsung Semiconductor products only including S.LSI Exynos and Memory products.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "dsprodsec@samsung.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://semiconductor.samsung.com/support/quality-support/disclosure-policy/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://semiconductor.samsung.com/support/quality-support/product-security-updates/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor",
+        "Open Source"
+      ]
+    },
+    "country": "South Korea"
+  },
+  {
+    "shortName": "NetDEF",
+    "cnaID": "CNA-2026-0082",
+    "organizationName": "Network Device Education Foundation",
+    "scope": "FRRouting Routing Software issues only.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "cve-coordination@netdef.org"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://cna.netdef.org/disclosure-policy/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://cna.netdef.org/frrouting/cve/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Open Source"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "Paessler",
+    "cnaID": "CNA-2026-0083",
+    "organizationName": "Paessler GmbH",
+    "scope": "Vulnerabilities in Paessler products only.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@paessler.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.paessler.com/vulnerability-disclosure-program"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://helpdesk.paessler.com/en/support/solutions/folders/76000012791"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Germany"
+  },
+  {
+    "shortName": "Kludex",
+    "cnaID": "CNA-2026-0084",
+    "organizationName": "Marcelo Trylesinski",
+    "scope": "Vulnerabilities in Starlette, python-multipart, Uvicorn, and Mangum.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@marcelotryle.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://marcelotryle.com/cna/#disclosure-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://marcelotryle.com/cna/#advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "redhat",
+        "organizationName": "Red Hat, Inc."
+      },
+      "type": [
+        "Open Source"
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Netherlands"
+  },
+  {
+    "shortName": "CYVIATION",
+    "cnaID": "CNA-2026-0085",
+    "organizationName": "CYVIATION Ltd.",
+    "scope": "Vulnerabilities in aviation and avionics products, components, and systems that CYVIATION is researching or coordinating, unless they are otherwise covered by another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@cyviation.aero"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://cyviation.aero/security/disclosure-policy/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://cyviation.aero/security/advisories/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "icscert",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) Industrial Control Systems (ICS)"
+      },
+      "type": [
+        "Researcher"
+      ],
+      "TLR": {
+        "shortName": "CISA",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Israel"
+  },
+  {
+    "shortName": "iFAX",
+    "cnaID": "CNA-2026-0086",
+    "organizationName": "iFAX Solutions, Inc.",
+    "scope": "iFAX Solutions\u2019 products and services, open-source projects maintained by iFAX Solutions (including HylaFAX), and vulnerabilities discovered by iFAX Solutions that are not in another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@ifax.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.ifax.com/security/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.ifax.com/security/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor",
+        "Open Source",
+        "Researcher"
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "Symfony",
+    "cnaID": "CNA-2026-0087",
+    "organizationName": "Symfony",
+    "scope": "All software published by the Symfony project in the symfony, twigphp, symfony-cli, symfony-tools, and symfonycorp GitHub organizations, including the corresponding packages distributed through Packagist under the symfony and twig vendor namespaces. This covers all versions, including end-of-life branches. Third-party packages that merely depend on Symfony or Twig, such as community bundles, are out of scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@symfony.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://symfony.com/security"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Security Advisories - blog posts",
+          "url": "https://symfony.com/blog/category/security-advisories"
+        },
+        {
+          "label": "Symfony Advisories",
+          "url": "https://github.com/symfony/symfony/security/advisories"
+        },
+        {
+          "label": "Twig Advisories",
+          "url": "https://github.com/twigphp/Twig/security/advisories"
+        },
+        {
+          "label": "symfony-cli Advisories",
+          "url": "https://github.com/symfony-cli/symfony-cli/security/advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "redhat",
+        "organizationName": "Red Hat, Inc."
+      },
+      "type": [
+        "Vendor",
+        "Open Source"
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "France"
+  },
+  {
+    "shortName": "Pydantic",
+    "cnaID": "CNA-2026-0088",
+    "organizationName": "Pydantic Services Inc.",
+    "scope": "Vulnerabilities in open-source projects maintained by Pydantic, including Pydantic, Pydantic AI, Monty, and httpx2.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@pydantic.dev"
+          }
+        ],
+        "contact": [
+          {
+            "label": "Pydantic security contact page",
+            "url": "https://security.pydantic.dev/"
+          }
+        ],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://security.pydantic.dev/#disclosure-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://security.pydantic.dev/#advisory-location"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "redhat",
+        "organizationName": "Red Hat, Inc."
+      },
+      "type": [
+        "Vendor",
+        "Open Source"
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "KSAcademy",
+    "cnaID": "CNA-2026-0089",
+    "organizationName": "Knight Squad Academy",
+    "scope": "Vulnerabilities discovered by, or reported to, Knight Squad Academy that are not in another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "cve@knightsquad.academy"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://knightsquad.academy/cve-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://cve.knightsquad.academy/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Researcher"
+      ]
+    },
+    "country": "Bangladesh"
+  },
+  {
+    "shortName": "NCSC-UK",
+    "cnaID": "CNA-2026-0090",
+    "organizationName": "National Cyber Security Centre - United Kingdom",
+    "scope": "NCSC-UK may assign a CVE ID and publish a CVE Record where all of the following apply: the vulnerability affects an industrial control system (ICS) or operational technology (OT) product; the affected product is developed or maintained by a UK-based company; the vulnerability is reported to, identified by, researched by or coordinated by the NCSC-UK; the NCSC-UK has reasonable evidence that a CVE-eligible vulnerability exists; the vulnerability has been, or is expected to be, publicly disclosed; and, no CNA with more appropriate scope is handling the assignment, or the case has been referred or escalated to the NCSC-UK in accordance with CVE Program processes. The NCSC-UK will not assign a CVE ID outside of the above scope. Where another CNA has more appropriate scope, the NCSC-UK will refer the request or coordinate with that CNA.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@ncsc.gov.uk"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.ncsc.gov.uk/information/cve-assignment-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.ncsc.gov.uk/section/keep-up-to-date/reports-advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "CERT",
+        "Researcher"
+      ]
+    },
+    "country": "UK"
+  },
+  {
+    "shortName": "Yealink",
+    "cnaID": "CNA-2026-0091",
+    "organizationName": "Yealink Network Technology Co., Ltd.",
+    "scope": "Yealink products only excluding End-of-Life products as listed at <a href='https://www.yealink.com/en' target='_blank'>https://www.yealink.com/en</a>.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@yealink.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.yealink.com/en/trust-center/security-advisories"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.yealink.com/en/trust-center/security-bulletins"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor"
+      ]
+    },
+    "country": "China"
+  },
+  {
+    "shortName": "Passbolt",
+    "cnaID": "CNA-2026-0092",
+    "organizationName": "Passbolt SA",
+    "scope": "Vulnerabilities affecting products developed and maintained by Passbolt, including Passbolt open-source and commercial products.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@passbolt.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.passbolt.com/security/disclosure-policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.passbolt.com/security/advisory"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor",
+        "Open Source"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Luxembourg"
+  },
+  {
+    "shortName": "XWiki",
+    "cnaID": "CNA-2026-0093",
+    "organizationName": "XWiki SAS",
+    "scope": "All products developed by XWiki SAS, which includes (but not only) XWiki Standard (XWiki Core and bundled contrib extensions), XWiki contrib extensions, XWiki paying apps, and CryptPad product; as well as vulnerabilities in third-party software discovered by XWiki SAS that are not in another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "cve@xwiki.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://dev.xwiki.org/xwiki/bin/view/Community/SecurityPolicy/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.xwiki.org/xwiki/bin/view/SecurityAdvisoryApplication/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor",
+        "Open Source"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "France"
+  },
+  {
+    "shortName": "Verkada",
+    "cnaID": "CNA-2026-0094",
+    "organizationName": "Verkada",
+    "scope": "Vulnerabilities in all Verkada hardware devices and their firmware, Verkada software and cloud platform, including end-of-life products, and third-party components used in Verkada products that are not in another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@verkada.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.verkada.com/security/report-issue/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.verkada.com/security-update/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "icscert",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) Industrial Control Systems (ICS)"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "CISA",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "Vim",
+    "cnaID": "CNA-2026-0095",
+    "organizationName": "Vim",
+    "scope": "All products made and managed by the Vim project, this includes Vim, xxd and runtime files distributed with Vim.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "cve@vim.org"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.vim.org/security-policy.php"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://github.com/vim/vim/security/advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "redhat",
+        "organizationName": "Red Hat, Inc."
+      },
+      "type": [
+        "Open Source"
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Germany"
+  },
+  {
+    "shortName": "Bareos",
+    "cnaID": "CNA-2026-0096",
+    "organizationName": "Bareos GmbH & Co. KG",
+    "scope": "Vulnerabilities in Bareos and its associated imported dependencies listed on <a href='https://github.com/bareos/bareos/security/policy' target='_blank'>https://github.com/bareos/bareos/security/policy</a> that are not covered by another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@bareos.org"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://github.com/bareos/bareos/security/policy"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://github.com/bareos/bareos/security/advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor",
+        "Open Source"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Germany"
+  },
+  {
+    "shortName": "Mesalvo",
+    "cnaID": "CNA-2026-0097",
+    "organizationName": "Mesalvo",
+    "scope": "All products and cloud and software services of Mesalvo and its subsidiaries including end-of-life/end-of-service products.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "isb@mesalvo.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://mesalvo.com/de/vdp"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://mesalvo.com/de/vdp/advisories/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor",
+        "Hosted Service"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Germany"
+  },
+  {
+    "shortName": "Cyberwatch",
+    "cnaID": "CNA-2026-0098",
+    "organizationName": "Cyberwatch SAS",
+    "scope": "All Cyberwatch products, including end-of-life products, and vulnerabilities discovered by Cyberwatch, if the product is not in another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@cyberwatch.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://security.cyberwatch.com/vulnerability-disclosure-policy/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://security.cyberwatch.com/advisories/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor",
+        "Researcher"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "France"
+  },
+  {
+    "shortName": "RasterSec",
+    "cnaID": "CNA-2026-0099",
+    "organizationName": "RasterSec",
+    "scope": "All RasterSec products, as well as vulnerabilities in third-party software discovered by RasterSec that are not in another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "cve-coordination@rastersec.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://www.rastersec.com/policy/disclosure"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.rastersec.com/advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor",
+        "Researcher"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Lithuania"
+  },
+  {
+    "shortName": "Satel",
+    "cnaID": "CNA-2026-0100",
+    "organizationName": "Satel Sp. z o.o.",
+    "scope": "All products developed, manufactured, or maintained by SATEL sp. z o.o., including hardware, firmware, software, and associated applications.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "psirt@satel.pl"
+          }
+        ],
+        "contact": [
+          {
+            "label": "Report a Vulnerability (Polski)",
+            "url": "https://cra.satel.pl/index.php?language=Polski"
+          },
+          {
+            "label": "Report a Vulnerability (English)",
+            "url": "https://cra.satel.pl/index.php?a=add&language=English"
+          }
+        ],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://cra.satel.pl/cvd-policy.html"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://cra.satel.pl/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Vendor"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Poland"
+  },
+  {
+    "shortName": "OpenCloudOS",
+    "cnaID": "CNA-2026-0101",
+    "organizationName": "OpenCloudOS Community",
+    "scope": "All OpenCloudOS releases (including OpenCloudOS Stream, OpenCloudOS 8, and OpenCloudOS 9) and components developed or maintained by the OpenCloudOS Community, including community-specific packages, patches, and build configurations, excluding end-of-life releases, as well as vulnerabilities in third-party software discovered by the OpenCloudOS Community that are not in another CNA\u2019s scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@opencloudos.tech"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://docs.opencloudos.org/security/security_vulnerability_management"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://security.opencloudos.tech/advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Open Source",
+        "Researcher"
+      ]
+    },
+    "country": "China"
+  },
+  {
+    "shortName": "TrueNAS",
+    "cnaID": "CNA-2026-0102",
+    "organizationName": "iXsystems dba TrueNAS",
+    "scope": "All TrueNAS products and related drivers and providers.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "psirt@truenas.com"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://security.truenas.com/vulnerability-disclosure-policy/"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://security.truenas.com/scale/"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Open Source"
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "NetFoundry",
+    "cnaID": "CNA-2026-0103",
+    "organizationName": "NetFoundry",
+    "scope": "All products of NetFoundry and all projects published under the OpenZiti organization of GitHub.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@netfoundry.io"
+          }
+        ],
+        "contact": [],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://github.com/openziti/security/blob/main/vulnerability_disclosure_policy.md"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://github.com/openziti/security/blob/main/UnifiedCVEList.md"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor",
+        "Open Source"
+      ]
+    },
+    "country": "USA"
+  },
+  {
+    "shortName": "MottaSec",
+    "cnaID": "CNA-2026-0104",
+    "organizationName": "MottaSec SA",
+    "scope": "Vulnerabilities that are researched and coordinated by MottaSec, unless they are covered by a CNA with more specific scope.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "security@mottasec.com"
+          }
+        ],
+        "contact": [
+          {
+            "label": "Report a Vulnerability",
+            "url": "https://mottasec.com/security#8-contact"
+          }
+        ],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://mottasec.com/security"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://mottasec.com/advisories"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "type": [
+        "Researcher"
+      ],
+      "TLR": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ]
+    },
+    "country": "Greece"
+  },
+  {
+    "shortName": "Dewaguard",
+    "cnaID": "CNA-2026-0105",
+    "organizationName": "PT Dewaguard Nusantara Siber",
+    "scope": "Vulnerabilities in Dewaweb Group products, software, firmware and services as well as vulnerabilities reported to or discovered by PT Dewaguard Nusantara Siber that are not in the scope of another CNA.",
+    "contact": [
+      {
+        "email": [
+          {
+            "label": "Email",
+            "emailAddr": "cve@dewaguard.com"
+          }
+        ],
+        "contact": [
+          {
+            "label": "Report a Vulnerability",
+            "url": "https://advisories.dewaguard.com/report.html"
+          }
+        ],
+        "form": []
+      }
+    ],
+    "disclosurePolicy": [
+      {
+        "label": "Policy",
+        "language": "",
+        "url": "https://advisories.dewaguard.com/policy.html"
+      }
+    ],
+    "securityAdvisories": {
+      "alerts": [],
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://advisories.dewaguard.com/advisories.html"
+        }
+      ]
+    },
+    "resources": [],
+    "CNA": {
+      "isRoot": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "TLR": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "type": [
+        "Vendor",
+        "Researcher"
+      ]
+    },
+    "country": "Indonesia"
   }
 ]

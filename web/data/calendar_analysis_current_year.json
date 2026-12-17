@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-10-01T10:00:05.180832",
+  "generated_at": "2026-12-17T06:05:52.483224",
   "statistics": {
     "year": 2026,
-    "total_cves": 72869,
-    "total_days_with_data": 272,
-    "average_per_day": 267.9,
+    "total_cves": 120365,
+    "total_days_with_data": 349,
+    "average_per_day": 344.89,
     "peak_day": {
-      "date": "2026-09-08",
-      "count": 1559
+      "date": "2026-12-08",
+      "count": 2436
     },
-    "average_cvss": 6.84
+    "average_cvss": 6.79
   },
   "daily_data": [
     {
@@ -106,7 +106,7 @@
       "date": "2026-01-16",
       "value": 187,
       "avg_cvss": 7.1,
-      "cvss_count": 182
+      "cvss_count": 181
     },
     {
       "date": "2026-01-17",
@@ -172,7 +172,7 @@
       "date": "2026-01-27",
       "value": 189,
       "avg_cvss": 7.3,
-      "cvss_count": 149
+      "cvss_count": 150
     },
     {
       "date": "2026-01-28",
@@ -375,20 +375,20 @@
     {
       "date": "2026-03-02",
       "value": 219,
-      "avg_cvss": 7.4,
+      "avg_cvss": 7.5,
       "cvss_count": 213
     },
     {
       "date": "2026-03-03",
       "value": 137,
       "avg_cvss": 7.0,
-      "cvss_count": 135
+      "cvss_count": 136
     },
     {
       "date": "2026-03-04",
       "value": 200,
       "avg_cvss": 7.0,
-      "cvss_count": 198
+      "cvss_count": 199
     },
     {
       "date": "2026-03-05",
@@ -518,9 +518,9 @@
     },
     {
       "date": "2026-03-28",
-      "value": 56,
+      "value": 55,
       "avg_cvss": 7.5,
-      "cvss_count": 56
+      "cvss_count": 55
     },
     {
       "date": "2026-03-29",
@@ -616,7 +616,7 @@
       "date": "2026-04-13",
       "value": 220,
       "avg_cvss": 6.5,
-      "cvss_count": 215
+      "cvss_count": 216
     },
     {
       "date": "2026-04-14",
@@ -686,9 +686,9 @@
     },
     {
       "date": "2026-04-25",
-      "value": 40,
+      "value": 39,
       "avg_cvss": 5.9,
-      "cvss_count": 40
+      "cvss_count": 39
     },
     {
       "date": "2026-04-26",
@@ -836,9 +836,9 @@
     },
     {
       "date": "2026-05-20",
-      "value": 205,
+      "value": 204,
       "avg_cvss": 6.6,
-      "cvss_count": 191
+      "cvss_count": 190
     },
     {
       "date": "2026-05-21",
@@ -1084,7 +1084,7 @@
       "date": "2026-06-30",
       "value": 632,
       "avg_cvss": 6.8,
-      "cvss_count": 609
+      "cvss_count": 610
     },
     {
       "date": "2026-07-01",
@@ -1166,9 +1166,9 @@
     },
     {
       "date": "2026-07-14",
-      "value": 1008,
+      "value": 1007,
       "avg_cvss": 7.2,
-      "cvss_count": 973
+      "cvss_count": 972
     },
     {
       "date": "2026-07-15",
@@ -1197,8 +1197,8 @@
     {
       "date": "2026-07-19",
       "value": 462,
-      "avg_cvss": 7.5,
-      "cvss_count": 374
+      "avg_cvss": 7.2,
+      "cvss_count": 462
     },
     {
       "date": "2026-07-20",
@@ -1226,15 +1226,15 @@
     },
     {
       "date": "2026-07-24",
-      "value": 196,
+      "value": 195,
       "avg_cvss": 7.1,
-      "cvss_count": 173
+      "cvss_count": 172
     },
     {
       "date": "2026-07-25",
       "value": 284,
-      "avg_cvss": 7.3,
-      "cvss_count": 229
+      "avg_cvss": 7.0,
+      "cvss_count": 283
     },
     {
       "date": "2026-07-26",
@@ -1246,7 +1246,7 @@
       "date": "2026-07-27",
       "value": 440,
       "avg_cvss": 7.3,
-      "cvss_count": 399
+      "cvss_count": 405
     },
     {
       "date": "2026-07-28",
@@ -1264,11 +1264,11 @@
       "date": "2026-07-30",
       "value": 664,
       "avg_cvss": 6.8,
-      "cvss_count": 646
+      "cvss_count": 647
     },
     {
       "date": "2026-07-31",
-      "value": 183,
+      "value": 185,
       "avg_cvss": 6.7,
       "cvss_count": 164
     },
@@ -1288,37 +1288,37 @@
       "date": "2026-08-03",
       "value": 293,
       "avg_cvss": 7.0,
-      "cvss_count": 267
+      "cvss_count": 269
     },
     {
       "date": "2026-08-04",
       "value": 283,
-      "avg_cvss": 7.1,
-      "cvss_count": 254
+      "avg_cvss": 7.2,
+      "cvss_count": 257
     },
     {
       "date": "2026-08-05",
       "value": 423,
       "avg_cvss": 7.2,
-      "cvss_count": 402
+      "cvss_count": 407
     },
     {
       "date": "2026-08-06",
-      "value": 477,
-      "avg_cvss": 7.1,
-      "cvss_count": 441
+      "value": 476,
+      "avg_cvss": 7.0,
+      "cvss_count": 452
     },
     {
       "date": "2026-08-07",
       "value": 231,
-      "avg_cvss": 6.9,
-      "cvss_count": 176
+      "avg_cvss": 6.8,
+      "cvss_count": 178
     },
     {
       "date": "2026-08-08",
       "value": 54,
       "avg_cvss": 7.4,
-      "cvss_count": 50
+      "cvss_count": 51
     },
     {
       "date": "2026-08-09",
@@ -1329,14 +1329,14 @@
     {
       "date": "2026-08-10",
       "value": 674,
-      "avg_cvss": 7.5,
-      "cvss_count": 429
+      "avg_cvss": 7.2,
+      "cvss_count": 516
     },
     {
       "date": "2026-08-11",
       "value": 931,
       "avg_cvss": 7.2,
-      "cvss_count": 844
+      "cvss_count": 868
     },
     {
       "date": "2026-08-12",
@@ -1348,13 +1348,13 @@
       "date": "2026-08-13",
       "value": 611,
       "avg_cvss": 7.1,
-      "cvss_count": 574
+      "cvss_count": 579
     },
     {
       "date": "2026-08-14",
-      "value": 204,
+      "value": 203,
       "avg_cvss": 7.1,
-      "cvss_count": 170
+      "cvss_count": 169
     },
     {
       "date": "2026-08-15",
@@ -1378,7 +1378,7 @@
       "date": "2026-08-18",
       "value": 1406,
       "avg_cvss": 7.4,
-      "cvss_count": 1355
+      "cvss_count": 1356
     },
     {
       "date": "2026-08-19",
@@ -1389,7 +1389,7 @@
     {
       "date": "2026-08-20",
       "value": 469,
-      "avg_cvss": 7.3,
+      "avg_cvss": 7.4,
       "cvss_count": 405
     },
     {
@@ -1400,7 +1400,7 @@
     },
     {
       "date": "2026-08-22",
-      "value": 235,
+      "value": 234,
       "avg_cvss": 7.7,
       "cvss_count": 164
     },
@@ -1412,9 +1412,9 @@
     },
     {
       "date": "2026-08-24",
-      "value": 310,
+      "value": 309,
       "avg_cvss": 7.3,
-      "cvss_count": 267
+      "cvss_count": 266
     },
     {
       "date": "2026-08-25",
@@ -1432,7 +1432,7 @@
       "date": "2026-08-27",
       "value": 365,
       "avg_cvss": 6.8,
-      "cvss_count": 321
+      "cvss_count": 325
     },
     {
       "date": "2026-08-28",
@@ -1456,13 +1456,13 @@
       "date": "2026-08-31",
       "value": 360,
       "avg_cvss": 7.1,
-      "cvss_count": 315
+      "cvss_count": 316
     },
     {
       "date": "2026-09-01",
       "value": 450,
       "avg_cvss": 7.2,
-      "cvss_count": 358
+      "cvss_count": 361
     },
     {
       "date": "2026-09-02",
@@ -1472,15 +1472,15 @@
     },
     {
       "date": "2026-09-03",
-      "value": 349,
-      "avg_cvss": 7.2,
+      "value": 348,
+      "avg_cvss": 7.1,
       "cvss_count": 304
     },
     {
       "date": "2026-09-04",
-      "value": 554,
+      "value": 552,
       "avg_cvss": 6.9,
-      "cvss_count": 367
+      "cvss_count": 366
     },
     {
       "date": "2026-09-05",
@@ -1508,9 +1508,9 @@
     },
     {
       "date": "2026-09-09",
-      "value": 655,
+      "value": 653,
       "avg_cvss": 6.4,
-      "cvss_count": 627
+      "cvss_count": 626
     },
     {
       "date": "2026-09-10",
@@ -1520,9 +1520,9 @@
     },
     {
       "date": "2026-09-11",
-      "value": 708,
-      "avg_cvss": 7.6,
-      "cvss_count": 502
+      "value": 705,
+      "avg_cvss": 7.5,
+      "cvss_count": 515
     },
     {
       "date": "2026-09-12",
@@ -1546,7 +1546,7 @@
       "date": "2026-09-15",
       "value": 1422,
       "avg_cvss": 7.5,
-      "cvss_count": 1319
+      "cvss_count": 1328
     },
     {
       "date": "2026-09-16",
@@ -1556,15 +1556,15 @@
     },
     {
       "date": "2026-09-17",
-      "value": 1019,
+      "value": 1016,
       "avg_cvss": 7.4,
-      "cvss_count": 511
+      "cvss_count": 509
     },
     {
       "date": "2026-09-18",
-      "value": 522,
+      "value": 520,
       "avg_cvss": 6.8,
-      "cvss_count": 501
+      "cvss_count": 500
     },
     {
       "date": "2026-09-19",
@@ -1582,72 +1582,534 @@
       "date": "2026-09-21",
       "value": 288,
       "avg_cvss": 6.6,
-      "cvss_count": 237
+      "cvss_count": 238
     },
     {
       "date": "2026-09-22",
-      "value": 448,
+      "value": 446,
       "avg_cvss": 7.3,
-      "cvss_count": 376
+      "cvss_count": 382
     },
     {
       "date": "2026-09-23",
-      "value": 468,
+      "value": 467,
       "avg_cvss": 6.8,
-      "cvss_count": 400
+      "cvss_count": 425
     },
     {
       "date": "2026-09-24",
-      "value": 562,
+      "value": 561,
       "avg_cvss": 6.9,
-      "cvss_count": 344
+      "cvss_count": 351
     },
     {
       "date": "2026-09-25",
-      "value": 683,
-      "avg_cvss": 6.9,
-      "cvss_count": 259
+      "value": 680,
+      "avg_cvss": 6.6,
+      "cvss_count": 392
     },
     {
       "date": "2026-09-26",
       "value": 244,
-      "avg_cvss": 6.7,
-      "cvss_count": 236
+      "avg_cvss": 6.8,
+      "cvss_count": 244
     },
     {
       "date": "2026-09-27",
       "value": 148,
       "avg_cvss": 6.5,
-      "cvss_count": 134
+      "cvss_count": 146
     },
     {
       "date": "2026-09-28",
       "value": 303,
-      "avg_cvss": 6.7,
-      "cvss_count": 241
+      "avg_cvss": 6.8,
+      "cvss_count": 257
     },
     {
       "date": "2026-09-29",
       "value": 605,
-      "avg_cvss": 6.9,
-      "cvss_count": 473
+      "avg_cvss": 7.0,
+      "cvss_count": 546
     },
     {
       "date": "2026-09-30",
       "value": 655,
-      "avg_cvss": 6.9,
-      "cvss_count": 557
+      "avg_cvss": 7.0,
+      "cvss_count": 604
     },
     {
       "date": "2026-10-01",
-      "value": 57,
+      "value": 390,
+      "avg_cvss": 6.9,
+      "cvss_count": 315
+    },
+    {
+      "date": "2026-10-02",
+      "value": 393,
+      "avg_cvss": 6.9,
+      "cvss_count": 287
+    },
+    {
+      "date": "2026-10-03",
+      "value": 115,
+      "avg_cvss": 6.5,
+      "cvss_count": 101
+    },
+    {
+      "date": "2026-10-04",
+      "value": 68,
+      "avg_cvss": 6.5,
+      "cvss_count": 66
+    },
+    {
+      "date": "2026-10-05",
+      "value": 405,
+      "avg_cvss": 6.6,
+      "cvss_count": 347
+    },
+    {
+      "date": "2026-10-06",
+      "value": 1011,
+      "avg_cvss": 7.0,
+      "cvss_count": 813
+    },
+    {
+      "date": "2026-10-07",
+      "value": 340,
+      "avg_cvss": 6.9,
+      "cvss_count": 292
+    },
+    {
+      "date": "2026-10-08",
+      "value": 495,
+      "avg_cvss": 6.7,
+      "cvss_count": 458
+    },
+    {
+      "date": "2026-10-09",
+      "value": 315,
+      "avg_cvss": 6.9,
+      "cvss_count": 281
+    },
+    {
+      "date": "2026-10-10",
+      "value": 412,
+      "avg_cvss": 6.9,
+      "cvss_count": 409
+    },
+    {
+      "date": "2026-10-11",
+      "value": 229,
+      "avg_cvss": 6.2,
+      "cvss_count": 228
+    },
+    {
+      "date": "2026-10-12",
+      "value": 674,
+      "avg_cvss": 6.4,
+      "cvss_count": 620
+    },
+    {
+      "date": "2026-10-13",
+      "value": 2302,
+      "avg_cvss": 7.2,
+      "cvss_count": 2250
+    },
+    {
+      "date": "2026-10-14",
+      "value": 823,
       "avg_cvss": 6.8,
-      "cvss_count": 32
+      "cvss_count": 696
+    },
+    {
+      "date": "2026-10-15",
+      "value": 543,
+      "avg_cvss": 6.7,
+      "cvss_count": 465
+    },
+    {
+      "date": "2026-10-16",
+      "value": 465,
+      "avg_cvss": 6.6,
+      "cvss_count": 448
+    },
+    {
+      "date": "2026-10-17",
+      "value": 100,
+      "avg_cvss": 6.2,
+      "cvss_count": 100
+    },
+    {
+      "date": "2026-10-18",
+      "value": 547,
+      "avg_cvss": 6.5,
+      "cvss_count": 146
+    },
+    {
+      "date": "2026-10-19",
+      "value": 437,
+      "avg_cvss": 6.4,
+      "cvss_count": 410
+    },
+    {
+      "date": "2026-10-20",
+      "value": 1923,
+      "avg_cvss": 7.0,
+      "cvss_count": 1824
+    },
+    {
+      "date": "2026-10-21",
+      "value": 542,
+      "avg_cvss": 6.7,
+      "cvss_count": 491
+    },
+    {
+      "date": "2026-10-22",
+      "value": 492,
+      "avg_cvss": 6.5,
+      "cvss_count": 462
+    },
+    {
+      "date": "2026-10-23",
+      "value": 490,
+      "avg_cvss": 7.1,
+      "cvss_count": 257
+    },
+    {
+      "date": "2026-10-24",
+      "value": 73,
+      "avg_cvss": 6.6,
+      "cvss_count": 72
+    },
+    {
+      "date": "2026-10-25",
+      "value": 131,
+      "avg_cvss": 5.7,
+      "cvss_count": 122
+    },
+    {
+      "date": "2026-10-26",
+      "value": 738,
+      "avg_cvss": 6.4,
+      "cvss_count": 664
+    },
+    {
+      "date": "2026-10-27",
+      "value": 645,
+      "avg_cvss": 7.3,
+      "cvss_count": 560
+    },
+    {
+      "date": "2026-10-28",
+      "value": 626,
+      "avg_cvss": 6.8,
+      "cvss_count": 490
+    },
+    {
+      "date": "2026-10-29",
+      "value": 537,
+      "avg_cvss": 7.0,
+      "cvss_count": 469
+    },
+    {
+      "date": "2026-10-30",
+      "value": 669,
+      "avg_cvss": 6.5,
+      "cvss_count": 591
+    },
+    {
+      "date": "2026-10-31",
+      "value": 112,
+      "avg_cvss": 6.8,
+      "cvss_count": 107
+    },
+    {
+      "date": "2026-11-01",
+      "value": 98,
+      "avg_cvss": 6.8,
+      "cvss_count": 78
+    },
+    {
+      "date": "2026-11-02",
+      "value": 476,
+      "avg_cvss": 6.9,
+      "cvss_count": 432
+    },
+    {
+      "date": "2026-11-03",
+      "value": 721,
+      "avg_cvss": 6.7,
+      "cvss_count": 630
+    },
+    {
+      "date": "2026-11-04",
+      "value": 415,
+      "avg_cvss": 6.8,
+      "cvss_count": 352
+    },
+    {
+      "date": "2026-11-05",
+      "value": 448,
+      "avg_cvss": 7.0,
+      "cvss_count": 404
+    },
+    {
+      "date": "2026-11-06",
+      "value": 444,
+      "avg_cvss": 6.5,
+      "cvss_count": 398
+    },
+    {
+      "date": "2026-11-07",
+      "value": 474,
+      "avg_cvss": 6.9,
+      "cvss_count": 461
+    },
+    {
+      "date": "2026-11-08",
+      "value": 320,
+      "avg_cvss": 6.3,
+      "cvss_count": 318
+    },
+    {
+      "date": "2026-11-09",
+      "value": 470,
+      "avg_cvss": 6.4,
+      "cvss_count": 408
+    },
+    {
+      "date": "2026-11-10",
+      "value": 2114,
+      "avg_cvss": 7.3,
+      "cvss_count": 1907
+    },
+    {
+      "date": "2026-11-11",
+      "value": 663,
+      "avg_cvss": 6.8,
+      "cvss_count": 624
+    },
+    {
+      "date": "2026-11-12",
+      "value": 358,
+      "avg_cvss": 6.9,
+      "cvss_count": 299
+    },
+    {
+      "date": "2026-11-13",
+      "value": 792,
+      "avg_cvss": 6.5,
+      "cvss_count": 681
+    },
+    {
+      "date": "2026-11-14",
+      "value": 64,
+      "avg_cvss": 6.9,
+      "cvss_count": 63
+    },
+    {
+      "date": "2026-11-15",
+      "value": 112,
+      "avg_cvss": 6.7,
+      "cvss_count": 111
+    },
+    {
+      "date": "2026-11-16",
+      "value": 354,
+      "avg_cvss": 6.6,
+      "cvss_count": 229
+    },
+    {
+      "date": "2026-11-17",
+      "value": 1228,
+      "avg_cvss": 6.6,
+      "cvss_count": 1140
+    },
+    {
+      "date": "2026-11-18",
+      "value": 714,
+      "avg_cvss": 7.0,
+      "cvss_count": 612
+    },
+    {
+      "date": "2026-11-19",
+      "value": 1065,
+      "avg_cvss": 6.6,
+      "cvss_count": 766
+    },
+    {
+      "date": "2026-11-20",
+      "value": 754,
+      "avg_cvss": 6.5,
+      "cvss_count": 471
+    },
+    {
+      "date": "2026-11-21",
+      "value": 354,
+      "avg_cvss": 6.3,
+      "cvss_count": 347
+    },
+    {
+      "date": "2026-11-22",
+      "value": 197,
+      "avg_cvss": 6.2,
+      "cvss_count": 197
+    },
+    {
+      "date": "2026-11-23",
+      "value": 381,
+      "avg_cvss": 6.6,
+      "cvss_count": 332
+    },
+    {
+      "date": "2026-11-24",
+      "value": 889,
+      "avg_cvss": 6.9,
+      "cvss_count": 648
+    },
+    {
+      "date": "2026-11-25",
+      "value": 607,
+      "avg_cvss": 6.4,
+      "cvss_count": 532
+    },
+    {
+      "date": "2026-11-26",
+      "value": 526,
+      "avg_cvss": 6.5,
+      "cvss_count": 494
+    },
+    {
+      "date": "2026-11-27",
+      "value": 345,
+      "avg_cvss": 6.6,
+      "cvss_count": 288
+    },
+    {
+      "date": "2026-11-28",
+      "value": 71,
+      "avg_cvss": 6.2,
+      "cvss_count": 71
+    },
+    {
+      "date": "2026-11-29",
+      "value": 138,
+      "avg_cvss": 6.7,
+      "cvss_count": 138
+    },
+    {
+      "date": "2026-11-30",
+      "value": 1636,
+      "avg_cvss": 7.1,
+      "cvss_count": 512
+    },
+    {
+      "date": "2026-12-01",
+      "value": 638,
+      "avg_cvss": 6.2,
+      "cvss_count": 516
+    },
+    {
+      "date": "2026-12-02",
+      "value": 753,
+      "avg_cvss": 6.1,
+      "cvss_count": 643
+    },
+    {
+      "date": "2026-12-03",
+      "value": 1230,
+      "avg_cvss": 6.7,
+      "cvss_count": 638
+    },
+    {
+      "date": "2026-12-04",
+      "value": 680,
+      "avg_cvss": 6.1,
+      "cvss_count": 499
+    },
+    {
+      "date": "2026-12-05",
+      "value": 541,
+      "avg_cvss": 6.3,
+      "cvss_count": 486
+    },
+    {
+      "date": "2026-12-06",
+      "value": 188,
+      "avg_cvss": 6.5,
+      "cvss_count": 186
+    },
+    {
+      "date": "2026-12-07",
+      "value": 826,
+      "avg_cvss": 6.8,
+      "cvss_count": 442
+    },
+    {
+      "date": "2026-12-08",
+      "value": 2436,
+      "avg_cvss": 7.2,
+      "cvss_count": 2268
+    },
+    {
+      "date": "2026-12-09",
+      "value": 1398,
+      "avg_cvss": 6.7,
+      "cvss_count": 1285
+    },
+    {
+      "date": "2026-12-10",
+      "value": 851,
+      "avg_cvss": 6.5,
+      "cvss_count": 733
+    },
+    {
+      "date": "2026-12-11",
+      "value": 444,
+      "avg_cvss": 6.9,
+      "cvss_count": 390
+    },
+    {
+      "date": "2026-12-12",
+      "value": 181,
+      "avg_cvss": 6.4,
+      "cvss_count": 170
+    },
+    {
+      "date": "2026-12-13",
+      "value": 182,
+      "avg_cvss": 6.2,
+      "cvss_count": 182
+    },
+    {
+      "date": "2026-12-14",
+      "value": 829,
+      "avg_cvss": 6.7,
+      "cvss_count": 648
+    },
+    {
+      "date": "2026-12-15",
+      "value": 849,
+      "avg_cvss": 6.5,
+      "cvss_count": 693
+    },
+    {
+      "date": "2026-12-16",
+      "value": 1272,
+      "avg_cvss": 7.1,
+      "cvss_count": 593
+    },
+    {
+      "date": "2026-12-17",
+      "value": 12,
+      "avg_cvss": 5.5,
+      "cvss_count": 4
     }
   ],
   "metadata": {
     "year": 2026,
-    "total_days": 272,
+    "total_days": 349,
     "data_source": "NVD JSONL",
     "analysis_type": "current_year_calendar"
   }

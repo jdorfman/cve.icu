@@ -633,9 +633,9 @@
       }
     },
     "epss_summary": {
-      "epss_gt_0_1": 978,
-      "epss_gt_0_5": 245,
-      "epss_gt_0_9": 46
+      "epss_gt_0_1": 982,
+      "epss_gt_0_5": 250,
+      "epss_gt_0_9": 49
     }
   },
   "kev": {
@@ -734,7 +734,7 @@
       },
       {
         "cwe": "CWE-79",
-        "count": 1559
+        "count": 1560
       },
       {
         "cwe": "CWE-200",
@@ -814,18 +814,18 @@
     "vulnerability_status": [
       {
         "status": "Modified",
-        "count": 14532
+        "count": 14531
       },
       {
         "status": "Analyzed",
-        "count": 110
+        "count": 111
       }
     ],
     "cve_tags": [],
     "reference_tags": [
       {
         "tag": "Third Party Advisory",
-        "count": 53173
+        "count": 53172
       },
       {
         "tag": "VDB Entry",
@@ -833,7 +833,7 @@
       },
       {
         "tag": "Vendor Advisory",
-        "count": 20361
+        "count": 20360
       },
       {
         "tag": "Patch",
@@ -849,7 +849,7 @@
       },
       {
         "tag": "Mailing List",
-        "count": 6092
+        "count": 6091
       },
       {
         "tag": "Release Notes",
@@ -857,11 +857,11 @@
       },
       {
         "tag": "Broken Link",
-        "count": 1336
+        "count": 1334
       },
       {
         "tag": "Mitigation",
-        "count": 1272
+        "count": 1271
       },
       {
         "tag": "Technical Description",
@@ -881,7 +881,7 @@
       },
       {
         "tag": "URL Repurposed",
-        "count": 74
+        "count": 73
       },
       {
         "tag": "Product",
@@ -898,7 +898,7 @@
     ]
   },
   "processing_stats": {
-    "processed_at": "2026-10-01T09:54:57.592080",
+    "processed_at": "2026-12-17T06:00:33.326568",
     "data_source": "data/cache/nvd.json"
   }
 }

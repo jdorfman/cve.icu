@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-01T10:00:05.191153",
+  "generated_at": "2026-12-17T06:05:52.491914",
   "growth_data": [
     {
       "year": 1999,
@@ -211,23 +211,23 @@
     },
     {
       "year": 2025,
-      "cves": 48152,
+      "cves": 48150,
       "growth_rate": 20.5,
-      "growth_absolute": 8199,
+      "growth_absolute": 8197,
       "is_ytd": false,
       "growth_rate_3yr_avg": 24.7
     },
     {
       "year": 2026,
-      "cves": 72869,
-      "growth_rate": 104.6,
-      "growth_absolute": 37261,
+      "cves": 120365,
+      "growth_rate": 162.2,
+      "growth_absolute": 74459,
       "is_ytd": true,
-      "projected_full_year": 97070,
-      "ytd_vs_prev_full": 51.3,
-      "ytd_vs_prev_ytd": 104.6,
-      "prev_year_ytd_actual": 35608,
-      "growth_rate_3yr_avg": 104.6
+      "projected_full_year": 125165,
+      "ytd_vs_prev_full": 150.0,
+      "ytd_vs_prev_ytd": 162.2,
+      "prev_year_ytd_actual": 45906,
+      "growth_rate_3yr_avg": 162.2
     }
   ],
   "avg_annual_growth": 21.1,
@@ -249,14 +249,14 @@
   },
   "current_year_ytd": {
     "year": 2026,
-    "cves": 72869,
-    "growth_rate": 104.6,
-    "growth_absolute": 37261,
+    "cves": 120365,
+    "growth_rate": 162.2,
+    "growth_absolute": 74459,
     "is_ytd": true,
-    "projected_full_year": 97070,
-    "ytd_vs_prev_full": 51.3,
-    "ytd_vs_prev_ytd": 104.6,
-    "prev_year_ytd_actual": 35608,
-    "growth_rate_3yr_avg": 104.6
+    "projected_full_year": 125165,
+    "ytd_vs_prev_full": 150.0,
+    "ytd_vs_prev_ytd": 162.2,
+    "prev_year_ytd_actual": 45906,
+    "growth_rate_3yr_avg": 162.2
   }
 }

@@ -1,6 +1,9 @@
 {
-  "download_time": "2026-01-09T07:03:39.089670",
-  "file_size": 1440131176,
-  "file_hash": "4725377c54b4c5b65fad0541405a51e466aba01ade8f94e55ca9994825fa5fd8",
-  "source_url": "https://nvd.handsonhacking.org/nvd.json"
+  "download_time": "2026-12-17T05:59:08.564787+00:00",
+  "file_size": 2071873427,
+  "file_hash": "846b2322e304183dab4271dbf3050b1344c93a70bdfb7d8b5600fae2b755021d",
+  "source_url": "https://nvd.handsonhacking.org/nvd.json",
+  "source_last_run": "2026-12-17T05:41:44.161145+00:00",
+  "source_cve_count": 448786,
+  "source_commit_sha": "96528f59c1c2f633859195364a16da3fa743e325"
 }

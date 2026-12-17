@@ -564,17 +564,17 @@
         "6.8": 262,
         "5.9": 177,
         "7.5": 2153,
-        "6.1": 1185,
+        "6.1": 1184,
         "7.2": 314,
         "8.8": 1662,
         "3.3": 149,
         "6.5": 1136,
-        "5.3": 741,
+        "5.3": 742,
         "5.4": 748,
         "5.5": 977,
         "9.1": 214,
         "9.6": 65,
-        "7.8": 2082,
+        "7.8": 2080,
         "2.4": 47,
         "4.3": 589,
         "7.0": 127,
@@ -595,14 +595,14 @@
         "3.8": 17,
         "3.5": 42,
         "10.0": 51,
-        "7.3": 107,
+        "7.3": 108,
         "3.7": 62,
         "2.7": 36,
         "6.7": 194,
         "6.2": 40,
         "4.2": 45,
         "8.0": 93,
-        "7.7": 80,
+        "7.7": 81,
         "2.5": 7,
         "8.6": 111,
         "4.0": 15,
@@ -642,22 +642,23 @@
       }
     },
     "v4.0": {
-      "total": 5,
+      "total": 6,
       "severity_distribution": {
-        "HIGH": 2,
+        "HIGH": 3,
         "CRITICAL": 3
       },
       "score_distribution": {
         "7.1": 1,
         "10.0": 1,
         "7.3": 1,
-        "9.3": 2
+        "9.3": 2,
+        "7.2": 1
       }
     },
     "epss_summary": {
-      "epss_gt_0_1": 899,
-      "epss_gt_0_5": 317,
-      "epss_gt_0_9": 82
+      "epss_gt_0_1": 935,
+      "epss_gt_0_5": 324,
+      "epss_gt_0_9": 88
     }
   },
   "kev": {
@@ -760,7 +761,7 @@
       },
       {
         "cwe": "CWE-20",
-        "count": 991
+        "count": 992
       },
       {
         "cwe": "CWE-125",
@@ -768,7 +769,7 @@
       },
       {
         "cwe": "CWE-78",
-        "count": 641
+        "count": 640
       },
       {
         "cwe": "CWE-89",
@@ -808,7 +809,7 @@
       },
       {
         "cwe": "CWE-400",
-        "count": 287
+        "count": 288
       },
       {
         "cwe": "CWE-862",
@@ -836,30 +837,30 @@
     "vulnerability_status": [
       {
         "status": "Modified",
-        "count": 18115
+        "count": 18108
       },
       {
         "status": "Analyzed",
-        "count": 204
+        "count": 209
       },
       {
         "status": "Undergoing Analysis",
-        "count": 3
+        "count": 5
       }
     ],
     "cve_tags": [],
     "reference_tags": [
       {
         "tag": "Third Party Advisory",
-        "count": 43130
+        "count": 43138
       },
       {
         "tag": "Vendor Advisory",
-        "count": 30837
+        "count": 30852
       },
       {
         "tag": "Patch",
-        "count": 12641
+        "count": 12643
       },
       {
         "tag": "Exploit",
@@ -867,7 +868,7 @@
       },
       {
         "tag": "Mailing List",
-        "count": 8060
+        "count": 8076
       },
       {
         "tag": "VDB Entry",
@@ -879,7 +880,7 @@
       },
       {
         "tag": "Issue Tracking",
-        "count": 3124
+        "count": 3132
       },
       {
         "tag": "Permissions Required",
@@ -924,7 +925,7 @@
     ]
   },
   "processing_stats": {
-    "processed_at": "2026-10-01T09:54:58.995253",
+    "processed_at": "2026-12-17T06:00:34.411742",
     "data_source": "data/cache/nvd.json"
   }
 }

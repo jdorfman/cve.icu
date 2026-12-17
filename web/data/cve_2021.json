@@ -550,9 +550,9 @@
     "v3.1": {
       "total": 20045,
       "severity_distribution": {
-        "HIGH": 8405,
+        "HIGH": 8406,
         "MEDIUM": 8457,
-        "CRITICAL": 2552,
+        "CRITICAL": 2551,
         "LOW": 631
       },
       "score_distribution": {
@@ -562,7 +562,7 @@
         "5.5": 1228,
         "8.1": 468,
         "7.8": 2195,
-        "9.8": 1905,
+        "9.8": 1904,
         "6.1": 1260,
         "3.7": 52,
         "4.3": 558,
@@ -579,7 +579,7 @@
         "2.6": 10,
         "9.1": 286,
         "3.1": 43,
-        "7.3": 179,
+        "7.3": 180,
         "3.5": 55,
         "9.9": 59,
         "4.1": 26,
@@ -653,13 +653,13 @@
       }
     },
     "epss_summary": {
-      "epss_gt_0_1": 1017,
-      "epss_gt_0_5": 427,
-      "epss_gt_0_9": 89
+      "epss_gt_0_1": 1058,
+      "epss_gt_0_5": 433,
+      "epss_gt_0_9": 94
     }
   },
   "kev": {
-    "kev_count": 214
+    "kev_count": 215
   },
   "vendors": {
     "cna_assigners": [],
@@ -678,7 +678,7 @@
       },
       {
         "name": "Debian",
-        "count": 1076
+        "count": 1077
       },
       {
         "name": "Oracle",
@@ -758,15 +758,15 @@
       },
       {
         "cwe": "CWE-89",
-        "count": 892
+        "count": 893
       },
       {
         "cwe": "CWE-125",
-        "count": 856
+        "count": 857
       },
       {
         "cwe": "CWE-20",
-        "count": 780
+        "count": 781
       },
       {
         "cwe": "CWE-416",
@@ -794,7 +794,7 @@
       },
       {
         "cwe": "CWE-269",
-        "count": 374
+        "count": 375
       },
       {
         "cwe": "CWE-287",
@@ -802,7 +802,7 @@
       },
       {
         "cwe": "CWE-200",
-        "count": 353
+        "count": 354
       },
       {
         "cwe": "CWE-434",
@@ -821,11 +821,11 @@
         "count": 316
       },
       {
-        "cwe": "CWE-862",
-        "count": 299
+        "cwe": "CWE-502",
+        "count": 300
       },
       {
-        "cwe": "CWE-502",
+        "cwe": "CWE-862",
         "count": 299
       }
     ]
@@ -834,22 +834,26 @@
     "vulnerability_status": [
       {
         "status": "Modified",
-        "count": 19810
+        "count": 19801
       },
       {
         "status": "Analyzed",
-        "count": 339
+        "count": 345
+      },
+      {
+        "status": "Undergoing Analysis",
+        "count": 3
       }
     ],
     "cve_tags": [],
     "reference_tags": [
       {
         "tag": "Third Party Advisory",
-        "count": 44359
+        "count": 44370
       },
       {
         "tag": "Vendor Advisory",
-        "count": 30173
+        "count": 30197
       },
       {
         "tag": "Patch",
@@ -861,7 +865,7 @@
       },
       {
         "tag": "Mailing List",
-        "count": 5412
+        "count": 5446
       },
       {
         "tag": "Issue Tracking",
@@ -889,7 +893,7 @@
       },
       {
         "tag": "US Government Resource",
-        "count": 1073
+        "count": 1074
       },
       {
         "tag": "Mitigation",
@@ -918,7 +922,7 @@
     ]
   },
   "processing_stats": {
-    "processed_at": "2026-10-01T09:54:59.601081",
+    "processed_at": "2026-12-17T06:00:34.903619",
     "data_source": "data/cache/nvd.json"
   }
 }

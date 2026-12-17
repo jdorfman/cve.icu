@@ -533,23 +533,23 @@
     "v3.1": {
       "total": 39097,
       "severity_distribution": {
-        "MEDIUM": 19788,
+        "MEDIUM": 19787,
         "LOW": 1582,
         "CRITICAL": 3751,
-        "HIGH": 13969,
+        "HIGH": 13970,
         "NONE": 7
       },
       "score_distribution": {
         "5.6": 44,
-        "4.3": 1937,
+        "4.3": 1936,
         "6.3": 1371,
         "3.5": 552,
         "9.1": 453,
         "8.3": 162,
-        "9.8": 2466,
+        "9.8": 2467,
         "3.7": 155,
         "5.3": 1731,
-        "8.8": 2639,
+        "8.8": 2641,
         "2.4": 135,
         "6.5": 2700,
         "8.4": 281,
@@ -557,9 +557,9 @@
         "2.6": 25,
         "5.5": 3281,
         "4.7": 478,
-        "7.8": 3273,
+        "7.8": 3274,
         "6.7": 388,
-        "7.5": 2499,
+        "7.5": 2498,
         "5.4": 1606,
         "7.3": 771,
         "6.4": 1326,
@@ -584,7 +584,7 @@
         "8.7": 61,
         "5.0": 117,
         "9.9": 169,
-        "7.0": 177,
+        "7.0": 176,
         "3.3": 241,
         "6.8": 347,
         "4.8": 425,
@@ -606,7 +606,7 @@
         "2.9": 24,
         "3.1": 100,
         "6.9": 35,
-        "9.0": 115,
+        "9.0": 114,
         "8.5": 187,
         "4.2": 89,
         "3.2": 2,
@@ -627,10 +627,10 @@
       }
     },
     "v4.0": {
-      "total": 3576,
+      "total": 3577,
       "severity_distribution": {
         "MEDIUM": 2246,
-        "CRITICAL": 275,
+        "CRITICAL": 276,
         "HIGH": 934,
         "LOW": 121
       },
@@ -644,10 +644,10 @@
         "4.8": 53,
         "1.0": 8,
         "8.6": 70,
-        "8.5": 79,
+        "8.5": 78,
         "7.3": 88,
         "2.0": 23,
-        "7.1": 94,
+        "7.1": 95,
         "2.3": 32,
         "6.9": 518,
         "7.5": 11,
@@ -658,7 +658,7 @@
         "9.2": 43,
         "7.0": 42,
         "7.7": 24,
-        "9.3": 138,
+        "9.3": 139,
         "6.7": 7,
         "5.9": 24,
         "6.8": 56,
@@ -711,12 +711,12 @@
     },
     "epss_summary": {
       "epss_gt_0_1": 951,
-      "epss_gt_0_5": 333,
-      "epss_gt_0_9": 86
+      "epss_gt_0_5": 340,
+      "epss_gt_0_9": 89
     }
   },
   "kev": {
-    "kev_count": 160
+    "kev_count": 165
   },
   "vendors": {
     "cna_assigners": [],
@@ -731,7 +731,7 @@
       },
       {
         "name": "Apple",
-        "count": 959
+        "count": 960
       },
       {
         "name": "Google",
@@ -742,11 +742,11 @@
         "count": 760
       },
       {
-        "name": "Ibm",
-        "count": 509
+        "name": "Debian",
+        "count": 517
       },
       {
-        "name": "Debian",
+        "name": "Ibm",
         "count": 509
       },
       {
@@ -771,7 +771,7 @@
       },
       {
         "name": "Cisco",
-        "count": 324
+        "count": 328
       },
       {
         "name": "Samsung",
@@ -794,12 +794,12 @@
         "count": 257
       },
       {
-        "name": "Campcodes",
-        "count": 223
+        "name": "Siemens",
+        "count": 225
       },
       {
-        "name": "Huawei",
-        "count": 220
+        "name": "Campcodes",
+        "count": 223
       }
     ]
   },
@@ -807,15 +807,15 @@
     "top_cwes": [
       {
         "cwe": "CWE-79",
-        "count": 9391
+        "count": 9392
       },
       {
         "cwe": "CWE-89",
-        "count": 3364
+        "count": 3361
       },
       {
         "cwe": "CWE-787",
-        "count": 2467
+        "count": 2468
       },
       {
         "cwe": "CWE-862",
@@ -827,7 +827,7 @@
       },
       {
         "cwe": "CWE-416",
-        "count": 1699
+        "count": 1700
       },
       {
         "cwe": "CWE-125",
@@ -839,15 +839,15 @@
       },
       {
         "cwe": "CWE-22",
-        "count": 1311
+        "count": 1312
       },
       {
         "cwe": "CWE-78",
-        "count": 1034
+        "count": 1035
       },
       {
         "cwe": "CWE-434",
-        "count": 935
+        "count": 934
       },
       {
         "cwe": "CWE-121",
@@ -855,7 +855,7 @@
       },
       {
         "cwe": "CWE-94",
-        "count": 870
+        "count": 871
       },
       {
         "cwe": "CWE-200",
@@ -879,7 +879,7 @@
       },
       {
         "cwe": "CWE-502",
-        "count": 543
+        "count": 544
       },
       {
         "cwe": "CWE-122",
@@ -891,46 +891,46 @@
     "vulnerability_status": [
       {
         "status": "Analyzed",
-        "count": 17746
+        "count": 17652
       },
       {
         "status": "Modified",
-        "count": 14432
+        "count": 14529
       },
       {
         "status": "Deferred",
-        "count": 7769
+        "count": 7758
       },
       {
         "status": "Undergoing Analysis",
-        "count": 6
+        "count": 14
       }
     ],
     "cve_tags": [],
     "reference_tags": [
       {
         "tag": "Patch",
-        "count": 44102
+        "count": 44138
       },
       {
         "tag": "Third Party Advisory",
-        "count": 34380
+        "count": 34455
       },
       {
         "tag": "Vendor Advisory",
-        "count": 23331
+        "count": 23382
       },
       {
         "tag": "Exploit",
-        "count": 14039
+        "count": 14042
       },
       {
         "tag": "VDB Entry",
-        "count": 8190
+        "count": 8194
       },
       {
         "tag": "Permissions Required",
-        "count": 6451
+        "count": 6459
       },
       {
         "tag": "Product",
@@ -938,7 +938,7 @@
       },
       {
         "tag": "Mailing List",
-        "count": 5454
+        "count": 5485
       },
       {
         "tag": "Issue Tracking",
@@ -946,19 +946,19 @@
       },
       {
         "tag": "Release Notes",
-        "count": 3871
+        "count": 3887
       },
       {
         "tag": "Broken Link",
-        "count": 2042
+        "count": 2043
       },
       {
         "tag": "Mitigation",
-        "count": 537
+        "count": 539
       },
       {
         "tag": "US Government Resource",
-        "count": 528
+        "count": 529
       },
       {
         "tag": "Not Applicable",
@@ -987,7 +987,7 @@
     ]
   },
   "processing_stats": {
-    "processed_at": "2026-10-01T09:55:01.928441",
+    "processed_at": "2026-12-17T06:00:37.157563",
     "data_source": "data/cache/nvd.json"
   }
 }

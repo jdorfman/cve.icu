@@ -431,12 +431,12 @@
     "v3.1": {
       "total": 9,
       "severity_distribution": {
-        "HIGH": 5,
-        "CRITICAL": 3,
-        "MEDIUM": 1
+        "MEDIUM": 2,
+        "HIGH": 4,
+        "CRITICAL": 3
       },
       "score_distribution": {
-        "7.3": 1,
+        "5.3": 1,
         "7.5": 2,
         "9.8": 3,
         "8.2": 1,
@@ -666,7 +666,7 @@
     ]
   },
   "processing_stats": {
-    "processed_at": "2026-10-01T09:54:55.017468",
+    "processed_at": "2026-12-17T06:00:31.301246",
     "data_source": "data/cache/nvd.json"
   }
 }

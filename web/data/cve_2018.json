@@ -463,9 +463,9 @@
       }
     },
     "v3.0": {
-      "total": 15199,
+      "total": 15197,
       "severity_distribution": {
-        "HIGH": 6844,
+        "HIGH": 6842,
         "MEDIUM": 5828,
         "CRITICAL": 2295,
         "LOW": 232
@@ -481,14 +481,14 @@
         "5.5": 718,
         "8.1": 396,
         "5.9": 264,
-        "8.8": 1772,
+        "8.8": 1771,
         "5.4": 657,
         "4.3": 323,
         "7.3": 59,
         "6.1": 1192,
         "4.4": 44,
         "3.3": 62,
-        "7.8": 1394,
+        "7.8": 1393,
         "7.4": 70,
         "7.1": 129,
         "7.0": 132,
@@ -551,19 +551,19 @@
       }
     },
     "v3.1": {
-      "total": 1853,
+      "total": 1857,
       "severity_distribution": {
-        "HIGH": 872,
+        "HIGH": 876,
         "MEDIUM": 629,
         "CRITICAL": 331,
         "LOW": 21
       },
       "score_distribution": {
-        "7.5": 294,
-        "7.8": 195,
+        "7.5": 296,
+        "7.8": 196,
         "6.1": 85,
         "9.8": 267,
-        "8.8": 193,
+        "8.8": 194,
         "6.5": 157,
         "5.4": 38,
         "5.9": 38,
@@ -621,9 +621,9 @@
       }
     },
     "epss_summary": {
-      "epss_gt_0_1": 1268,
-      "epss_gt_0_5": 264,
-      "epss_gt_0_9": 43
+      "epss_gt_0_1": 1266,
+      "epss_gt_0_5": 270,
+      "epss_gt_0_9": 44
     }
   },
   "kev": {
@@ -802,11 +802,11 @@
     "vulnerability_status": [
       {
         "status": "Modified",
-        "count": 16406
+        "count": 16404
       },
       {
         "status": "Analyzed",
-        "count": 102
+        "count": 104
       },
       {
         "status": "Undergoing Analysis",
@@ -825,7 +825,7 @@
       },
       {
         "tag": "Vendor Advisory",
-        "count": 21992
+        "count": 21996
       },
       {
         "tag": "Exploit",
@@ -837,7 +837,7 @@
       },
       {
         "tag": "Issue Tracking",
-        "count": 5112
+        "count": 5116
       },
       {
         "tag": "Mailing List",
@@ -890,7 +890,7 @@
     ]
   },
   "processing_stats": {
-    "processed_at": "2026-10-01T09:54:58.021987",
+    "processed_at": "2026-12-17T06:00:33.653412",
     "data_source": "data/cache/nvd.json"
   }
 }

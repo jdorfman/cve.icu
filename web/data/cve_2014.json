@@ -491,17 +491,17 @@
       }
     },
     "v3.1": {
-      "total": 113,
+      "total": 115,
       "severity_distribution": {
-        "HIGH": 52,
-        "MEDIUM": 40,
+        "HIGH": 53,
+        "MEDIUM": 41,
         "CRITICAL": 19,
         "LOW": 2
       },
       "score_distribution": {
         "7.2": 1,
         "6.1": 5,
-        "5.5": 13,
+        "5.5": 14,
         "6.5": 11,
         "5.4": 2,
         "4.9": 1,
@@ -511,7 +511,7 @@
         "8.8": 21,
         "9.1": 2,
         "7.3": 3,
-        "7.5": 9,
+        "7.5": 10,
         "4.6": 1,
         "7.4": 2,
         "5.9": 1,
@@ -527,9 +527,9 @@
       }
     },
     "epss_summary": {
-      "epss_gt_0_1": 717,
-      "epss_gt_0_5": 135,
-      "epss_gt_0_9": 22
+      "epss_gt_0_1": 720,
+      "epss_gt_0_5": 133,
+      "epss_gt_0_9": 23
     }
   },
   "kev": {
@@ -792,7 +792,7 @@
     ]
   },
   "processing_stats": {
-    "processed_at": "2026-10-01T09:54:56.859023",
+    "processed_at": "2026-12-17T06:00:32.764207",
     "data_source": "data/cache/nvd.json"
   }
 }

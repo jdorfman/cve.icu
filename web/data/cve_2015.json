@@ -512,11 +512,11 @@
       }
     },
     "v3.1": {
-      "total": 96,
+      "total": 98,
       "severity_distribution": {
-        "MEDIUM": 13,
-        "HIGH": 53,
-        "CRITICAL": 28,
+        "MEDIUM": 12,
+        "HIGH": 55,
+        "CRITICAL": 29,
         "LOW": 2
       },
       "score_distribution": {
@@ -526,41 +526,40 @@
         "9.8": 25,
         "7.8": 13,
         "6.5": 1,
-        "7.5": 18,
+        "7.5": 19,
         "3.7": 2,
         "7.3": 2,
+        "10.0": 3,
         "9.1": 1,
         "4.8": 1,
         "6.0": 1,
         "8.1": 1,
-        "5.1": 1,
+        "7.4": 2,
         "6.6": 1,
         "6.4": 1,
         "7.0": 2,
         "8.2": 1,
-        "10.0": 2,
         "6.1": 1,
         "5.3": 3,
-        "7.4": 1,
         "6.7": 1,
         "7.2": 1
       }
     },
     "epss_summary": {
-      "epss_gt_0_1": 839,
-      "epss_gt_0_5": 134,
-      "epss_gt_0_9": 25
+      "epss_gt_0_1": 840,
+      "epss_gt_0_5": 135,
+      "epss_gt_0_9": 26
     }
   },
   "kev": {
-    "kev_count": 45
+    "kev_count": 47
   },
   "vendors": {
     "cna_assigners": [],
     "cpe_vendors": [
       {
         "name": "Apple",
-        "count": 1159
+        "count": 1160
       },
       {
         "name": "Microsoft",
@@ -568,7 +567,7 @@
       },
       {
         "name": "Oracle",
-        "count": 622
+        "count": 623
       },
       {
         "name": "Cisco",
@@ -588,15 +587,15 @@
       },
       {
         "name": "Canonical",
-        "count": 349
+        "count": 350
       },
       {
         "name": "Opensuse",
-        "count": 333
+        "count": 335
       },
       {
         "name": "Debian",
-        "count": 322
+        "count": 324
       },
       {
         "name": "Ibm",
@@ -604,7 +603,7 @@
       },
       {
         "name": "Redhat",
-        "count": 283
+        "count": 284
       },
       {
         "name": "Mozilla",
@@ -612,15 +611,15 @@
       },
       {
         "name": "Fedoraproject",
-        "count": 172
+        "count": 174
       },
       {
         "name": "Hp",
-        "count": 111
+        "count": 112
       },
       {
         "name": "Suse",
-        "count": 86
+        "count": 88
       },
       {
         "name": "Emc",
@@ -680,7 +679,7 @@
       },
       {
         "cwe": "CWE-284",
-        "count": 144
+        "count": 145
       },
       {
         "cwe": "CWE-17",
@@ -728,11 +727,11 @@
     "vulnerability_status": [
       {
         "status": "Modified",
-        "count": 6447
+        "count": 6445
       },
       {
         "status": "Analyzed",
-        "count": 47
+        "count": 49
       }
     ],
     "cve_tags": [],
@@ -743,7 +742,7 @@
       },
       {
         "tag": "Third Party Advisory",
-        "count": 11817
+        "count": 11905
       },
       {
         "tag": "Patch",
@@ -751,19 +750,19 @@
       },
       {
         "tag": "VDB Entry",
-        "count": 4114
+        "count": 4130
       },
       {
         "tag": "Exploit",
-        "count": 3637
+        "count": 3645
       },
       {
         "tag": "Mailing List",
-        "count": 1814
+        "count": 1854
       },
       {
         "tag": "US Government Resource",
-        "count": 803
+        "count": 805
       },
       {
         "tag": "Issue Tracking",
@@ -771,7 +770,7 @@
       },
       {
         "tag": "Broken Link",
-        "count": 528
+        "count": 552
       },
       {
         "tag": "Not Applicable",
@@ -791,7 +790,7 @@
       },
       {
         "tag": "Mitigation",
-        "count": 18
+        "count": 20
       },
       {
         "tag": "URL Repurposed",
@@ -808,7 +807,7 @@
     ]
   },
   "processing_stats": {
-    "processed_at": "2026-10-01T09:54:57.016815",
+    "processed_at": "2026-12-17T06:00:32.882739",
     "data_source": "data/cache/nvd.json"
   }
 }

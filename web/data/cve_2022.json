@@ -675,13 +675,13 @@
       }
     },
     "epss_summary": {
-      "epss_gt_0_1": 952,
-      "epss_gt_0_5": 308,
-      "epss_gt_0_9": 71
+      "epss_gt_0_1": 980,
+      "epss_gt_0_5": 322,
+      "epss_gt_0_9": 72
     }
   },
   "kev": {
-    "kev_count": 131
+    "kev_count": 134
   },
   "vendors": {
     "cna_assigners": [],
@@ -716,7 +716,7 @@
       },
       {
         "name": "Netapp",
-        "count": 502
+        "count": 503
       },
       {
         "name": "Adobe",
@@ -788,7 +788,7 @@
       },
       {
         "cwe": "CWE-20",
-        "count": 1067
+        "count": 1068
       },
       {
         "cwe": "CWE-416",
@@ -824,7 +824,7 @@
       },
       {
         "cwe": "CWE-200",
-        "count": 542
+        "count": 544
       },
       {
         "cwe": "CWE-476",
@@ -836,7 +836,7 @@
       },
       {
         "cwe": "CWE-269",
-        "count": 377
+        "count": 382
       },
       {
         "cwe": "CWE-863",
@@ -856,22 +856,26 @@
     "vulnerability_status": [
       {
         "status": "Modified",
-        "count": 24760
+        "count": 24735
       },
       {
         "status": "Analyzed",
-        "count": 313
+        "count": 332
+      },
+      {
+        "status": "Undergoing Analysis",
+        "count": 6
       }
     ],
     "cve_tags": [],
     "reference_tags": [
       {
         "tag": "Third Party Advisory",
-        "count": 56200
+        "count": 56208
       },
       {
         "tag": "Vendor Advisory",
-        "count": 30186
+        "count": 30190
       },
       {
         "tag": "Exploit",
@@ -887,11 +891,11 @@
       },
       {
         "tag": "Mailing List",
-        "count": 5674
+        "count": 5688
       },
       {
         "tag": "Release Notes",
-        "count": 5352
+        "count": 5368
       },
       {
         "tag": "VDB Entry",
@@ -899,7 +903,7 @@
       },
       {
         "tag": "Product",
-        "count": 2564
+        "count": 2566
       },
       {
         "tag": "Permissions Required",
@@ -940,7 +944,7 @@
     ]
   },
   "processing_stats": {
-    "processed_at": "2026-10-01T09:55:00.283713",
+    "processed_at": "2026-12-17T06:00:35.513455",
     "data_source": "data/cache/nvd.json"
   }
 }

@@ -491,8 +491,8 @@
       }
     },
     "epss_summary": {
-      "epss_gt_0_1": 666,
-      "epss_gt_0_5": 121,
+      "epss_gt_0_1": 675,
+      "epss_gt_0_5": 122,
       "epss_gt_0_9": 3
     }
   },
@@ -536,7 +536,7 @@
       },
       {
         "name": "Mozilla",
-        "count": 89
+        "count": 88
       },
       {
         "name": "Hp",
@@ -672,11 +672,11 @@
     "vulnerability_status": [
       {
         "status": "Modified",
-        "count": 6506
+        "count": 6504
       },
       {
         "status": "Analyzed",
-        "count": 10
+        "count": 12
       }
     ],
     "cve_tags": [],
@@ -691,7 +691,7 @@
       },
       {
         "tag": "Third Party Advisory",
-        "count": 5058
+        "count": 5066
       },
       {
         "tag": "Exploit",
@@ -699,7 +699,7 @@
       },
       {
         "tag": "Broken Link",
-        "count": 2154
+        "count": 2180
       },
       {
         "tag": "US Government Resource",
@@ -710,12 +710,12 @@
         "count": 1358
       },
       {
-        "tag": "Permissions Required",
-        "count": 242
+        "tag": "Mailing List",
+        "count": 246
       },
       {
-        "tag": "Mailing List",
-        "count": 240
+        "tag": "Permissions Required",
+        "count": 244
       },
       {
         "tag": "Not Applicable",
@@ -727,7 +727,7 @@
       },
       {
         "tag": "Issue Tracking",
-        "count": 102
+        "count": 104
       },
       {
         "tag": "Release Notes",
@@ -748,7 +748,7 @@
     ]
   },
   "processing_stats": {
-    "processed_at": "2026-10-01T09:54:55.617141",
+    "processed_at": "2026-12-17T06:00:31.754898",
     "data_source": "data/cache/nvd.json"
   }
 }

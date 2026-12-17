@@ -475,8 +475,8 @@
       }
     },
     "epss_summary": {
-      "epss_gt_0_1": 273,
-      "epss_gt_0_5": 61,
+      "epss_gt_0_1": 275,
+      "epss_gt_0_5": 62,
       "epss_gt_0_9": 0
     }
   },
@@ -656,11 +656,11 @@
     "vulnerability_status": [
       {
         "status": "Modified",
-        "count": 2448
+        "count": 2447
       },
       {
         "status": "Analyzed",
-        "count": 3
+        "count": 4
       }
     ],
     "cve_tags": [],
@@ -679,7 +679,7 @@
       },
       {
         "tag": "Third Party Advisory",
-        "count": 1610
+        "count": 1612
       },
       {
         "tag": "Broken Link",
@@ -711,7 +711,7 @@
       },
       {
         "tag": "Permissions Required",
-        "count": 12
+        "count": 14
       },
       {
         "tag": "Tool Signature",
@@ -732,7 +732,7 @@
     ]
   },
   "processing_stats": {
-    "processed_at": "2026-10-01T09:54:55.218183",
+    "processed_at": "2026-12-17T06:00:31.452834",
     "data_source": "data/cache/nvd.json"
   }
 }

@@ -403,8 +403,8 @@
         "UNKNOWN": 4932
       },
       "score_distribution": {
-        "4.6": 196,
         "5.0": 1172,
+        "4.6": 196,
         "7.2": 176,
         "10.0": 286,
         "4.3": 687,
@@ -481,8 +481,8 @@
       }
     },
     "epss_summary": {
-      "epss_gt_0_1": 383,
-      "epss_gt_0_5": 93,
+      "epss_gt_0_1": 386,
+      "epss_gt_0_5": 91,
       "epss_gt_0_9": 1
     }
   },
@@ -742,7 +742,7 @@
     ]
   },
   "processing_stats": {
-    "processed_at": "2026-10-01T09:54:55.335522",
+    "processed_at": "2026-12-17T06:00:31.541418",
     "data_source": "data/cache/nvd.json"
   }
 }
