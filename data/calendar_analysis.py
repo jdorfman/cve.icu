@@ -7,11 +7,13 @@ Generates daily CVE publication data for calendar heatmap visualization
 from __future__ import annotations
 
 import json
+import re
 from collections import defaultdict
 from dataclasses import dataclass
 from datetime import datetime
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlparse
 
 import numpy as np
 
@@ -26,6 +28,62 @@ except ImportError:  # pragma: no cover - depends on how the module is imported
     from logging_config import get_logger  # type: ignore[no-redef]
 
 logger = get_logger(__name__)
+
+# Package registries a CNA's collectionURL can name, by host. A CVE in one of these
+# is fixed by upgrading a dependency, which an Agentic Batch Changes prompt can do.
+REGISTRIES = {
+    "npmjs.com": "npm",
+    "npmjs.org": "npm",
+    "pypi.org": "PyPI",
+    "pypi.python.org": "PyPI",
+    "repo.maven.apache.org": "Maven",
+    "repo1.maven.org": "Maven",
+    "pkg.go.dev": "Go",
+    "golang.org": "Go",
+    "crates.io": "Cargo",
+    "rubygems.org": "RubyGems",
+    "packagist.org": "Composer",
+    "nuget.org": "NuGet",
+    "hex.pm": "Hex",
+}
+VERSION = re.compile(r"v?\d+(\.\d+)*([-+.][0-9A-Za-z.-]+)?")
+
+
+def _version_key(v: str) -> list[int]:
+    return [int(n) for n in re.findall(r"\d+", v)]
+
+
+def package_fix(cve: dict[str, Any]) -> dict[str, Any] | None:
+    """The first affected package in a known registry with a fixed version, if any.
+
+    Fixed versions come from an affected range's lessThan or its unaffected change
+    point, or from an unaffected version entry. Git commits, dates, RPM builds and
+    free text are not versions a manifest can require, so they are ignored.
+    """
+    for src in cve.get("affected", []):
+        for a in src.get("affectedData", []):
+            url = urlparse(a.get("collectionURL") or "")
+            host = (url.hostname or "").removeprefix("www.")
+            eco = next((e for h, e in REGISTRIES.items() if host == h or host.endswith("." + h)), None)
+            path = re.search(r"/(?:package|project|gems|packages|crates)/(.+?)/?$", url.path)
+            name = a.get("packageName") or (path and path.group(1))
+            if not eco or not name:
+                continue
+            fixed: list[str] = []
+            for v in a.get("versions", []):
+                if v.get("versionType") in ("git", "date", "rpm"):
+                    continue
+                if v.get("status") == "affected":
+                    found = [c.get("at") for c in v.get("changes", []) if c.get("status") == "unaffected"]
+                    found.append(v.get("lessThan"))
+                elif v.get("status") == "unaffected" and not v.get("lessThan"):
+                    found = [v.get("version")]
+                else:
+                    continue
+                fixed += [f for f in found if f and VERSION.fullmatch(f) and f.strip("v0.") and f not in fixed]
+            if fixed:
+                return {"eco": eco, "name": name, "fixed": sorted(fixed, key=_version_key)}
+    return None
 
 
 @dataclass
@@ -385,6 +443,7 @@ class CalendarAnalyzer:
                 if url:
                     row["fix_url"], row["fix_kind"] = url, kind
                     break
+            row["pkg"] = package_fix(cve)
 
             days[r["published"][:10]].append({k: v for k, v in row.items() if v is not None})
 

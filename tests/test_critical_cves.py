@@ -4,7 +4,7 @@ import json
 from datetime import datetime
 from pathlib import Path
 
-from data.calendar_analysis import CalendarAnalyzer
+from data.calendar_analysis import CalendarAnalyzer, package_fix
 
 
 YEAR = datetime.now().year
@@ -46,6 +46,19 @@ def test_lists_kev_at_any_score_and_others_only_from_cvss_9(tmp_path: Path) -> N
             ],
             configurations=[
                 {"nodes": [{"cpeMatch": [{"vulnerable": True, "criteria": "cpe:2.3:a:acme:web_portal:*"}]}]}
+            ],
+            affected=[
+                {
+                    "affectedData": [
+                        {
+                            "collectionURL": "https://www.npmjs.com/package/@acme/portal",
+                            "versions": [
+                                {"version": "10.0.0", "lessThan": "10.0.2", "status": "affected"},
+                                {"version": "9.0.0", "lessThan": "9.4.1", "status": "affected"},
+                            ],
+                        }
+                    ]
+                }
             ],
         ),
     ]
@@ -93,3 +106,48 @@ def test_lists_kev_at_any_score_and_others_only_from_cvss_9(tmp_path: Path) -> N
     assert crit["vector"] == "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
     assert (crit["epss"], crit["epss_pct"]) == (0.25, 0.97)
     assert (crit["fix_url"], crit["fix_kind"]) == ("https://example.com/patch", "patch")
+    # The name comes from the registry URL when packageName is missing; versions sort numerically.
+    assert crit["pkg"] == {"eco": "npm", "name": "@acme/portal", "fixed": ["9.4.1", "10.0.2"]}
+    assert "pkg" not in kev
+
+
+def affected(*entries: dict) -> dict:
+    return {"affected": [{"affectedData": list(entries)}]}
+
+
+def test_package_fix_needs_a_registry_package_with_a_fixed_version() -> None:
+    maven = "https://repo.maven.apache.org/maven2"
+    # A plugin directory is not a dependency registry, so the Maven entry after it wins.
+    cve = affected(
+        {
+            "collectionURL": "https://wordpress.org/plugins",
+            "packageName": "give",
+            "versions": [{"version": "0", "lessThan": "4.1", "status": "affected"}],
+        },
+        {
+            "collectionURL": maven,
+            "packageName": "org.acme:core",
+            "versions": [
+                {
+                    "version": "0",
+                    "lessThanOrEqual": "2.2.5",
+                    "status": "affected",
+                    "changes": [{"at": "2.2.6", "status": "unaffected"}],
+                },
+                {"version": "3.0.0", "status": "unaffected"},
+            ],
+        },
+    )
+    assert package_fix(cve) == {"eco": "Maven", "name": "org.acme:core", "fixed": ["2.2.6", "3.0.0"]}
+
+    # No fixed version: only an upper bound, a wildcard, a commit, or free text.
+    for versions in (
+        [{"version": "0", "lessThanOrEqual": "1.0.0", "status": "affected"}],
+        [{"version": "0.1.0", "lessThan": "*", "status": "affected"}],
+        [{"version": "0", "lessThan": "4c4642cfd274", "status": "affected", "versionType": "git"}],
+        [{"version": "1.2.0", "lessThan": "patched v1.3.5", "status": "affected"}],
+    ):
+        assert (
+            package_fix(affected({"collectionURL": maven, "packageName": "org.acme:core", "versions": versions}))
+            is None
+        )
