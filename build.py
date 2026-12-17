@@ -1245,7 +1245,7 @@ class CVESiteBuilder:
 
         # Define pages to generate
         pages = [
-            {"template": "index.html", "output": "index.html", "title": "CVE Intelligence Dashboard"},
+            {"template": "index.html", "output": "index.html", "title": "Patch Now!"},
             {"template": "years.html", "output": "years.html", "title": "Yearly Analysis"},
             {"template": "cna-hub.html", "output": "cna-hub.html", "title": "CNA Intelligence Hub"},
             {"template": "cna.html", "output": "cna.html", "title": "CNA Intelligence Dashboard"},
@@ -1253,7 +1253,7 @@ class CVESiteBuilder:
             {"template": "cvss.html", "output": "cvss.html", "title": "CVSS Analysis"},
             {"template": "cwe.html", "output": "cwe.html", "title": "CWE Analysis"},
             {"template": "calendar.html", "output": "calendar.html", "title": "Calendar View"},
-            {"template": "abc.html", "output": "abc.html", "title": "Calendar View"},
+            {"template": "overview.html", "output": "overview.html", "title": "Overview"},
             {"template": "growth.html", "output": "growth.html", "title": "Growth Analysis"},
             {"template": "scoring.html", "output": "scoring.html", "title": "Scoring Hub"},
             {"template": "epss.html", "output": "epss.html", "title": "EPSS Analysis"},

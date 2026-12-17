@@ -263,15 +263,15 @@ class CalendarAnalyzer:
         with open(output_file, "w") as f:
             json.dump(analysis_result, f, indent=2)
 
-        # Every CVE from the newest day on record, for the per-day table
-        latest_day = statistics["date_range"]["end"]
-        latest_cves = [
-            {"id": r["cve_id"], "published": r["published"], "cvss": r["display_score"]}
-            for r in cve_records
-            if r["published"].startswith(latest_day)
-        ]
-        with open(self.data_dir / "latest_day_cves.json", "w") as f:
-            json.dump({"date": latest_day, "cves": latest_cves}, f)
+        # This year's critical CVEs (CVSS 9.0+) by day, for the Patch Now! page's day table.
+        # Rows are [id, score] in publication order; ~12k rows a year keeps the file small.
+        current_year = str(datetime.now().year)
+        critical_by_day: dict[str, list[list[Any]]] = defaultdict(list)
+        for r in sorted(cve_records, key=lambda r: r["published"]):
+            if r["published"].startswith(current_year) and (r["display_score"] or 0) >= 9.0:
+                critical_by_day[r["published"][:10]].append([r["cve_id"], r["display_score"]])
+        with open(self.data_dir / "critical_cves_current_year.json", "w") as f:
+            json.dump({"latest": statistics["date_range"]["end"], "days": critical_by_day}, f, separators=(",", ":"))
 
         if not self.quiet:
             logger.info(f"  ✅ Generated calendar analysis with {len(calendar_data):,} days of data")

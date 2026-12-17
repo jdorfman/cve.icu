@@ -363,7 +363,7 @@
         const idx = i + offset;
         const col = Math.floor(idx / 7), row = idx % 7;
         const x = pad + col * (cell + gap), y = pad + row * (cell + gap);
-        parts.push(`<rect class="hc" data-l="${level(d.value)}" x="${x}" y="${y}"
+        parts.push(`<rect class="hc" data-l="${level(d.value)}" data-date="${d.date}" x="${x}" y="${y}"
           width="${cell}" height="${cell}" rx="2.5"
           data-tip="${d.date}: ${fmt.n(d.value)} CVEs"/>`);
         const m = d.date.slice(0, 7);

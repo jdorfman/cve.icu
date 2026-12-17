@@ -75,7 +75,7 @@ class CVEQuickBuilder:
 
         # Define pages to generate
         pages = [
-            ("index.html", "CVE.ICU - Vulnerability Intelligence Platform"),
+            ("index.html", "Patch Now!"),
             ("years.html", "Yearly Analysis - CVE.ICU"),
             ("cna-hub.html", "CNA Intelligence Hub - CVE.ICU"),
             ("cna.html", "CNA Analysis - CVE.ICU"),
@@ -83,7 +83,7 @@ class CVEQuickBuilder:
             ("cvss.html", "CVSS Analysis - CVE.ICU"),
             ("cwe.html", "CWE Analysis - CVE.ICU"),
             ("calendar.html", "Calendar View - CVE.ICU"),
-            ("abc.html", "Calendar View - CVE.ICU"),
+            ("overview.html", "Overview - Patch Now!"),
             ("growth.html", "Growth Trends - CVE.ICU"),
             ("about.html", "About CVE.ICU - Vulnerability Intelligence Platform"),
             ("scoring.html", "Scoring Hub - CVE.ICU"),

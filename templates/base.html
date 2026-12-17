@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{% block title %}CVE.ICU{% endblock %}</title>
+<title>{% block title %}Patch Now!{% endblock %}</title>
 
 <meta name="description" content="{% block description %}Counts and statistics for every CVE published from 1999 to {{ current_year }}. Updated hourly.{% endblock %}">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0f1116">
-<meta name="apple-mobile-web-app-title" content="CVE.ICU">
+<meta name="apple-mobile-web-app-title" content="Patch Now!">
 <meta name="format-detection" content="telephone=no">
 
-<meta property="og:title" content="{% block og_title %}CVE.ICU{% endblock %}">
+<meta property="og:title" content="{% block og_title %}Patch Now!{% endblock %}">
 <meta property="og:description" content="{% block og_description %}Counts and statistics for every CVE published from 1999 to {{ current_year }}.{% endblock %}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://cve.icu">
@@ -50,7 +50,7 @@
 <a href="#main" class="skip">Skip to content</a>
 
 <header class="bar">
-  <a href="index.html" class="brand">CVE<i>.</i>ICU</a>
+  <a href="index.html" class="brand">Patch Now<i>!</i></a>
   <span class="live"><span class="pip"></span> updated <b data-fresh>&mdash;</b></span>
   <span class="right">
     <button class="ico" id="theme" title="Switch light / dark" aria-label="Switch light or dark theme">◐</button>
@@ -60,7 +60,7 @@
 <nav class="nav" aria-label="Sections">
   <ul>
     <li><a href="index.html"    {% if nav == 'home'    %}class="on" aria-current="page"{% endif %}>Home</a></li>
-    <li><a href="abc.html"      {% if nav == 'abc'     %}class="on" aria-current="page"{% endif %}>ABC</a></li>
+    <li><a href="overview.html" {% if nav == 'overview'%}class="on" aria-current="page"{% endif %}>Overview</a></li>
     <li><a href="years.html"    {% if nav == 'years'   %}class="on" aria-current="page"{% endif %}>Years</a></li>
     <li><a href="calendar.html" {% if nav == 'calendar'%}class="on" aria-current="page"{% endif %}>Calendar</a></li>
     <li><a href="cna.html"      {% if nav == 'cna'     %}class="on" aria-current="page"{% endif %}>Publishers</a></li>
