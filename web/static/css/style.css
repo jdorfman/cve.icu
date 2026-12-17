@@ -245,10 +245,6 @@ td .g i{display:block;height:100%;background:var(--accent);opacity:.7}
 .foot{border-top:1px solid var(--line);margin-top:40px}
 .foot .wrap{padding:22px 20px 40px;font-size:13px;color:var(--faint);line-height:1.8}
 .foot a{color:var(--dim)} .foot a:hover{color:var(--accent)}
-.foot code{font:12px var(--num);background:var(--panel);padding:2px 6px;border-radius:4px}
-.foot .fgrid{display:flex;gap:40px;flex-wrap:wrap;margin-bottom:16px}
-.foot .fgrid b{color:var(--dim);display:block;margin-bottom:5px;font-size:12px;
-  font-weight:650;letter-spacing:.05em;text-transform:uppercase}
 
 /* ------------------------------------------------------------ responsive */
 @media(max-width:1000px){
@@ -266,7 +262,6 @@ td .g i{display:block;height:100%;background:var(--accent);opacity:.7}
   .bar{padding:0 14px;gap:10px}
   .brand{font-size:14px} .live{font-size:12px}
   .hb{grid-template-columns:92px 1fr 56px;gap:8px}
-  .foot .fgrid{gap:22px}
 }
 @media print{
   .bar,.nav,.seg,.ico{display:none}

@@ -5,9 +5,10 @@
 
 {% block content %}
 <div class="ph"><h1>About</h1><span class="note">what this counts, and what it does not</span></div>
-<p class="lede">Patch Now! counts CVEs. That is the whole product: how many were published this year,
-how many all time, and how those break down by publisher, product and weakness type. Nothing
-here is weighted, scored or prioritised by us.</p>
+<p class="lede">Patch Now! ranks this year's exploited and critical CVEs so you know what to patch
+first, using CISA's KEV catalog, FIRST's EPSS scores and CVSS. The other pages count CVEs: how many
+were published this year, how many all time, and how those break down by publisher, product and
+weakness type.</p>
 
 <div class="grid" id="tiles"></div>
 
@@ -43,16 +44,16 @@ here is weighted, scored or prioritised by us.</p>
 
 <h2>Freshness</h2>
 <div class="note-box" id="fresh-box">
-  The site rebuilds <b>hourly</b>. Its data comes from an upstream mirror of the NVD and CVE
-  Program records, so the site can never be fresher than that feed &mdash; both timestamps are
-  shown below and in the header.
+  Each build pulls the newest records from an upstream mirror of the NVD and CVE Program data,
+  so the site is only as fresh as its last build, and never fresher than that feed &mdash; both
+  timestamps are shown below and in the header.
 </div>
 <div class="grid g3" style="margin-top:12px" id="fresh-tiles"></div>
 
 <h2>Using the data</h2>
 <div class="note-box">
-  Every number on this site is read from a JSON file you can fetch directly at
-  <code>cve.icu/data/</code>. No key, no rate limit, no registration. If you want the counts
+  Every number on this site is read from a JSON file you can fetch directly from
+  <code>data/</code> on this site. No key, no rate limit, no registration. If you want the counts
   rather than the pages, start there.
 </div>
 
@@ -62,8 +63,29 @@ here is weighted, scored or prioritised by us.</p>
   <a href="https://jerrygamblin.com/about/" style="color:var(--accent)" rel="noopener">Jerry Gamblin</a>.
   Python builds the data and renders static pages with Jinja. The pages ship no charting
   library &mdash; the charts here are counts, and counts draw fine with SVG and CSS.
-  Hosted on GitHub Pages. Source is on
-  <a href="https://github.com/rogolabs/cve.icu" style="color:var(--accent)" rel="noopener">GitHub</a>.
+</div></div>
+
+<h2 id="credits">Credits and notices</h2>
+<div class="panel"><div class="panel-b muted" style="font-size:13.5px;line-height:1.7">
+  <p>Patch Now! is a modified fork of
+  <a href="https://github.com/rogolabs/cve.icu" style="color:var(--accent)" rel="noopener">CVE.ICU</a>,
+  Copyright 2025 RogoLabs, used under the
+  <a href="https://www.apache.org/licenses/LICENSE-2.0" style="color:var(--accent)" rel="noopener">Apache License 2.0</a>.
+  RogoLabs and CVE.ICU do not build or endorse this site.</p>
+  <p style="margin-top:9px">CVE records: Copyright &copy; 1999&ndash;{{ current_year }}, The MITRE Corporation.
+  CVE&reg; is a registered trademark of The MITRE Corporation. Used under the
+  <a href="https://www.cve.org/Legal/TermsOfUse" style="color:var(--accent)" rel="noopener">CVE Terms of Use</a>:
+  &ldquo;MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free,
+  irrevocable copyright license to reproduce, prepare derivative works of, publicly display,
+  publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE&trade;).
+  Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright
+  designation and this license in any such copy.&rdquo;</p>
+  <p style="margin-top:9px">This product uses the NVD API but is not endorsed or certified by the NVD.</p>
+  <p style="margin-top:9px">Known exploited vulnerabilities come from the
+  <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" style="color:var(--accent)" rel="noopener">CISA KEV catalog</a>,
+  published under <a href="https://www.cisa.gov/sites/default/files/licenses/kev/license.txt" style="color:var(--accent)" rel="noopener">CC0 1.0</a>.
+  Exploit probabilities come from <a href="https://www.first.org/epss/" style="color:var(--accent)" rel="noopener">FIRST's EPSS</a>.
+  Neither CISA nor FIRST endorses this site.</p>
 </div></div>
 {% endblock %}
 
