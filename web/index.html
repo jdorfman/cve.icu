@@ -125,11 +125,11 @@ tr.kid td:first-child{border-left:2px solid var(--line-2)}
 <div class="ph">
   <h1>What to patch first</h1>
 </div>
-<p class="lede">Patch Now! ranks this year's CVEs by what is being exploited, not just by severity.
-<b>Exploited</b> means CISA lists it in its Known Exploited Vulnerabilities catalog. <b>Likely</b> means a
-CVSS 9.0+ bug with at least a 10% EPSS chance of exploitation in the next 30 days. <b>Severe</b> means CVSS 9.0+ alone.
-The table starts with every one you can fix right now: click <b>Prompt</b> to upgrade the package across your
-repositories with Sourcegraph's Agentic Batch Changes. Click a day on the heatmap to see everything published that day.</p>
+<p class="lede">Patch Now! ranks this year's CVEs by exploitation, not just severity.
+<b>Exploited</b>: on CISA's Known Exploited Vulnerabilities list. <b>Likely</b>: CVSS 9.0+ with at least a 10%
+EPSS chance of exploitation within 30 days. <b>Severe</b>: CVSS 9.0+.
+The table lists every CVE you can fix now; click <b>Prompt</b> to upgrade the package across your repositories
+with Sourcegraph's Agentic Batch Changes. Click a heatmap day to see everything published that day.</p>
 
 <h2>Heatmap <span class="side" id="heat-year"></span></h2>
 <div class="panel"><div class="panel-b"><div id="heat"></div></div></div>
