@@ -123,7 +123,8 @@ class CNAAnalyzer:
 
         return official_cnas
 
-    def resolve_cna_name(self, source_identifier: str | None, mappings: dict[str, str]) -> str:
+    @staticmethod
+    def resolve_cna_name(source_identifier: str | None, mappings: dict[str, str]) -> str:
         """Resolve CNA name from source identifier using various methods"""
         if not source_identifier:
             return "Unknown"

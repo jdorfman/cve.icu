@@ -17,8 +17,12 @@ import numpy as np
 
 
 try:
+    from data.cna_analysis import CNAAnalyzer
+    from data.cwe_analysis import CWE_NAMES
     from data.logging_config import get_logger
 except ImportError:  # pragma: no cover - depends on how the module is imported
+    from cna_analysis import CNAAnalyzer  # type: ignore[no-redef]
+    from cwe_analysis import CWE_NAMES  # type: ignore[no-redef]
     from logging_config import get_logger  # type: ignore[no-redef]
 
 logger = get_logger(__name__)
@@ -50,6 +54,7 @@ class CalendarAnalyzer:
             return []
 
         cve_records = []
+        current_year = str(datetime.now().year)
         try:
             with open(self.nvd_file, encoding="utf-8") as f:
                 data = json.load(f)
@@ -96,6 +101,8 @@ class CalendarAnalyzer:
                                 "published": published,
                                 "cvss_score": cvss_score,
                                 "display_score": display_score,
+                                # The full record, kept only for this year's CVEs, feeds the critical list.
+                                "cve": entry["cve"] if published.startswith(current_year) else None,
                             }
                         )
 
@@ -263,19 +270,141 @@ class CalendarAnalyzer:
         with open(output_file, "w") as f:
             json.dump(analysis_result, f, indent=2)
 
-        # This year's critical CVEs (CVSS 9.0+) by day, for the Patch Now! page's day table.
-        # Rows are [id, score] in publication order; ~12k rows a year keeps the file small.
-        current_year = str(datetime.now().year)
-        critical_by_day: dict[str, list[list[Any]]] = defaultdict(list)
-        for r in sorted(cve_records, key=lambda r: r["published"]):
-            if r["published"].startswith(current_year) and (r["display_score"] or 0) >= 9.0:
-                critical_by_day[r["published"][:10]].append([r["cve_id"], r["display_score"]])
-        with open(self.data_dir / "critical_cves_current_year.json", "w") as f:
-            json.dump({"latest": statistics["date_range"]["end"], "days": critical_by_day}, f, separators=(",", ":"))
+        self.write_critical_cves(cve_records, statistics["date_range"]["end"])
 
         if not self.quiet:
             logger.info(f"  ✅ Generated calendar analysis with {len(calendar_data):,} days of data")
         return analysis_result
+
+    def _read_cache_json(self, name: str) -> Any:
+        try:
+            with open(self.cache_dir / name, encoding="utf-8") as f:
+                return json.load(f)
+        except (FileNotFoundError, json.JSONDecodeError, OSError) as e:
+            logger.warning(f"    ⚠️  {name} unavailable for the critical list: {e}")
+            return {}
+
+    def write_critical_cves(self, cve_records: list[dict[str, Any]], latest: str) -> None:
+        """Write this year's CVEs worth patching, by publication day, for the Patch Now! table.
+
+        A CVE is listed when it is on CISA KEV, whatever its score, or scores CVSS 9.0
+        or higher. Each row carries what the table needs to rank it: KEV dates, EPSS,
+        the CVSS vector, what it affects, its weakness, and a patch link. Fields with
+        no value are left out to keep the file small.
+        """
+        kev = {
+            v["cveID"]: v
+            for v in self._read_cache_json("known_exploited_vulnerabilities.json").get("vulnerabilities", [])
+        }
+        epss = self._read_cache_json("epss_scores-current.json")
+        cna_names = self._read_cache_json("cna_name_map.json")
+        try:
+            with open(self.base_dir / "data" / "contact_email_mappings.json", encoding="utf-8") as f:
+                cna_names.update(json.load(f))
+        except (FileNotFoundError, json.JSONDecodeError, OSError):
+            pass
+
+        days: dict[str, list[dict[str, Any]]] = defaultdict(list)
+        for r in sorted((r for r in cve_records if r["cve"]), key=lambda r: r["published"]):
+            cve_id, cve = r["cve_id"], r["cve"]
+            if cve_id not in kev and (r["display_score"] or 0) < 9.0:
+                continue
+
+            row: dict[str, Any] = {"id": cve_id, "cvss": r["display_score"]}
+
+            description = next((d["value"] for d in cve.get("descriptions", []) if d.get("lang") == "en"), "")
+            description = " ".join(description.split())
+            row["description"] = description if len(description) <= 160 else description[:159].rstrip() + "…"
+
+            # Affected: NVD's CPE match, then the CNA's own affected entry, then the CNA itself.
+            cpe = next(
+                (
+                    m["criteria"].split(":")
+                    for cfg in cve.get("configurations", [])
+                    for node in cfg.get("nodes", [])
+                    for m in node.get("cpeMatch", [])
+                    if m.get("vulnerable") and m.get("criteria", "").count(":") >= 4
+                ),
+                None,
+            )
+            affected: dict[str, Any] = next(
+                (a for src in cve.get("affected", []) for a in src.get("affectedData", [])), {}
+            )
+            if cpe:
+                row["vendor"], row["product"] = (p.replace("_", " ") for p in cpe[3:5])
+            elif affected.get("vendor") and affected["vendor"].lower() not in ("n/a", "unknown"):
+                row["vendor"] = affected["vendor"]
+                if affected.get("product") and affected["product"].lower() not in ("n/a", "unknown"):
+                    row["product"] = affected["product"]
+            else:
+                row["vendor"] = CNAAnalyzer.resolve_cna_name(cve.get("sourceIdentifier"), cna_names)
+                row["vendor_is_cna"] = True
+
+            cwe = next(
+                (
+                    d["value"]
+                    for w in cve.get("weaknesses", [])
+                    for d in w.get("description", [])
+                    if d.get("value", "").startswith("CWE-")
+                ),
+                None,
+            )
+            if cwe:
+                row["cwe"] = cwe
+                if cwe[4:] in CWE_NAMES:
+                    row["cwe_name"] = CWE_NAMES[cwe[4:]]
+
+            metrics = cve.get("metrics", {})
+            cvss: dict[str, Any] = next(
+                (
+                    metrics[k][0].get("cvssData", {})
+                    for k in ("cvssMetricV40", "cvssMetricV31", "cvssMetricV30", "cvssMetricV2")
+                    if metrics.get(k)
+                ),
+                {},
+            )
+            if cvss:
+                row["cvss_version"] = cvss.get("version")
+                # v4.0 vectors list every optional metric as X (not defined); drop those.
+                row["vector"] = "/".join(p for p in cvss.get("vectorString", "").split("/") if not p.endswith(":X"))
+
+            if cve_id in epss:
+                row["epss"] = round(epss[cve_id]["epss_score"], 5)
+                row["epss_pct"] = round(epss[cve_id]["epss_percentile"], 4)
+
+            if cve_id in kev:
+                row["kev_added"] = kev[cve_id].get("dateAdded")
+                row["kev_due"] = kev[cve_id].get("dueDate")
+                if kev[cve_id].get("knownRansomwareCampaignUse") == "Known":
+                    row["ransomware"] = True
+
+            # NVD tags references only after analysing a CVE, so most new ones have no tags.
+            refs = cve.get("references", [])
+            for tag, kind in (("Patch", "patch"), ("Vendor Advisory", "advisory")):
+                url = next((ref["url"] for ref in refs if tag in ref.get("tags", [])), None)
+                if url:
+                    row["fix_url"], row["fix_kind"] = url, kind
+                    break
+
+            days[r["published"][:10]].append({k: v for k, v in row.items() if v is not None})
+
+        # One file per day (about 16 KB) so the page loads only the day it shows; the
+        # whole year is over 5 MB. The index carries the per-day counts.
+        day_dir = self.data_dir / "critical"
+        day_dir.mkdir(exist_ok=True)
+        for day, rows in days.items():
+            with open(day_dir / f"{day}.json", "w", encoding="utf-8") as f:
+                json.dump(rows, f, separators=(",", ":"), ensure_ascii=False)
+        with open(self.data_dir / "critical_cves_current_year.json", "w") as f:
+            json.dump(
+                {
+                    "latest": latest,
+                    "kev_as_of": max((v.get("dateAdded", "") for v in kev.values()), default=None),
+                    "days": {day: len(rows) for day, rows in days.items()},
+                },
+                f,
+                separators=(",", ":"),
+            )
 
     def generate_current_year_calendar_analysis(self) -> dict[str, Any] | None:
         """Generate current year specific calendar analysis"""

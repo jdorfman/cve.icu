@@ -20,6 +20,57 @@ except ImportError:  # pragma: no cover - depends on how the module is imported
 
 logger = get_logger(__name__)
 
+# Short names for the most common CWEs, keyed by numeric ID. Covers about 85% of
+# critical CVEs; anything else is shown by its ID.
+CWE_NAMES = {
+    "79": "Cross-site Scripting (XSS)",
+    "89": "SQL Injection",
+    "20": "Improper Input Validation",
+    "22": "Path Traversal",
+    "352": "Cross-Site Request Forgery (CSRF)",
+    "78": "OS Command Injection",
+    "190": "Integer Overflow",
+    "476": "NULL Pointer Dereference",
+    "94": "Code Injection",
+    "119": "Buffer Overflow",
+    "125": "Out-of-bounds Read",
+    "787": "Out-of-bounds Write",
+    "416": "Use After Free",
+    "200": "Information Exposure",
+    "434": "Unrestricted Upload of File",
+    "862": "Missing Authorization",
+    "863": "Incorrect Authorization",
+    "269": "Improper Privilege Management",
+    "287": "Improper Authentication",
+    "295": "Improper Certificate Validation",
+    "284": "Improper Access Control",
+    "306": "Missing Authentication",
+    "502": "Unsafe Deserialization",
+    "122": "Heap Buffer Overflow",
+    "121": "Stack Buffer Overflow",
+    "77": "Command Injection",
+    "918": "Server-Side Request Forgery (SSRF)",
+    "798": "Hard-coded Credentials",
+    "639": "Authorization Bypass via User-Controlled Key",
+    "288": "Auth Bypass via Alternate Path",
+    "693": "Protection Mechanism Failure",
+    "290": "Auth Bypass by Spoofing",
+    "266": "Incorrect Privilege Assignment",
+    "347": "Improper Signature Verification",
+    "120": "Classic Buffer Overflow",
+    "73": "External Control of File Name or Path",
+    "321": "Hard-coded Cryptographic Key",
+    "95": "Eval Injection",
+    "285": "Improper Authorization",
+    "88": "Argument Injection",
+    "346": "Origin Validation Error",
+    "307": "No Limit on Failed Logins",
+    "1336": "Template Injection",
+    "74": "Injection",
+    "345": "Insufficient Verification of Data Authenticity",
+    "640": "Weak Password Recovery",
+}
+
 
 @dataclass
 class CWEAnalyzer:
@@ -68,36 +119,12 @@ class CWEAnalyzer:
         # Calculate total CVEs with CWE from aggregated counts
         total_cves_with_cwe = sum(cwe["count"] for cwe in combined_cwe.values())
 
-        # Add common CWE descriptions for better understanding
-        cwe_descriptions = {
-            "79": "Cross-site Scripting (XSS)",
-            "89": "SQL Injection",
-            "20": "Improper Input Validation",
-            "22": "Path Traversal",
-            "352": "Cross-Site Request Forgery (CSRF)",
-            "78": "OS Command Injection",
-            "190": "Integer Overflow",
-            "476": "NULL Pointer Dereference",
-            "94": "Code Injection",
-            "119": "Buffer Overflow",
-            "125": "Out-of-bounds Read",
-            "787": "Out-of-bounds Write",
-            "416": "Use After Free",
-            "200": "Information Exposure",
-            "434": "Unrestricted Upload of File",
-            "862": "Missing Authorization",
-            "863": "Incorrect Authorization",
-            "269": "Improper Privilege Management",
-            "287": "Improper Authentication",
-            "295": "Improper Certificate Validation",
-        }
-
         # Enhance CWE entries with descriptions
         for cwe in top_cwes:
             cwe_id = cwe["id"]
-            if cwe_id in cwe_descriptions:
-                cwe["description"] = cwe_descriptions[cwe_id]
-                cwe["name"] = f"CWE-{cwe_id}: {cwe_descriptions[cwe_id]}"
+            if cwe_id in CWE_NAMES:
+                cwe["description"] = CWE_NAMES[cwe_id]
+                cwe["name"] = f"CWE-{cwe_id}: {CWE_NAMES[cwe_id]}"
             else:
                 cwe["description"] = f"CWE-{cwe_id}"
 
@@ -133,30 +160,6 @@ class CWEAnalyzer:
         # Get current year CWEs
         current_year_cwes = cwe_data["top_cwes"]
 
-        # Add descriptions to current year CWEs
-        cwe_descriptions = {
-            "79": "Cross-site Scripting (XSS)",
-            "89": "SQL Injection",
-            "20": "Improper Input Validation",
-            "22": "Path Traversal",
-            "352": "Cross-Site Request Forgery (CSRF)",
-            "78": "OS Command Injection",
-            "190": "Integer Overflow",
-            "476": "NULL Pointer Dereference",
-            "94": "Code Injection",
-            "119": "Buffer Overflow",
-            "125": "Out-of-bounds Read",
-            "787": "Out-of-bounds Write",
-            "416": "Use After Free",
-            "200": "Information Exposure",
-            "434": "Unrestricted Upload of File",
-            "862": "Missing Authorization",
-            "863": "Incorrect Authorization",
-            "269": "Improper Privilege Management",
-            "287": "Improper Authentication",
-            "295": "Improper Certificate Validation",
-        }
-
         # Enhance CWE entries with descriptions
         enhanced_cwes = []
         for cwe in current_year_cwes:
@@ -165,9 +168,9 @@ class CWEAnalyzer:
             enhanced_cwe = cwe.copy()
             enhanced_cwe["id"] = cwe_id  # Add id field for consistency
 
-            if cwe_id in cwe_descriptions:
-                enhanced_cwe["description"] = cwe_descriptions[cwe_id]
-                enhanced_cwe["name"] = f"CWE-{cwe_id}: {cwe_descriptions[cwe_id]}"
+            if cwe_id in CWE_NAMES:
+                enhanced_cwe["description"] = CWE_NAMES[cwe_id]
+                enhanced_cwe["name"] = f"CWE-{cwe_id}: {CWE_NAMES[cwe_id]}"
             else:
                 enhanced_cwe["description"] = f"CWE-{cwe_id}"
                 enhanced_cwe["name"] = f"CWE-{cwe_id}"

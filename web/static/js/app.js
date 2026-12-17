@@ -379,8 +379,8 @@
       const legend = document.createElement('div');
       legend.className = 'heat-legend';
       legend.innerHTML = `<span>Fewer</span>${[0, 1, 2, 3, 4]
-        .map(l => `<i data-l="${l}"></i>`).join('')}<span>More</span>
-        <span style="margin-left:auto">${fmt.n(days.reduce((s, d) => s + d.value, 0))} CVEs across ${days.length} days</span>`;
+        .map(l => `<i data-l="${l}"></i>`).join('')}<span>More</span>${opt.total === false ? '' : `
+        <span style="margin-left:auto">${fmt.n(days.reduce((s, d) => s + d.value, 0))} CVEs across ${days.length} days</span>`}`;
       host.appendChild(legend);
 
       if (opt.export !== false) {
