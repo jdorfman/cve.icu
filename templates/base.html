@@ -37,14 +37,6 @@
     } catch (e) {}
   })();
 </script>
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-W0CE61HN2F"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-W0CE61HN2F');
-</script>
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
@@ -60,13 +52,8 @@
 <nav class="nav" aria-label="Sections">
   <ul>
     <li><a href="index.html"    {% if nav == 'home'    %}class="on" aria-current="page"{% endif %}>Home</a></li>
-    <li><a href="overview.html" {% if nav == 'overview'%}class="on" aria-current="page"{% endif %}>Overview</a></li>
-    <li><a href="years.html"    {% if nav == 'years'   %}class="on" aria-current="page"{% endif %}>Years</a></li>
-    <li><a href="calendar.html" {% if nav == 'calendar'%}class="on" aria-current="page"{% endif %}>Calendar</a></li>
     <li><a href="cna.html"      {% if nav == 'cna'     %}class="on" aria-current="page"{% endif %}>Publishers</a></li>
     <li><a href="cpe.html"      {% if nav == 'cpe'     %}class="on" aria-current="page"{% endif %}>Products</a></li>
-    <li><a href="cwe.html"      {% if nav == 'cwe'     %}class="on" aria-current="page"{% endif %}>Weaknesses</a></li>
-    <li><a href="scoring.html"  {% if nav == 'scoring' %}class="on" aria-current="page"{% endif %}>Scoring</a></li>
     <li><a href="about.html"    {% if nav == 'about'   %}class="on" aria-current="page"{% endif %}>About</a></li>
   </ul>
 </nav>
