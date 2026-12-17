@@ -15,7 +15,7 @@ import sys
 import tempfile
 from collections import defaultdict
 from dataclasses import dataclass
-from datetime import UTC, datetime
+from datetime import UTC, date, datetime
 from functools import cache
 from pathlib import Path
 from typing import Annotated, Any, cast
@@ -298,6 +298,29 @@ class CVESiteBuilder:
         except Exception as e:
             logger.error(f"❌ Sequential data refresh failed: {e}")
             return False
+
+    def refresh_threat_feeds(self) -> None:
+        """Fetch KEV and EPSS on every build; both are small and set the Patch Now! priorities.
+
+        The downloader's 6-hour cache check reads file mtimes, which reflect checkout
+        time for the copies committed to the repo, so a plain build used to keep a
+        months-old catalog. On a network failure the downloader keeps the cached copy.
+        """
+        from download_cve_data import CVEDataDownloader
+
+        downloader = CVEDataDownloader(cache_dir=self.cache_dir, quiet=self.quiet)
+        if downloader.download_kev_data(force=True):
+            downloader.parse_kev_json()
+        if downloader.download_epss_data(force=True):
+            downloader.parse_epss_csv()
+
+        try:
+            with open(self.cache_dir / "known_exploited_vulnerabilities.json", encoding="utf-8") as f:
+                released = str(json.load(f).get("dateReleased", ""))[:10]
+        except (OSError, json.JSONDecodeError):
+            released = ""
+        if released and (datetime.now(UTC).date() - date.fromisoformat(released)).days > 14:
+            logger.warning(f"⚠️  KEV catalog was released {released}; the Exploited tier may be missing entries")
 
     def clean_build(self) -> None:
         """Clean and recreate the active output directory."""
@@ -1321,6 +1344,8 @@ class CVESiteBuilder:
             if refresh_data and not self.refresh_data(force=force_refresh, accept_baseline=accept_baseline):
                 logger.error("❌ Data refresh failed, cannot continue build")
                 return False
+            if not refresh_data:
+                self.refresh_threat_feeds()
 
             # Step 1: Clean build directory
             self.clean_build()
