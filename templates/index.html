@@ -78,7 +78,7 @@ tr.kid td:first-child{border-left:2px solid var(--line-2)}
 <b>Exploited</b>: on CISA's Known Exploited Vulnerabilities list. <b>Likely</b>: CVSS 9.0+ with at least a 10%
 EPSS chance of exploitation within 30 days. <b>Severe</b>: CVSS 9.0+.
 The table lists every CVE you can fix now; click <b>Prompt</b> to upgrade the package across your repositories
-with Sourcegraph's Agentic Batch Changes. Click a heatmap day to see everything published that day.</p>
+with Sourcegraph's Agentic Batch Changes. Click a month to see everything published that month.</p>
 
 <h2>Heatmap <span class="side" id="heat-year"></span></h2>
 <div class="panel"><div class="panel-b"><div id="heat"></div></div></div>
@@ -123,7 +123,7 @@ CVE.page(async (S) => {
     .sort((a, b) => a.date.localeCompare(b.date));
 
   el('#heat-year').textContent = year;
-  const svg = chart.heat('#heat', days, { export: false, total: false });
+  const svg = chart.months('#heat', days);
 
   const TIERS = ['Exploited', 'Likely', 'Severe'];
   const tier = r => r.kev_added ? 0 : (r.epss ?? 0) >= 0.1 ? 1 : 2;
@@ -152,12 +152,10 @@ CVE.page(async (S) => {
     ['CVSS', 'cvss', 1], ['EPSS', 'epss', 1], ['KEV', 'kev', 1]
   ];
 
-  // date is null while the table shows every fixable CVE, or the heatmap day it shows.
+  // date is null while the table shows every fixable CVE, or the heatmap month (YYYY-MM) it shows.
   const PAGE = 20;
   const state = { date: null, rows: [], sort: 'date', f: { fix: true }, vendor: '', open: new Set(), page: 0 };
   const day = d => new Date(`${d}T00:00`).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
-  // The Published column only means something when the table spans several days.
-  const cols = () => COLS.map((c, i) => i).filter(i => !(state.date && COLS[i][1] === 'date'));
 
   const SG = '<svg class="sg" viewBox="0 0 38 38" aria-hidden="true"><g fill="var(--sg-comp-icon-color, #F34E3F)"><path d="m15.308 10.493 4.604 1.228L16.776 0l-5.31 1.43 1.89 7.107c.253.953 1 1.703 1.952 1.956M7.524 34.367l10.044-10.025L21.224 38l5.31-1.43-5.29-19.83-19.832-5.286L0 16.794l13.646 3.648-10.003 10.01zM26.252 18.066l1.233 4.624a2.76 2.76 0 0 0 1.951 1.954l7.15 1.9 1.412-5.34zM30.474 3.63l-4.57 4.566a2.76 2.76 0 0 0-.812 1.89l-.073 2.895 2.677.094c-.035 0 .034 0 0 0 .733 0 1.422-.287 1.94-.805l4.718-4.724z"/></g></svg>';
 
@@ -255,7 +253,7 @@ CVE.page(async (S) => {
   }
   const tr = (r, cls = '') => {
     const c = cells(r);
-    return `<tr class="${cls}">${cols().map(i => `<td class="${COLS[i][2] ? 'num' : ''}">${c[i]}</td>`).join('')}</tr>`;
+    return `<tr class="${cls}">${COLS.map((col, i) => `<td class="${col[2] ? 'num' : ''}">${c[i]}</td>`).join('')}</tr>`;
   };
 
   function draw() {
@@ -274,7 +272,7 @@ CVE.page(async (S) => {
       (!state.vendor || r.vkey === state.vendor)).sort(SORTS[state.sort]);
     el('#day-note').textContent = shown.length === rows.length ? '' : `showing ${fmt.n(shown.length)}`;
 
-    const head = `<thead><tr>${cols().map(i => COLS[i]).map(([label, key, num]) => `<th class="${num ? 'num' : ''} ${key ? 'sortable' : ''}" ${key ? `data-k="${key}"` : ''}>
+    const head = `<thead><tr>${COLS.map(([label, key, num]) => `<th class="${num ? 'num' : ''} ${key ? 'sortable' : ''}" ${key ? `data-k="${key}"` : ''}>
       ${label}${state.sort === key ? '<span class="ar">▼</span>' : ''}</th>`).join('')}</tr></thead>`;
 
     let items;
@@ -286,7 +284,7 @@ CVE.page(async (S) => {
         const open = state.open.has(key), best = g[0];
         const maxEpss = Math.max(...g.map(r => r.epss ?? 0));
         return `<tr class="grp" data-g="${esc(key)}" aria-expanded="${open}">
-          <td>${badge(best.tier)}</td>${state.date ? '' : `<td><span class="n" title="${esc(best.date)}">${day(best.date)}</span></td>`}
+          <td>${badge(best.tier)}</td><td><span class="n" title="${esc(best.date)}">${day(best.date)}</span></td>
           <td><span class="caret">${open ? '▾' : '▸'}</span><b>${esc(best.vendor)}</b>
             <span class="faint">· ${g.length} CVEs${g[0].tier === 0 ? ` · ${g.filter(r => r.tier === 0).length} exploited` : ''}</span></td>
           <td><span class="faint">${g.filter(r => r.pkg).length} with a prompt · ${g.filter(r => r.fix_url).length} linked</span></td>
@@ -334,18 +332,21 @@ CVE.page(async (S) => {
   });
   el('#vendor').onchange = e => { state.vendor = e.target.value; state.page = 0; draw(); };
 
-  // Show one heatmap day, or with no date, every fixable CVE this year.
+  // Show one heatmap month, or with no date, every fixable CVE this year.
   async function showDay(date = null) {
     all('#heat .hc').forEach(r => r.classList.toggle('sel', r.dataset.date === date));
-    el('#day-title').textContent = date ? `Published ${date}` : `Fix these now · ${year}`;
+    el('#day-title').textContent = date
+      ? `Published in ${new Date(`${date}-01T00:00`).toLocaleDateString('en-US', { month: 'long', year: 'numeric' })}`
+      : `Fix these now · ${year}`;
     el('#show-all').hidden = !date;
     el('.pn-ctl [data-f="fix"]').hidden = !date;  // every row already has a fix
     state.date = date;
     state.sort = date ? (state.sort === 'date' ? 'tier' : state.sort) : 'date';
     const rows = !date ? await CVE.json('critical/fixable.json')
-      : index.days[date] ? await CVE.json(`critical/${date}.json`) : [];
+      : (await Promise.all(Object.keys(index.days).filter(d => d.startsWith(date)).map(d =>
+        CVE.json(`critical/${d}.json`).then(rs => rs.map(r => ({ ...r, date: d })))))).flat();
     if (state.date !== date) return;  // a later click won
-    rows.forEach(r => { r.tier = tier(r); r.vkey = (r.vendor || '').toLowerCase(); r.date ??= date; });
+    rows.forEach(r => { r.tier = tier(r); r.vkey = (r.vendor || '').toLowerCase(); });
     state.rows = rows;
     state.page = 0;
     state.open.clear();
@@ -360,7 +361,7 @@ CVE.page(async (S) => {
     if (!rows.length) {
       el('#day-sum').innerHTML = '';
       el('#day-note').textContent = '';
-      el('#day-table').innerHTML = '<div class="empty">Nothing exploited or critical. Cool, you can take the day off. 🏖️</div>';
+      el('#day-table').innerHTML = '<div class="empty">Nothing exploited or critical. Cool, you can take the month off. 🏖️</div>';
       return;
     }
     draw();

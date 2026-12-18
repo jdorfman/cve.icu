@@ -392,6 +392,47 @@
       return svg;
     },
 
+    /** One square per month, shaded by the month's average CVEs a day. days: [{date:'YYYY-MM-DD', value}] */
+    months(node, days) {
+      const host = el(node);
+      if (!host) return;
+      host.innerHTML = '';
+      if (!days.length) { host.innerHTML = '<div class="empty">No data</div>'; return; }
+
+      const by = new Map();
+      days.forEach(d => {
+        const m = by.get(d.date.slice(0, 7)) || { sum: 0, n: 0 };
+        m.sum += d.value; m.n += 1;
+        by.set(d.date.slice(0, 7), m);
+      });
+      const months = [...by].map(([month, m]) => ({ month, sum: m.sum, avg: m.sum / m.n }));
+      const avgs = months.map(m => m.avg);
+      const lo = Math.min(...avgs), hi = Math.max(...avgs);
+      const level = a => !a ? 0 : 1 + Math.round(3 * (a - lo) / ((hi - lo) || 1));
+
+      // A square is the size of a 2x2 block of the day heatmap's cells.
+      const cell = 42, gap = 6, top = 18;
+      const W = months.length * (cell + gap) - gap, H = top + cell + 2;
+      const svg = svgEl(host, W, H, 'Average daily CVEs by month');
+      svg.style.width = `${W}px`;
+      svg.style.maxWidth = '100%';
+      svg.innerHTML = months.map((m, i) => {
+        const x = i * (cell + gap);
+        const name = new Date(`${m.month}-01T00:00:00`).toLocaleDateString('en-US', { month: 'short' });
+        return `<text class="ax" x="${x + cell / 2}" y="${top - 6}" text-anchor="middle">${name}</text>
+          <rect class="hc" data-l="${level(m.avg)}" data-date="${m.month}" x="${x}" y="${top}"
+          width="${cell}" height="${cell}" rx="4"
+          data-tip="${name}: ${m.avg.toFixed(1)} CVEs a day on average (${fmt.n(m.sum)} total)"/>`;
+      }).join('');
+      wireTips(svg);
+
+      const legend = document.createElement('div');
+      legend.className = 'heat-legend';
+      legend.innerHTML = `<span>Fewer</span>${[1, 2, 3, 4].map(l => `<i data-l="${l}"></i>`).join('')}<span>More</span>`;
+      host.appendChild(legend);
+      return svg;
+    },
+
     /** Ranked list with inline magnitude bars (a list, not a chart - CSV only). */
     rank(node, items, opt = {}) {
       const host = el(node);
