@@ -6,24 +6,15 @@
 {% block content %}
 <div class="ph"><h1>About</h1><span class="note">what this counts, and what it does not</span></div>
 <p class="lede">Patch Now! ranks this year's exploited and critical CVEs so you know what to patch
-first, using CISA's KEV catalog, FIRST's EPSS scores and CVSS. The other pages count CVEs: how many
-were published this year, how many all time, and how those break down by publisher, product and
-weakness type.</p>
+first, using CISA's KEV catalog, FIRST's EPSS scores and CVSS.</p>
 
 <h2>Freshness</h2>
 <div class="note-box" id="fresh-box">
   Each build pulls the newest records from an upstream mirror of the NVD and CVE Program data,
-  so the site is only as fresh as its last build, and never fresher than that feed &mdash; both
+  so the site is only as fresh as its last build, and never fresher than that feed. Both
   timestamps are shown below and in the header.
 </div>
 <div class="grid g3" style="margin-top:12px" id="fresh-tiles"></div>
-
-<h2>Using the data</h2>
-<div class="note-box">
-  Every number on this site is read from a JSON file you can fetch directly from
-  <code>data/</code> on this site. No key, no rate limit, no registration. If you want the counts
-  rather than the pages, start there.
-</div>
 
 <h2 id="contact">Who runs it</h2>
 <div class="panel"><div class="panel-b muted" style="font-size:13.5px;line-height:1.7">
