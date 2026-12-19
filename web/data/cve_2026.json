@@ -993,7 +993,7 @@
     ]
   },
   "processing_stats": {
-    "processed_at": "2026-12-19T03:43:56.801654",
+    "processed_at": "2026-12-19T05:20:58.811046",
     "data_source": "data/cache/nvd.json"
   }
 }

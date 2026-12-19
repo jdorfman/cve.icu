@@ -732,7 +732,7 @@
     ]
   },
   "processing_stats": {
-    "processed_at": "2026-12-19T03:43:48.270143",
+    "processed_at": "2026-12-19T05:20:50.758379",
     "data_source": "data/cache/nvd.json"
   }
 }

@@ -2,20 +2,20 @@
   "stats": {
     "total_cnas_in_analysis": 515,
     "official_cna_registry_count": 585,
-    "exact_matches": 473,
+    "exact_matches": 472,
     "case_mismatches": 1,
     "org_name_matches": 6,
     "normalized_matches": 6,
     "partial_matches": 4,
-    "unmatched": 25,
-    "exact_match_cves": 426770,
+    "unmatched": 26,
+    "exact_match_cves": 426703,
     "case_mismatch_cves": 185,
     "org_name_match_cves": 877,
     "normalized_match_cves": 1714,
     "partial_match_cves": 115,
-    "unmatched_cves": 1062,
-    "exact_match_pct": 99.08,
-    "issues_pct": 0.92
+    "unmatched_cves": 1129,
+    "exact_match_pct": 99.07,
+    "issues_pct": 0.93
   },
   "exact_matches": [
     {
@@ -806,6 +806,14 @@
       "confidence": null
     },
     {
+      "cna_name": "rami.io",
+      "cve_count": 67,
+      "kev_count": 0,
+      "epss_high_count": 0,
+      "match_type": null,
+      "confidence": null
+    },
+    {
       "cna_name": "TML",
       "cve_count": 64,
       "kev_count": 0,
@@ -934,7 +942,7 @@
       "confidence": null
     },
     {
-      "cna_name": "OpenBMC",
+      "cna_name": "Cybellum",
       "cve_count": 2,
       "kev_count": 0,
       "epss_high_count": 0,
@@ -942,7 +950,7 @@
       "confidence": null
     },
     {
-      "cna_name": "Cybellum",
+      "cna_name": "OpenBMC",
       "cve_count": 2,
       "kev_count": 0,
       "epss_high_count": 0,
