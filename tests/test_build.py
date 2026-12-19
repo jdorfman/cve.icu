@@ -97,6 +97,25 @@ class TestBuildOutputExists:
             )
 
 
+def test_full_build_keeps_the_hand_made_files_in_web(tmp_path: Path) -> None:
+    """A full build stages a fresh web/ and copies back only the root files it lists.
+
+    A file added to web/ by hand, such as robots.txt, is deleted by the next scheduled
+    build unless ensure_static_assets() copies it.
+    """
+    from build import CVESiteBuilder
+
+    builder = CVESiteBuilder(quiet=True)
+    builder._set_output_dirs(tmp_path)
+    builder.ensure_static_assets()
+
+    generated = {t.name for t in TEMPLATES_DIR.glob("*.html")}
+    hand_made = {p.name for p in WEB_DIR.iterdir() if p.is_file() and p.name not in generated}
+    assert hand_made, "web/ should hold at least the favicon"
+    assert hand_made <= {p.name for p in tmp_path.iterdir()}
+    assert (tmp_path / "static" / "js" / "app.js").exists()
+
+
 class TestBuildOutputValidity:
     """Verify that build outputs are valid and well-formed."""
 

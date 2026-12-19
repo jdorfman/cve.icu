@@ -4,7 +4,8 @@ import json
 from datetime import datetime
 from pathlib import Path
 
-from data.calendar_analysis import CalendarAnalyzer, package_fix
+from data.calendar_analysis import CalendarAnalyzer, normalize_vendor, package_fix
+from data.vendor_aliases import VENDOR_ALIASES
 
 
 YEAR = datetime.now().year
@@ -158,6 +159,14 @@ def test_vendor_names_merge_into_one_spelling(tmp_path: Path) -> None:
     assert {rows[f"CVE-0000-000{i}"]["vendor"] for i in (4, 5, 6)} == {"Acme"}
     assert (rows["CVE-0000-0007"]["vendor"], rows["CVE-0000-0007"]["product"]) == ("WidgetCo", "gateway")
     assert rows["CVE-0000-0008"]["vendor"] == "Bolt Labs"
+
+
+def test_vendor_aliases_are_keyed_the_way_names_are_looked_up() -> None:
+    # A key with capitals or doubled spaces never matches, and an alias whose name is
+    # itself aliased gives one vendor two names, so either mistake fails silently.
+    for key, name in VENDOR_ALIASES.items():
+        assert key == " ".join(key.split()).lower(), key
+        assert normalize_vendor(name) == name, (key, name)
 
 
 def affected(*entries: dict) -> dict:

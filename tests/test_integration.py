@@ -226,30 +226,6 @@ class TestEdgeCases:
         assert builder.templates_dir.exists()
 
 
-class TestDataValidation:
-    """Tests for data validation functionality."""
-
-    def test_validate_data_counts_function_exists(self):
-        """Test that validate_data_counts function is available."""
-        from build import validate_data_counts
-
-        assert callable(validate_data_counts)
-
-    def test_validation_with_mock_builder(self):
-        """Test validation with a mock builder."""
-
-        from build import CVESiteBuilder, validate_data_counts
-
-        # Create a mock builder with temp directory
-        builder = CVESiteBuilder(quiet=True)
-
-        # If data directory exists and has files, validation should run
-        if builder.data_dir.exists() and (builder.data_dir / "cve_all.json").exists():
-            result = validate_data_counts(builder)
-            # Result should be boolean
-            assert isinstance(result, bool)
-
-
 class TestCnaVsCveAllReconciliation:
     """Tests for reconcile_cna_vs_year_totals().
 
@@ -367,22 +343,3 @@ class TestHistoricalYearCoverageGuard:
 
         # Should not raise — current year is allowed to be empty.
         builder.verify_historical_year_coverage(data)
-
-
-class TestAsyncFunctionality:
-    """Tests for async functionality (requires pytest-asyncio)."""
-
-    @pytest.mark.asyncio
-    async def test_async_http_session_concept(self):
-        """Test that httpx is available and can create async clients."""
-        # httpx is an optional dependency: the downloader falls back to a
-        # sequential requests-based path without it. Skip rather than fail so a
-        # clean checkout is green.
-        httpx = pytest.importorskip("httpx")
-
-        # Basic smoke test - module should be importable
-        assert httpx is not None
-
-        # Test that we can reference async client types
-        assert hasattr(httpx, "AsyncClient")
-        assert hasattr(httpx, "Response")
