@@ -235,7 +235,7 @@ td .g i{display:block;height:100%;background:var(--accent);opacity:.7}
   font:550 12px var(--num);padding:4px 9px;border-radius:6px}
 .chip:hover{color:var(--fg);border-color:var(--line-2)}
 .chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
-.note-box{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);
+.note-box{background:var(--panel);border:1px solid var(--line);
   border-radius:var(--r-sm);padding:13px 15px;font-size:13.5px;color:var(--dim);line-height:1.6}
 .note-box b{color:var(--fg);font-weight:600}
 .note-box code{font:12px var(--num);background:var(--panel-2);padding:1px 5px;border-radius:3px}
