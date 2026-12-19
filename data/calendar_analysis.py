@@ -48,6 +48,33 @@ REGISTRIES = {
 }
 VERSION = re.compile(r"v?\d+(\.\d+)*([-+.][0-9A-Za-z.-]+)?")
 
+# Vendors the sources name more than one way, keyed by lowercase name. Spellings that
+# differ only in case merge without an entry here.
+VENDOR_ALIASES = {
+    "apache": "Apache Software Foundation",
+    "apache http server project": "Apache Software Foundation",
+    "eclipse": "Eclipse Foundation",
+    "golang": "Go",
+    "go standard library": "Go",
+    "go toolchain": "Go",
+    "kebev2v": "kubev2v",
+    "n2w": "N2WS",
+    "n2ws": "N2WS",
+    "pyload": "pyLoad",
+    "pyload-ng project": "pyLoad",
+}
+
+
+def normalize_vendor(name: str) -> str:
+    """One spelling per vendor: collapse spaces, drop stray backslashes, apply aliases."""
+    name = " ".join(name.replace("\\", " ").split())
+    return VENDOR_ALIASES.get(name.lower(), name)
+
+
+def _cpe_fields(criteria: str) -> list[str]:
+    """Split a CPE 2.3 name on its colons, keeping escaped ones such as archive\\:\\:tar."""
+    return [re.sub(r"\\(.)", r"\1", p) for p in re.split(r"(?<!\\):", criteria)]
+
 
 def _version_key(v: str) -> list[int]:
     return [int(n) for n in re.findall(r"\d+", v)]
@@ -377,7 +404,7 @@ class CalendarAnalyzer:
             # Affected: NVD's CPE match, then the CNA's own affected entry, then the CNA itself.
             cpe = next(
                 (
-                    m["criteria"].split(":")
+                    _cpe_fields(m["criteria"])
                     for cfg in cve.get("configurations", [])
                     for node in cfg.get("nodes", [])
                     for m in node.get("cpeMatch", [])
@@ -397,6 +424,7 @@ class CalendarAnalyzer:
             else:
                 row["vendor"] = CNAAnalyzer.resolve_cna_name(cve.get("sourceIdentifier"), cna_names)
                 row["vendor_is_cna"] = True
+            row["vendor"] = normalize_vendor(row["vendor"])
 
             cwe = next(
                 (
@@ -446,6 +474,17 @@ class CalendarAnalyzer:
             row["pkg"] = package_fix(cve)
 
             days[r["published"][:10]].append({k: v for k, v in row.items() if v is not None})
+
+        # Spellings that differ only in case ("google", "Google") become the most common
+        # capitalized one, so the vendor filter and grouping count them together.
+        spellings: dict[str, defaultdict[str, int]] = defaultdict(lambda: defaultdict(int))
+        for rows in days.values():
+            for row in rows:
+                spellings[row["vendor"].lower()][row["vendor"]] += 1
+        canonical = {key: max(names, key=lambda n: (n != n.lower(), names[n], n)) for key, names in spellings.items()}
+        for rows in days.values():
+            for row in rows:
+                row["vendor"] = canonical[row["vendor"].lower()]
 
         # One file per day (about 16 KB) so the page loads only the day it shows; the
         # whole year is over 5 MB. The index carries the per-day counts.

@@ -115,6 +115,40 @@ def test_lists_kev_at_any_score_and_others_only_from_cvss_9(tmp_path: Path) -> N
     assert fixable == [{"date": DAY, **crit}]
 
 
+def test_vendor_names_merge_into_one_spelling(tmp_path: Path) -> None:
+    cache, out = tmp_path / "cache", tmp_path / "out"
+    cache.mkdir()
+    out.mkdir()
+
+    def cpe(criteria: str) -> dict:
+        return {"configurations": [{"nodes": [{"cpeMatch": [{"vulnerable": True, "criteria": criteria}]}]}]}
+
+    records = [
+        # CPE escapes colons inside a name; they must not split the vendor field.
+        nvd_entry("CVE-0000-0001", 9.8, **cpe("cpe:2.3:a:archive\\:\\:tar_project:archive\\:\\:tar:*:*")),
+        # Aliases, matched in any case.
+        nvd_entry("CVE-0000-0002", 9.8, **cpe("cpe:2.3:a:golang:go:*")),
+        nvd_entry("CVE-0000-0003", 9.8, **affected({"vendor": "Go Standard Library", "product": "net/http"})),
+        # Case-only duplicates take the capitalized spelling, even when it is the rarer one.
+        nvd_entry("CVE-0000-0004", 9.8, **cpe("cpe:2.3:a:acme:portal:*")),
+        nvd_entry("CVE-0000-0005", 9.8, **cpe("cpe:2.3:a:acme:portal:*")),
+        nvd_entry("CVE-0000-0006", 9.8, **affected({"vendor": "Acme", "product": "portal"})),
+    ]
+    (cache / "nvd.json").write_text(json.dumps(records))
+    (cache / "known_exploited_vulnerabilities.json").write_text(json.dumps({"vulnerabilities": []}))
+    (cache / "epss_scores-current.json").write_text("{}")
+
+    CalendarAnalyzer(tmp_path, cache, out, quiet=True).generate_calendar_analysis()
+
+    rows = {r["id"]: r for r in json.loads((out / "critical" / f"{DAY}.json").read_text())}
+    assert (rows["CVE-0000-0001"]["vendor"], rows["CVE-0000-0001"]["product"]) == (
+        "archive::tar project",
+        "archive::tar",
+    )
+    assert rows["CVE-0000-0002"]["vendor"] == rows["CVE-0000-0003"]["vendor"] == "Go"
+    assert {rows[f"CVE-0000-000{i}"]["vendor"] for i in (4, 5, 6)} == {"Acme"}
+
+
 def affected(*entries: dict) -> dict:
     return {"affected": [{"affectedData": list(entries)}]}
 
