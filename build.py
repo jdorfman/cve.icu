@@ -356,9 +356,9 @@ class CVESiteBuilder:
             else:
                 self.print_verbose(f"  ⚠️  Missing {file_path}")
 
-        # Preserve root-level files the build does not generate: the GitHub Pages
-        # custom domain, the favicon, and the web app manifest.
-        for root_file_name in ["CNAME", "favicon.ico", "manifest.webmanifest"]:
+        # Preserve root-level files the build does not generate: the favicon and
+        # the web app manifest.
+        for root_file_name in ["favicon.ico", "manifest.webmanifest"]:
             source_root_file = self.output_root_dir / root_file_name
             destination_root_file = self.web_dir / root_file_name
             if source_root_file.exists():

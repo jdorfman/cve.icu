@@ -29,8 +29,6 @@ concurrency:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 jobs:
   build-and-deploy:
@@ -69,14 +67,31 @@ jobs:
     - name: Validate build output
       run: python build.py validate --quiet
 
-    - name: Copy CNAME for GitHub Pages
-      run: cp CNAME web/CNAME
-      
-    - name: Deploy to GitHub Pages
-      uses: peaceiris/actions-gh-pages@v4
+    # wrangler.jsonc serves web/ as static assets on patch-now.justindorfman.com.
+    - name: Deploy to Cloudflare Workers
       if: github.ref == 'refs/heads/main'
-      with:
-        github_token: ${{ secrets.GITHUB_TOKEN }}
-        publish_dir: ./web
-        publish_branch: gh-pages
-        force_orphan: true
+      env:
+        CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        CLOUDFLARE_ACCOUNT_ID: a47cb50a5660184497780664cab6ef79
+      run: npx --yes wrangler@4.176.0 deploy
+
+    # Commit the first build of each UTC day. Besides keeping the data in Git,
+    # this keeps the repository active: GitHub disables scheduled workflows in a
+    # public repository after 60 days without commits.
+    - name: Commit the day's data refresh
+      if: github.ref == 'refs/heads/main'
+      run: |
+        today=$(date -u +%F)
+        if [ -n "$(git log -1 --format=%h --grep="^Refresh data through $today\$")" ]; then
+          echo "Already committed today's data"
+          exit 0
+        fi
+        git add web data/cache
+        if git diff --cached --quiet; then
+          echo "No data changes"
+          exit 0
+        fi
+        git -c user.name="github-actions[bot]" \
+            -c user.email="41898783+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Refresh data through $today"
+        git push origin HEAD:main || echo "::warning::main moved during the build; the next run commits the data"

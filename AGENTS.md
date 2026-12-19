@@ -18,4 +18,8 @@ The site is static, and a new orb previews whatever `web/` holds in Git, without
 - Tests: `.venv/bin/python -m pytest tests -q`
 - Lint: `.venv/bin/ruff check . && .venv/bin/ruff format --check .`
 
-GitHub Actions is off on the fork, so run the tests and lint yourself before pushing.
+Run the tests and lint yourself before pushing.
+
+## Deploy
+
+`.github/workflows/deploy.yml` builds hourly and on every push to `main`, then runs `wrangler deploy`, which serves `web/` from the `patch-now` Cloudflare Worker at https://patch-now.justindorfman.com (see `wrangler.jsonc`). The first build of each UTC day also commits "Refresh data through YYYY-MM-DD". The deploy needs the `CLOUDFLARE_API_TOKEN` repository secret.
