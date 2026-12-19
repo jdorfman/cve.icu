@@ -31,6 +31,19 @@
 <style>
 #heat .hc{cursor:pointer}
 #heat .hc.sel{stroke:var(--fg);stroke-width:2}
+.hm{display:flex;gap:24px;flex-wrap:wrap;align-items:center}
+#heat{flex:none;max-width:100%}
+#mdet{flex:1;min-width:260px;border-left:1px solid var(--line);padding-left:24px;display:flex;flex-direction:column;gap:10px}
+#mdet h3{font-size:15px;font-weight:650}
+.mstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.mstats div{background:var(--panel-2);border:1px solid var(--line);border-radius:var(--r-sm);padding:9px 12px}
+.mstats b{display:block;font:650 20px var(--num)}
+.mstats span{font-size:12px;color:var(--dim)}
+.mnote{font-size:12.5px;color:var(--dim)}
+.mpitch{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--dim);border-top:1px solid var(--line);padding-top:10px}
+.mpitch b{color:var(--fg);font-family:var(--num)}
+.mpitch a{color:var(--accent);font-weight:600}
+@media(max-width:620px){ #mdet{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:12px}}
 .ph{align-items:center}
 .hdlg-body{margin-bottom:20px;font-size:14px;line-height:1.6}
 
@@ -138,7 +151,7 @@ with Sourcegraph's Agentic Batch Changes. Click a month to see everything publis
 </dialog>
 
 <h2>Heatmap <span class="side" id="heat-year"></span></h2>
-<div class="panel"><div class="panel-b"><div id="heat"></div></div></div>
+<div class="panel"><div class="panel-b hm"><div id="heat"></div><div id="mdet" aria-live="polite"></div></div></div>
 
 <h2 id="day-h"><span id="day-title"></span> <span class="side" id="day-note"></span>
   <button class="chip" id="show-all" hidden>Show all fixable</button></h2>
@@ -399,6 +412,39 @@ CVE.page(async (S) => {
   });
   el('#vendor').onchange = e => { state.vendor = e.target.value; state.page = 0; draw(); };
 
+  // Every critical CVE published in one month (YYYY-MM), from its day files.
+  const monthRows = async m => (await Promise.all(Object.keys(index.days).filter(d => d.startsWith(m)).map(d =>
+    CVE.json(`critical/${d}.json`).then(rs => rs.map(r => ({ ...r, date: d })))))).flat();
+
+  // The panel beside the heatmap: the month the table shows, else the latest month, and the Batch Changes pitch.
+  const fixable = CVE.json('critical/fixable.json');
+  let shownMonth = null;
+  async function month(m) {
+    shownMonth = m;
+    const [rows, fx] = await Promise.all([monthRows(m), fixable]);
+    if (shownMonth !== m) return;  // a later click won
+    const md = days.filter(d => d.date.startsWith(m));
+    const avg = md.reduce((s, d) => s + d.value, 0) / (md.length || 1);
+    const vendors = new Map();
+    rows.forEach(r => {
+      const k = (r.vendor || '').toLowerCase(), v = vendors.get(k);
+      // The data spells some vendors both "google" and "Google"; show the capitalized one.
+      const name = v && v.name !== v.name.toLowerCase() ? v.name : r.vendor;
+      vendors.set(k, { name, n: (v?.n || 0) + 1 });
+    });
+    const top = [...vendors.values()].sort((a, b) => b.n - a.n)[0];
+    el('#mdet').innerHTML = `
+      <h3>${new Date(`${m}-01T00:00`).toLocaleDateString('en-US', { month: 'long', year: 'numeric' })}</h3>
+      <div class="mstats">
+        <div><b>${fmt.n(rows.length)}</b><span>critical CVEs</span></div>
+        <div><b>${fmt.n(rows.filter(r => r.kev_added).length)}</b><span>exploited</span></div>
+        <div><b>${fmt.n(rows.filter(r => r.pkg).length)}</b><span>fixable with a prompt</span></div>
+      </div>
+      <div class="mnote">${fmt.n(Math.round(avg))} new CVEs a day across all severities${top ? ` · most critical ones from ${esc(top.name)} (${fmt.n(top.n)})` : ''}</div>
+      <div class="mpitch">${SG}<span><b>${fmt.n(fx.filter(r => r.pkg).length)}</b> critical CVEs this year are one dependency upgrade away.</span>
+        <a href="https://sourcegraph.com/agentic-batch-changes?utm_source=patch-now&utm_medium=website" target="_blank" rel="noopener">Fix them across every repo with Agentic Batch Changes ↗</a></div>`;
+  }
+
   // Show one heatmap month, or with no date, every fixable CVE this year.
   async function showDay(date = null) {
     all('#heat .hc').forEach(r => r.classList.toggle('sel', r.dataset.date === date));
@@ -409,9 +455,8 @@ CVE.page(async (S) => {
     el('.pn-ctl [data-f="fix"]').hidden = !date;  // every row already has a fix
     state.date = date;
     state.sort = date ? (state.sort === 'date' ? 'tier' : state.sort) : 'date';
-    const rows = !date ? await CVE.json('critical/fixable.json')
-      : (await Promise.all(Object.keys(index.days).filter(d => d.startsWith(date)).map(d =>
-        CVE.json(`critical/${d}.json`).then(rs => rs.map(r => ({ ...r, date: d })))))).flat();
+    month(date || index.latest.slice(0, 7));
+    const rows = !date ? await CVE.json('critical/fixable.json') : await monthRows(date);
     if (state.date !== date) return;  // a later click won
     rows.forEach(r => { r.tier = tier(r); r.vkey = (r.vendor || '').toLowerCase(); });
     state.rows = rows;
