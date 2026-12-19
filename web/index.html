@@ -219,9 +219,11 @@ CVE.page(async (S) => {
   };
   const vector = r => Object.fromEntries((r.vector || '').split('/').map(p => p.split(':')));
 
-  // Priority first, then likelihood of exploitation, then severity.
+  // The default: exploited (on KEV) first, soonest CISA due date first, then likelihood of
+  // exploitation, then severity.
   const SORTS = {
-    tier: (a, b) => a.tier - b.tier || (b.epss ?? -1) - (a.epss ?? -1) || (b.cvss ?? 0) - (a.cvss ?? 0),
+    tier: (a, b) => a.tier - b.tier || (a.kev_due || '9').localeCompare(b.kev_due || '9') ||
+      (b.epss ?? -1) - (a.epss ?? -1) || (b.cvss ?? 0) - (a.cvss ?? 0),
     cvss: (a, b) => (b.cvss ?? 0) - (a.cvss ?? 0),
     epss: (a, b) => (b.epss ?? -1) - (a.epss ?? -1),
     kev: (a, b) => (b.kev_added || '').localeCompare(a.kev_added || ''),
@@ -236,7 +238,7 @@ CVE.page(async (S) => {
 
   // date is null while the table shows every fixable CVE, or the heatmap month (YYYY-MM) it shows.
   const PAGE = 20;
-  const state = { date: null, rows: [], sort: 'date', f: { fix: true }, vendor: '', open: new Set(), page: 0 };
+  const state = { date: null, rows: [], sort: 'tier', f: { fix: true }, vendor: '', open: new Set(), page: 0 };
   const day = d => new Date(`${d}T00:00`).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
 
   const SG = '<svg class="sg" viewBox="0 0 38 38" aria-hidden="true"><g fill="var(--sg-comp-icon-color, #F34E3F)"><path d="m15.308 10.493 4.604 1.228L16.776 0l-5.31 1.43 1.89 7.107c.253.953 1 1.703 1.952 1.956M7.524 34.367l10.044-10.025L21.224 38l5.31-1.43-5.29-19.83-19.832-5.286L0 16.794l13.646 3.648-10.003 10.01zM26.252 18.066l1.233 4.624a2.76 2.76 0 0 0 1.951 1.954l7.15 1.9 1.412-5.34zM30.474 3.63l-4.57 4.566a2.76 2.76 0 0 0-.812 1.89l-.073 2.895 2.677.094c-.035 0 .034 0 0 0 .733 0 1.422-.287 1.94-.805l4.718-4.724z"/></g></svg>';
@@ -343,9 +345,9 @@ CVE.page(async (S) => {
     const counts = [0, 1, 2].map(t => rows.filter(r => r.tier === t).length);
     el('#day-sum').innerHTML = [
       `<b>${fmt.n(rows.length)}</b> ${state.date ? 'to review' : 'with a fix'}`,
-      `<b>${counts[0]}</b> exploited`, `<b>${counts[1]}</b> likely`,
-      `<b>${rows.filter(r => r.fix_url).length}</b> with a patch link`,
-      `<b>${rows.filter(r => r.pkg).length}</b> with a prompt`,
+      `<b>${fmt.n(counts[0])}</b> exploited`, `<b>${fmt.n(counts[1])}</b> likely`,
+      `<b>${fmt.n(rows.filter(r => r.fix_url).length)}</b> with a patch link`,
+      `<b>${fmt.n(rows.filter(r => r.pkg).length)}</b> with a prompt`,
       `<span class="faint">KEV through ${esc(index.kev_as_of || '—')}</span>`
     ].join('<span class="sep">·</span>');
 
@@ -428,12 +430,7 @@ CVE.page(async (S) => {
     const md = days.filter(d => d.date.startsWith(m));
     const avg = md.reduce((s, d) => s + d.value, 0) / (md.length || 1);
     const vendors = new Map();
-    rows.forEach(r => {
-      const k = (r.vendor || '').toLowerCase(), v = vendors.get(k);
-      // The data spells some vendors both "google" and "Google"; show the capitalized one.
-      const name = v && v.name !== v.name.toLowerCase() ? v.name : r.vendor;
-      vendors.set(k, { name, n: (v?.n || 0) + 1 });
-    });
+    rows.forEach(r => vendors.set(r.vendor, { name: r.vendor, n: (vendors.get(r.vendor)?.n || 0) + 1 }));
     const top = [...vendors.values()].sort((a, b) => b.n - a.n)[0];
     el('#mdet').innerHTML = `
       <h3>${new Date(`${m}-01T00:00`).toLocaleDateString('en-US', { month: 'long', year: 'numeric' })}</h3>
@@ -456,7 +453,6 @@ CVE.page(async (S) => {
     el('#show-all').hidden = !date;
     el('.pn-ctl [data-f="fix"]').hidden = !date;  // every row already has a fix
     state.date = date;
-    state.sort = date ? (state.sort === 'date' ? 'tier' : state.sort) : 'date';
     month(date || index.latest.slice(0, 7));
     const rows = !date ? await CVE.json('critical/fixable.json') : await monthRows(date);
     if (state.date !== date) return;  // a later click won
@@ -468,9 +464,9 @@ CVE.page(async (S) => {
     const vendors = new Map();
     rows.forEach(r => vendors.set(r.vkey, { name: vendors.get(r.vkey)?.name || r.vendor, n: (vendors.get(r.vkey)?.n || 0) + 1 }));
     if (!vendors.has(state.vendor)) state.vendor = '';
-    el('#vendor').innerHTML = `<option value="">All (${vendors.size})</option>` +
+    el('#vendor').innerHTML = `<option value="">All ${fmt.n(vendors.size)} vendors</option>` +
       [...vendors.entries()].sort((a, b) => b[1].n - a[1].n || a[1].name.localeCompare(b[1].name))
-        .map(([k, v]) => `<option value="${esc(k)}" ${k === state.vendor ? 'selected' : ''}>${esc(v.name)} (${v.n})</option>`).join('');
+        .map(([k, v]) => `<option value="${esc(k)}" ${k === state.vendor ? 'selected' : ''}>${esc(v.name)} (${fmt.n(v.n)})</option>`).join('');
 
     if (!rows.length) {
       el('#day-sum').innerHTML = '';
