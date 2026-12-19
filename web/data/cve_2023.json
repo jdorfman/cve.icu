@@ -524,12 +524,12 @@
       }
     },
     "v3.1": {
-      "total": 28815,
+      "total": 28816,
       "severity_distribution": {
         "MEDIUM": 14071,
         "HIGH": 9773,
         "LOW": 1315,
-        "CRITICAL": 3652,
+        "CRITICAL": 3653,
         "NONE": 4
       },
       "score_distribution": {
@@ -541,7 +541,7 @@
         "3.1": 100,
         "2.6": 31,
         "4.3": 1453,
-        "9.8": 2812,
+        "9.8": 2813,
         "5.3": 925,
         "5.0": 109,
         "4.7": 250,
@@ -644,17 +644,8 @@
         "1.9": 1
       }
     },
-    "unknown": {
-      "total": 1,
-      "severity_distribution": {
-        "UNKNOWN": 1
-      },
-      "score_distribution": {
-        "0.0": 1
-      }
-    },
     "epss_summary": {
-      "epss_gt_0_1": 971,
+      "epss_gt_0_1": 973,
       "epss_gt_0_5": 394,
       "epss_gt_0_9": 94
     }
@@ -839,22 +830,22 @@
       },
       {
         "status": "Analyzed",
-        "count": 586
+        "count": 587
       },
       {
         "status": "Undergoing Analysis",
-        "count": 7
+        "count": 6
       }
     ],
     "cve_tags": [],
     "reference_tags": [
       {
         "tag": "Third Party Advisory",
-        "count": 44802
+        "count": 44803
       },
       {
         "tag": "Vendor Advisory",
-        "count": 34211
+        "count": 34210
       },
       {
         "tag": "Patch",
@@ -902,7 +893,7 @@
       },
       {
         "tag": "US Government Resource",
-        "count": 1040
+        "count": 1041
       },
       {
         "tag": "Technical Description",
@@ -923,7 +914,7 @@
     ]
   },
   "processing_stats": {
-    "processed_at": "2026-12-17T06:00:36.364572",
+    "processed_at": "2026-12-19T03:43:53.323475",
     "data_source": "data/cache/nvd.json"
   }
 }

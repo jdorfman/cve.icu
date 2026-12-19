@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-17T06:05:52.483224",
+  "generated_at": "2026-12-19T03:49:29.403120",
   "statistics": {
     "year": 2026,
-    "total_cves": 120365,
-    "total_days_with_data": 349,
-    "average_per_day": 344.89,
+    "total_cves": 121770,
+    "total_days_with_data": 350,
+    "average_per_day": 347.91,
     "peak_day": {
       "date": "2026-12-08",
       "count": 2436
     },
-    "average_cvss": 6.79
+    "average_cvss": 6.8
   },
   "daily_data": [
     {
@@ -1214,9 +1214,9 @@
     },
     {
       "date": "2026-07-22",
-      "value": 201,
+      "value": 200,
       "avg_cvss": 7.1,
-      "cvss_count": 193
+      "cvss_count": 192
     },
     {
       "date": "2026-07-23",
@@ -1882,7 +1882,7 @@
       "date": "2026-11-10",
       "value": 2114,
       "avg_cvss": 7.3,
-      "cvss_count": 1907
+      "cvss_count": 1909
     },
     {
       "date": "2026-11-11",
@@ -2008,7 +2008,7 @@
       "date": "2026-12-01",
       "value": 638,
       "avg_cvss": 6.2,
-      "cvss_count": 516
+      "cvss_count": 517
     },
     {
       "date": "2026-12-02",
@@ -2056,13 +2056,13 @@
       "date": "2026-12-09",
       "value": 1398,
       "avg_cvss": 6.7,
-      "cvss_count": 1285
+      "cvss_count": 1290
     },
     {
       "date": "2026-12-10",
       "value": 851,
       "avg_cvss": 6.5,
-      "cvss_count": 733
+      "cvss_count": 737
     },
     {
       "date": "2026-12-11",
@@ -2086,30 +2086,36 @@
       "date": "2026-12-14",
       "value": 829,
       "avg_cvss": 6.7,
-      "cvss_count": 648
+      "cvss_count": 703
     },
     {
       "date": "2026-12-15",
       "value": 849,
-      "avg_cvss": 6.5,
-      "cvss_count": 693
+      "avg_cvss": 6.6,
+      "cvss_count": 708
     },
     {
       "date": "2026-12-16",
       "value": 1272,
-      "avg_cvss": 7.1,
-      "cvss_count": 593
+      "avg_cvss": 7.2,
+      "cvss_count": 725
     },
     {
       "date": "2026-12-17",
-      "value": 12,
-      "avg_cvss": 5.5,
-      "cvss_count": 4
+      "value": 825,
+      "avg_cvss": 6.7,
+      "cvss_count": 702
+    },
+    {
+      "date": "2026-12-18",
+      "value": 593,
+      "avg_cvss": 6.9,
+      "cvss_count": 480
     }
   ],
   "metadata": {
     "year": 2026,
-    "total_days": 349,
+    "total_days": 350,
     "data_source": "NVD JSONL",
     "analysis_type": "current_year_calendar"
   }

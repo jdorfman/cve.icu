@@ -817,11 +817,15 @@
     "vulnerability_status": [
       {
         "status": "Modified",
-        "count": 17130
+        "count": 17120
       },
       {
         "status": "Analyzed",
         "count": 175
+      },
+      {
+        "status": "Undergoing Analysis",
+        "count": 10
       }
     ],
     "cve_tags": [],
@@ -901,7 +905,7 @@
     ]
   },
   "processing_stats": {
-    "processed_at": "2026-12-17T06:00:34.005208",
+    "processed_at": "2026-12-19T03:43:51.092563",
     "data_source": "data/cache/nvd.json"
   }
 }
