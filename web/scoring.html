@@ -24,32 +24,24 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="static/css/style.css?v=11ccf8f6">
+<link rel="stylesheet" href="static/css/style.css?v=6eb80302">
 
 <!-- Page-specific head content (styles, preloads) -->
 
 
 <script>
-  // Applied before first paint so the theme never flashes.
-  (function(){
-    try {
-      var t = localStorage.getItem('cveicu-theme');
-      if (t === 'light' || (!t && window.matchMedia('(prefers-color-scheme: light)').matches)) {
-        document.documentElement.dataset.theme = 'light';
-      }
-    } catch (e) {}
-  })();
+  // Follow the OS theme, applied before first paint so it never flashes.
+  if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+    document.documentElement.dataset.theme = 'light';
+  }
 </script>
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
 
 <header class="bar">
-  <a href="index.html" class="brand"><img src="static/images/icon-64.png" alt="" width="22" height="22"><span>Patch Now<i>!</i></span></a>
+  <a href="index.html" class="brand"><img src="static/images/icon-64.png" alt="" width="32" height="32"><span>Patch Now<i>!</i></span></a>
   <span class="live"><span class="pip"></span> updated <b data-fresh>&mdash;</b></span>
-  <span class="right">
-    <button class="ico" id="theme" title="Switch light / dark" aria-label="Switch light or dark theme">◐</button>
-  </span>
 </header>
 
 <nav class="nav" aria-label="Sections">
@@ -101,7 +93,7 @@ not combine them &mdash; below is how many CVEs each one covers.</p>
   </div>
 </footer>
 
-<script src="static/js/app.js?v=11ccf8f6"></script>
+<script src="static/js/app.js?v=6eb80302"></script>
 
 <script>
 CVE.page(async (S) => {

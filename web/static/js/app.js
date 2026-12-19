@@ -530,17 +530,6 @@
   };
 
   /* ---------------------------------------------------------------- chrome */
-  function theme() {
-    const root = document.documentElement;
-    const btn = el('#theme');
-    if (!btn) return;
-    btn.onclick = () => {
-      const light = root.dataset.theme !== 'light';
-      root.dataset.theme = light ? 'light' : 'dark';
-      try { localStorage.setItem('cveicu-theme', light ? 'light' : 'dark'); } catch (_) {}
-    };
-  }
-
   /* Two different ages, and conflating them overstated our freshness.
      source_last_run is when the producer last gathered the data; data_as_of is
      only when we downloaded it. The producer runs on its own schedule, so a
@@ -564,7 +553,6 @@
   }
 
   async function page(fn) {
-    theme();
     try {
       const summary = await json('homepage_summary.json');
       freshness(summary);
@@ -574,6 +562,6 @@
     }
   }
 
-  window.CVE = { json, fmt, chart, table, el, all, esc, theme, freshness, fail, page,
+  window.CVE = { json, fmt, chart, table, el, all, esc, freshness, fail, page,
                  exportData, attachExports, download, toCSV, url };
 })();

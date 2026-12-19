@@ -7,6 +7,8 @@
 <style>
 #heat .hc{cursor:pointer}
 #heat .hc.sel{stroke:var(--fg);stroke-width:2}
+.ph{align-items:center}
+.hdlg-body{margin-bottom:20px;font-size:14px;line-height:1.6}
 
 .pn-bar{display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap;padding:11px 14px;
   border-bottom:1px solid var(--line)}
@@ -73,12 +75,20 @@ tr.kid td:first-child{border-left:2px solid var(--line-2)}
 {% block content %}
 <div class="ph">
   <h1>What to patch first</h1>
+  <button type="button" class="ico" id="help" title="How Patch Now! ranks CVEs" aria-label="How Patch Now! ranks CVEs">?</button>
 </div>
-<p class="lede">Patch Now! ranks this year's CVEs by exploitation, not just severity.
+
+<dialog id="hdlg" class="pdlg" aria-labelledby="hdlg-h">
+  <form method="dialog" class="pdlg-head">
+    <h3 id="hdlg-h">How Patch Now! works</h3>
+    <button class="pdlg-x" aria-label="Close">×</button>
+  </form>
+  <p class="pdlg-sub hdlg-body">Patch Now! ranks this year's CVEs by exploitation, not just severity.
 <b>Exploited</b>: on CISA's Known Exploited Vulnerabilities list. <b>Likely</b>: CVSS 9.0+ with at least a 10%
 EPSS chance of exploitation within 30 days. <b>Severe</b>: CVSS 9.0+.
 The table lists every CVE you can fix now; click <b>Prompt</b> to upgrade the package across your repositories
 with Sourcegraph's Agentic Batch Changes. Click a month to see everything published that month.</p>
+</dialog>
 
 <h2>Heatmap <span class="side" id="heat-year"></span></h2>
 <div class="panel"><div class="panel-b"><div id="heat"></div></div></div>
@@ -122,6 +132,7 @@ CVE.page(async (S) => {
   const days = (cal.daily_data || []).filter(d => d.date.startsWith(year))
     .sort((a, b) => a.date.localeCompare(b.date));
 
+  el('#help').onclick = () => el('#hdlg').showModal();
   el('#heat-year').textContent = year;
   const svg = chart.months('#heat', days);
 
@@ -337,7 +348,7 @@ CVE.page(async (S) => {
     all('#heat .hc').forEach(r => r.classList.toggle('sel', r.dataset.date === date));
     el('#day-title').textContent = date
       ? `Published in ${new Date(`${date}-01T00:00`).toLocaleDateString('en-US', { month: 'long', year: 'numeric' })}`
-      : `Fix these now · ${year}`;
+      : `Patch these now · ${year}`;
     el('#show-all').hidden = !date;
     el('.pn-ctl [data-f="fix"]').hidden = !date;  // every row already has a fix
     state.date = date;
