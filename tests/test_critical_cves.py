@@ -133,6 +133,15 @@ def test_vendor_names_merge_into_one_spelling(tmp_path: Path) -> None:
         nvd_entry("CVE-0000-0004", 9.8, **cpe("cpe:2.3:a:acme:portal:*")),
         nvd_entry("CVE-0000-0005", 9.8, **cpe("cpe:2.3:a:acme:portal:*")),
         nvd_entry("CVE-0000-0006", 9.8, **affected({"vendor": "Acme", "product": "portal"})),
+        # NVD's lowercase CPE name takes the CNA's capitalization from the same record.
+        nvd_entry(
+            "CVE-0000-0007",
+            9.8,
+            **cpe("cpe:2.3:a:widgetco:gateway:*"),
+            **affected({"vendor": "WidgetCo", "product": "Gateway"}),
+        ),
+        # Zero-width spaces some CNAs paste into names are dropped.
+        nvd_entry("CVE-0000-0008", 9.8, **affected({"vendor": "Bolt \u200b\u200bLabs", "product": "panel"})),
     ]
     (cache / "nvd.json").write_text(json.dumps(records))
     (cache / "known_exploited_vulnerabilities.json").write_text(json.dumps({"vulnerabilities": []}))
@@ -147,6 +156,8 @@ def test_vendor_names_merge_into_one_spelling(tmp_path: Path) -> None:
     )
     assert rows["CVE-0000-0002"]["vendor"] == rows["CVE-0000-0003"]["vendor"] == "Go"
     assert {rows[f"CVE-0000-000{i}"]["vendor"] for i in (4, 5, 6)} == {"Acme"}
+    assert (rows["CVE-0000-0007"]["vendor"], rows["CVE-0000-0007"]["product"]) == ("WidgetCo", "gateway")
+    assert rows["CVE-0000-0008"]["vendor"] == "Bolt Labs"
 
 
 def affected(*entries: dict) -> dict:

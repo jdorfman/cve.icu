@@ -22,10 +22,12 @@ try:
     from data.cna_analysis import CNAAnalyzer
     from data.cwe_analysis import CWE_NAMES
     from data.logging_config import get_logger
+    from data.vendor_aliases import VENDOR_ALIASES
 except ImportError:  # pragma: no cover - depends on how the module is imported
     from cna_analysis import CNAAnalyzer  # type: ignore[no-redef]
     from cwe_analysis import CWE_NAMES  # type: ignore[no-redef]
     from logging_config import get_logger  # type: ignore[no-redef]
+    from vendor_aliases import VENDOR_ALIASES  # type: ignore[no-redef]
 
 logger = get_logger(__name__)
 
@@ -48,26 +50,10 @@ REGISTRIES = {
 }
 VERSION = re.compile(r"v?\d+(\.\d+)*([-+.][0-9A-Za-z.-]+)?")
 
-# Vendors the sources name more than one way, keyed by lowercase name. Spellings that
-# differ only in case merge without an entry here.
-VENDOR_ALIASES = {
-    "apache": "Apache Software Foundation",
-    "apache http server project": "Apache Software Foundation",
-    "eclipse": "Eclipse Foundation",
-    "golang": "Go",
-    "go standard library": "Go",
-    "go toolchain": "Go",
-    "kebev2v": "kubev2v",
-    "n2w": "N2WS",
-    "n2ws": "N2WS",
-    "pyload": "pyLoad",
-    "pyload-ng project": "pyLoad",
-}
-
 
 def normalize_vendor(name: str) -> str:
-    """One spelling per vendor: collapse spaces, drop stray backslashes, apply aliases."""
-    name = " ".join(name.replace("\\", " ").split())
+    """One spelling per vendor: collapse spaces, drop stray backslashes and zero-width spaces, apply aliases."""
+    name = " ".join(name.replace("\\", " ").replace("\u200b", "").split())
     return VENDOR_ALIASES.get(name.lower(), name)
 
 
@@ -390,6 +376,8 @@ class CalendarAnalyzer:
             pass
 
         days: dict[str, list[dict[str, Any]]] = defaultdict(list)
+        # Spellings of each vendor, by lowercase name, counted to pick one per vendor below.
+        spellings: dict[str, defaultdict[str, int]] = defaultdict(lambda: defaultdict(int))
         for r in sorted((r for r in cve_records if r["cve"]), key=lambda r: r["published"]):
             cve_id, cve = r["cve_id"], r["cve"]
             if cve_id not in kev and (r["display_score"] or 0) < 9.0:
@@ -425,6 +413,10 @@ class CalendarAnalyzer:
                 row["vendor"] = CNAAnalyzer.resolve_cna_name(cve.get("sourceIdentifier"), cna_names)
                 row["vendor_is_cna"] = True
             row["vendor"] = normalize_vendor(row["vendor"])
+            # The CNA's spelling counts even when NVD's lowercase CPE name ("barracuda") won.
+            if affected.get("vendor") and affected["vendor"].lower() not in ("n/a", "unknown"):
+                cna_vendor = normalize_vendor(affected["vendor"])
+                spellings[cna_vendor.lower()][cna_vendor] += 1
 
             cwe = next(
                 (
@@ -477,7 +469,6 @@ class CalendarAnalyzer:
 
         # Spellings that differ only in case ("google", "Google") become the most common
         # capitalized one, so the vendor filter and grouping count them together.
-        spellings: dict[str, defaultdict[str, int]] = defaultdict(lambda: defaultdict(int))
         for rows in days.values():
             for row in rows:
                 spellings[row["vendor"].lower()][row["vendor"]] += 1
